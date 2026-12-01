@@ -28,7 +28,7 @@
 <br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-typing-light.webp" width="600" alt="Nexa Keyboard on a Windows laptop: typing bhalo in Notepad with the অভ্র suggestion popup (ভালো, ভাল …) at the cursor">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-typing-light.webp" width="600" alt="Nexa Keyboard on a Windows laptop: typing hasi in Notepad with the অভ্র suggestion popup (হাসি, হাসিও …) and an emoji row at the cursor">
   &nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-avro-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-avro-light.webp" width="197" alt="Nexa Keyboard on Android: অভ্র phonetic typing with the word suggestion strip"></picture>
 </p>
@@ -36,14 +36,14 @@
 
 <br>
 
-**Nexa Keyboard** is a fast, modern Bangla and English keyboard for Android, Windows and Mac. Type phonetically the অভ্র way, use the fixed প্রভাত and জাতীয় layouts on your phone, or write বিজয় ৫২ (Bijoy ANSI) for SutonnyMJ on your computer — with no ads, and it works fully offline.
+**Nexa Keyboard** is a fast, modern Bangla and English keyboard for Android, Windows and Mac. Type phonetically the অভ্র way, use the fixed প্রভাত and জাতীয় layouts on your phone, or write বিজয় ৫২ (Bijoy ANSI) for SutonnyMJ on your computer — with no ads, and typing works fully offline.
 
 <table>
   <tr>
-    <td width="25%" valign="top"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/keyboard.svg" width="40" alt=""><br><b>Every layout you know</b><br><sub>English, অভ্র, প্রভাত, জাতীয় and বিজয় ৫২.</sub></td>
-    <td width="25%" valign="top"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/switch.svg" width="40" alt=""><br><b>Quick switch</b><br><sub>Spacebar swipe on Android, a hotkey on Windows, ⌃Space on Mac.</sub></td>
-    <td width="25%" valign="top"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/shield.svg" width="40" alt=""><br><b>Private and offline</b><br><sub>No ads. What you type never leaves your device.</sub></td>
-    <td width="25%" valign="top"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/theme.svg" width="40" alt=""><br><b>Yours to style</b><br><sub>Dark and light, colour themes, key shapes, your own photo.</sub></td>
+    <td width="25%" valign="top"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/keyboard.svg" width="40" alt=""><br><b>Every layout you know</b><br><sub>English, অভ্র, প্রভাত, জাতীয় and বিজয় ৫২ — plus glide, voice and handwriting on Android.</sub></td>
+    <td width="25%" valign="top"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/switch.svg" width="40" alt=""><br><b>Quick switch</b><br><sub>A quick swipe on the spacebar on Android, a hotkey on Windows, ⌃Space on Mac.</sub></td>
+    <td width="25%" valign="top"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/shield.svg" width="40" alt=""><br><b>Private by design</b><br><sub>No ads. What you type never leaves your device.</sub></td>
+    <td width="25%" valign="top"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/theme.svg" width="40" alt=""><br><b>Yours to style</b><br><sub>Your own custom theme, nature photos, your photo or a short video of your own.</sub></td>
   </tr>
 </table>
 
@@ -59,14 +59,14 @@
 
 ## Screenshots
 
-Real screenshots of version 1.0.0. On GitHub they follow your theme — switch GitHub to dark or light to see both.
+Real screenshots of version 1.0.1. On GitHub they follow your theme — switch GitHub to dark or light to see both.
 
 **Android**
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-english-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-english-light.webp" width="197" alt="English layout on Android"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-english-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-english-light.webp" width="197" alt="English layout on Android with the round-icon toolbar and digit hints on the keys"></picture>
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-avro-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-avro-light.webp" width="197" alt="অভ্র phonetic typing on Android with suggestions"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-avro-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-avro-light.webp" width="197" alt="অভ্র phonetic typing on Android with word suggestions"></picture>
   &nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-probhat-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-probhat-light.webp" width="197" alt="প্রভাত layout on Android"></picture>
   &nbsp;
@@ -75,52 +75,97 @@ Real screenshots of version 1.0.0. On GitHub they follow your theme — switch G
 <p align="center"><sub>English &nbsp;·&nbsp; অভ্র with suggestions &nbsp;·&nbsp; প্রভাত &nbsp;·&nbsp; জাতীয়</sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-switcher-light.webp" width="197" alt="Long-press the spacebar and swipe to switch layout on Android">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-spaceswipe-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-spaceswipe-light.webp" width="197" alt="Swiping the spacebar to switch layout on Android"></picture>
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-themes-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-themes-light.webp" width="197" alt="Colour themes on Android: Nexa, Nexa Light, Nexa Dark, AMOLED Black, Ocean, Forest and more"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-glide-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-glide-light.webp" width="197" alt="Glide typing on Android: a finger trail across the letters"></picture>
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-keystyle-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-keystyle-light.webp" width="197" alt="Key style on Android: key shapes Rounded, Flat, Pill, Glassy, 3D and key-press effects"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-emoji-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-emoji-light.webp" width="197" alt="Emoji panel on Android, opened from the emoji key"></picture>
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-typing-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-typing-light.webp" width="197" alt="Typing settings on Android: number row, Bangla digits, height, suggestions"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-clipchip-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-clipchip-light.webp" width="197" alt="Clipboard paste chip in the toolbar after copying text"></picture>
 </p>
-<p align="center"><sub>Spacebar swipe to switch &nbsp;·&nbsp; Themes &nbsp;·&nbsp; Key style &nbsp;·&nbsp; Typing settings</sub></p>
+<p align="center"><sub>Spacebar swipe to switch &nbsp;·&nbsp; Glide typing &nbsp;·&nbsp; Emoji panel &nbsp;·&nbsp; Paste chip after copy</sub></p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-banglish-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-banglish-light.webp" width="197" alt="Banglish suggestions on Android: typing kemon suggests কেমন"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-translate-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-translate-light.webp" width="197" alt="Offline translation panel on Android: Good morning to সুপ্রভাত"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-secret-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-secret-light.webp" width="197" alt="Secret message on Android: hide a message inside ordinary text with a PIN"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-editpanel-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-editpanel-light.webp" width="197" alt="Text-editing panel on Android: cursor keys, select, copy, paste"></picture>
+</p>
+<p align="center"><sub>Banglish → বাংলা &nbsp;·&nbsp; Offline translate &nbsp;·&nbsp; Secret message &nbsp;·&nbsp; Text editing</sub></p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-themes-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-themes-light.webp" width="197" alt="Themes screen on Android with Create custom theme at the top"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-naturelist-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-naturelist-light.webp" width="197" alt="Nature photo themes on Android: Green Village, Tea Garden, Padma River and more"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-nature-tea-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-nature-tea-light.webp" width="197" alt="Keyboard with the Tea Garden nature theme"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-nature-sky-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-nature-sky-light.webp" width="197" alt="Keyboard with the Night Sky nature theme"></picture>
+</p>
+<p align="center"><sub>Themes — custom first &nbsp;·&nbsp; Nature themes &nbsp;·&nbsp; Tea Garden &nbsp;·&nbsp; Night Sky</sub></p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-features-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-features-light.webp" width="197" alt="Features screen on Android: glide, voice, handwriting, scan text"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-voice-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-voice-light.webp" width="197" alt="Voice typing panel on Android"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-handwriting-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-handwriting-light.webp" width="197" alt="Handwriting panel on Android"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-scan-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-scan-light.webp" width="197" alt="Scan text screen on Android: camera or gallery"></picture>
+</p>
+<p align="center"><sub>Features &nbsp;·&nbsp; Voice typing &nbsp;·&nbsp; Handwriting &nbsp;·&nbsp; Scan text</sub></p>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-home-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-home-light.webp" width="197" alt="Nexa Keyboard app home on Android with setup status, test box and layout switches"></picture>
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-clipboard-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-clipboard-light.webp" width="197" alt="Clipboard history settings on Android"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-keystyle-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-keystyle-light.webp" width="197" alt="Key style on Android: key height, width and gap, key shapes"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-stats-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-stats-light.webp" width="197" alt="Typing statistics on Android, kept on the phone"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-privacy-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-privacy-light.webp" width="197" alt="Privacy settings on Android with the Send anonymous usage count switch"></picture>
+</p>
+<p align="center"><sub>App home &nbsp;·&nbsp; Key style &amp; size &nbsp;·&nbsp; Typing statistics &nbsp;·&nbsp; Privacy</sub></p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-dictionary-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-dictionary-light.webp" width="197" alt="Personal dictionary on Android"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-clipboard-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-clipboard-light.webp" width="197" alt="Clipboard settings on Android: history, auto-delete, pinned clips"></picture>
   &nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-about-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-about-light.webp" width="197" alt="About screen on Android"></picture>
   &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-setup-bn-dark.webp" width="197" alt="Nexa Keyboard setup screen with the বাংলা app language, dark theme">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-home-bn-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-home-bn-light.webp" width="197" alt="Nexa Keyboard app home in the বাংলা app language"></picture>
 </p>
-<p align="center"><sub>App home &nbsp;·&nbsp; Clipboard &nbsp;·&nbsp; About &nbsp;·&nbsp; বাংলা app language</sub></p>
+<p align="center"><sub>Personal dictionary &nbsp;·&nbsp; Clipboard &nbsp;·&nbsp; About &nbsp;·&nbsp; বাংলা app language</sub></p>
+
 
 **Windows**
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-settings-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-settings-light.webp" width="600" alt="Nexa Keyboard settings window on Windows: English, অভ্র and বিজয় ৫২ layouts, startup and theme options"></picture>
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-emoji-light.webp" width="600" alt="Windows laptop: the Nexa Keyboard emoji picker with search over Notepad (Ctrl+Alt+E), and the tray menu with English, অভ্র, বিজয় ৫২, Emoji, Converter and Settings">
 </p>
-<p align="center"><sub>Settings — light and dark</sub></p>
+<p align="center"><sub>Emoji picker with search (Ctrl+Alt+E) &nbsp;·&nbsp; Tray menu</sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-switcher-light.webp" width="400" alt="Tray flyout on Windows: choose English, অভ্র or বিজয় ৫২, switch with Ctrl+Alt+B">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-settings-dark.webp" width="400" alt="Nexa Keyboard settings on Windows, dark: English, অভ্র and বিজয় ৫২ layouts, startup and theme options">
   &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-converter-light.webp" width="400" alt="Converter and tools window on Windows: Unicode to Bijoy, number to Bangla words, বঙ্গাব্দ date, calculator">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-settings-light.webp" width="400" alt="Nexa Keyboard settings on Windows, light: suggestions, emoji suggestions and personal dictionary export and import">
 </p>
-<p align="center"><sub>Tray switcher &nbsp;·&nbsp; Converter &amp; tools</sub></p>
+<p align="center"><sub>Settings — Layouts (dark) &nbsp;·&nbsp; Suggestions &amp; personal dictionary (light)</sub></p>
 
 **Mac**
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-settings-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-settings-light.webp" width="600" alt="Nexa Keyboard settings and the অভ্র candidate panel on a Mac"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-settings-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-settings-light.webp" width="600" alt="Nexa Keyboard settings on a Mac with English (Nexa), অভ্র, বিজয় ৫২ and বিজয় ৫২ ফোনেটিক, and the অভ্র candidate panel with emoji suggestions"></picture>
 </p>
-<p align="center"><sub>Settings and the candidate panel</sub></p>
+<p align="center"><sub>Layouts and the candidate panel with emoji</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-tools-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-tools-light.webp" width="600" alt="Converter and About windows on a Mac"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-emoji-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-emoji-light.webp" width="600" alt="Suggestions settings with personal dictionary export and import, and the emoji picker on a Mac (⌃⌥E)"></picture>
 </p>
-<p align="center"><sub>Converter &amp; tools &nbsp;·&nbsp; About</sub></p>
+<p align="center"><sub>Suggestions &amp; personal dictionary &nbsp;·&nbsp; Emoji picker (⌃⌥E)</sub></p>
 
 ## Features
 
@@ -133,7 +178,8 @@ Real screenshots of version 1.0.0. On GitHub they follow your theme — switch G
         <li><b>অভ্র phonetic</b>: type “ami” and get আমি</li>
         <li>Fast typing engine that works fully offline</li>
         <li>Word suggestions that forgive small typos, from a 60,000-word list</li>
-        <li>Learns the words you use — your personal dictionary stays on your device</li>
+        <li>Emoji suggestions while you type — “hasi” offers হাসি and 😄</li>
+        <li>Personal dictionary that learns your words and stays on your device</li>
         <li>App in English or বাংলা, light or dark</li>
       </ul>
     </td>
@@ -152,50 +198,81 @@ Real screenshots of version 1.0.0. On GitHub they follow your theme — switch G
   <tr>
     <td width="50%" valign="top">
       <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/switch.svg" width="36" alt=""><br>
-      <b>Android</b>
+      <b>Android — typing</b>
       <ul>
         <li>Layouts in order English → অভ্র → প্রভাত → জাতীয়; turn any off (at least two stay on)</li>
-        <li>Long-press the spacebar and swipe to switch, or tap the globe key</li>
-        <li>Themes: Nexa, Light, Dark, AMOLED, Ocean, Forest and more — or your own photo as the background</li>
-        <li>Key shapes Rounded, Flat, Pill, Glassy and 3D; key-press effects Ripple, Glow, Burst and Wave; key pop-up</li>
-        <li>Sound and vibration, number row, Bangla digits, keyboard height, one-hand mode</li>
-        <li>Clipboard manager, text shortcuts, emoji search</li>
-        <li>Private mode on password fields; settings backup</li>
+        <li>Quick swipe left or right on the spacebar to switch layout; hold the spacebar and slide to move the cursor</li>
+        <li>Shift: tap for one capital, double-tap for caps lock</li>
+        <li>Digit and symbol hints on the keys — long-press a key to type its hint</li>
+        <li>Toolbar with round buttons: settings, emoji, clipboard, text editing, 123 number pad, converter, translate, more and the mic</li>
+        <li>Copied something? A paste chip appears in the toolbar</li>
+        <li><b>Glide typing</b> in English and অভ্র</li>
+        <li><b>Voice typing</b> in Bangla or English</li>
+        <li><b>Handwriting</b> in Bangla or English — the language pack downloads once</li>
+        <li><b>Scan text</b> from the camera or gallery — Bangla and English, read on your phone (the reader downloads once, about 18 MB)</li>
+        <li>English word prediction, and Banglish → বাংলা suggestions (“kemon” → কেমন)</li>
+        <li><b>Offline translation</b> Bangla ⇄ English — the language pack (about 30 MB) downloads once</li>
+        <li><b>Secret message</b>: hide a message inside ordinary text, locked with a PIN</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/theme.svg" width="36" alt=""><br>
-      <b>Windows</b> <sub>(10 / 11, 64-bit)</sub>
+      <b>Android — look &amp; extras</b>
       <ul>
-        <li>Type in any app in English, অভ্র or বিজয় ৫২</li>
-        <li>বিজয় ৫২: type phonetically or on the classic Bijoy keys — output is Bijoy ANSI for SutonnyMJ</li>
-        <li>Suggestion pop-up right at the cursor</li>
-        <li><b>Ctrl+Alt+B</b> to switch, <b>Ctrl+Alt+1 / 2 / 3</b> for a layout (you can change them)</li>
-        <li><b>Ctrl+Alt+V</b> pastes copied Bangla as Bijoy ANSI</li>
-        <li>Tray icon; starts with Windows; <code>.exe</code> and <code>.msi</code> installers</li>
+        <li><b>Create custom theme</b> comes first: your colours and key shape</li>
+        <li>8 colour themes and 3 art themes</li>
+        <li>10 nature photo themes, including Green Village, Tea Garden and Padma River</li>
+        <li>Your own photo as the background, or a short video of your own (up to 25 seconds, muted)</li>
+        <li>Theme from a photo: pick a photo or screenshot and Nexa matches the colours</li>
+        <li>Key shapes Rounded, Flat, Pill, Glassy and 3D; key height, width and gap controls; key-press effects and per-key sounds</li>
+        <li>Clipboard history with pinned clips, search and auto-delete</li>
+        <li>Typing statistics, kept on your phone</li>
+        <li>Number row, Bangla digits, one-hand and floating mode, text shortcuts, emoji search</li>
+        <li>Private mode on password fields; settings backup</li>
       </ul>
+      <sub><b>Coming soon:</b> AI writing tools (fix grammar, rewrite, reply).</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/keyboard.svg" width="36" alt=""><br>
+      <b>Windows</b> <sub>(10 / 11, 64-bit)</sub>
+      <ul>
+        <li>Type in any app in English, অভ্র or বিজয় ৫২</li>
+        <li>বিজয় ৫২: type phonetically or on the classic Bijoy keys — output is Bijoy ANSI for SutonnyMJ</li>
+        <li>Suggestion pop-up right at the cursor, with emoji suggestions in অভ্র</li>
+        <li>Emoji picker with search in English or Bangla — <b>Ctrl+Alt+E</b></li>
+        <li><b>Ctrl+Alt+B</b> to switch, <b>Ctrl+Alt+1 / 2 / 3</b> for a layout (you can change them)</li>
+        <li><b>Ctrl+Alt+V</b> pastes copied Bangla as Bijoy ANSI</li>
+        <li>Personal dictionary export and import — take your words to another PC</li>
+        <li>Tray icon; starts with Windows; <code>.exe</code> and <code>.msi</code> installers</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
       <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/update.svg" width="36" alt=""><br>
       <b>Mac</b> <sub>(Apple Silicon and Intel)</sub>
       <ul>
-        <li>A real macOS input method with অভ্র, বিজয় ৫২ and বিজয় ৫২ ফোনেটিক</li>
-        <li>Candidate panel with word suggestions</li>
+        <li>A real macOS input method with English (Nexa), অভ্র, বিজয় ৫২ and বিজয় ৫২ ফোনেটিক</li>
+        <li>Candidate panel with word and emoji suggestions</li>
+        <li>Emoji picker with search — <b>⌃⌥E</b></li>
+        <li>Personal dictionary export and import</li>
         <li>Converter &amp; tools window</li>
         <li>Switch with macOS <b>⌃Space</b>; one universal <code>.pkg</code> installer</li>
       </ul>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td valign="top">
       <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/shield.svg" width="36" alt=""><br>
       <b>Private by design</b>
       <ul>
         <li>No ads, no account</li>
         <li>Everything you type is processed on your device — it is never sent anywhere</li>
-        <li>The only internet use is the update check</li>
+        <li>Once a day the app sends an anonymous usage count (never what you type) — you can turn it off. See <a href="#privacy">Privacy</a>.</li>
       </ul>
-      <sub><b>Coming later:</b> voice typing, text from photos, handwriting and glide typing.</sub>
     </td>
   </tr>
 </table>
@@ -213,6 +290,7 @@ Real screenshots of version 1.0.0. On GitHub they follow your theme — switch G
 
 <sub>Use the Unicode layouts for chats, the web and modern apps. Use বিজয় ৫২ when you write in SutonnyMJ (for example in Photoshop, PixelLab or older Word documents). Bijoy ANSI text only looks like Bangla with the <b>SutonnyMJ</b> font installed — the font is not included with Nexa Keyboard.</sub>
 
+
 ## Download
 
 <p align="center">
@@ -227,9 +305,9 @@ Real screenshots of version 1.0.0. On GitHub they follow your theme — switch G
 
 | Platform | File | Needs |
 |---|---|---|
-| Android | `NexaKeyboard-1.0.0-android.apk` | Android 7.0 or newer |
-| Windows | `NexaKeyboard-1.0.0-windows-x64-setup.exe` or `NexaKeyboard-1.0.0-windows-x64.msi` | Windows 10 or 11, 64-bit |
-| Mac | `NexaKeyboard-1.0.0-mac-universal.pkg` | macOS 11 or newer — Apple Silicon and Intel |
+| Android | `NexaKeyboard-1.0.1-android.apk` (about 24 MB) | Android 7.0 or newer, on an ARM phone (almost every phone) |
+| Windows | `NexaKeyboard-1.0.1-windows-x64-setup.exe` or `NexaKeyboard-1.0.1-windows-x64.msi` | Windows 10 or 11, 64-bit |
+| Mac | `NexaKeyboard-1.0.1-mac-universal.pkg` | macOS 11 or newer — Apple Silicon and Intel |
 
 No iPhone version.
 
@@ -240,7 +318,7 @@ No iPhone version.
 1. Download the <code>.apk</code> from the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a> and open it. If Android asks, allow <b>Install unknown apps</b> for your browser or file manager once.
 2. If Play Protect shows a warning, tap <b>More details › Install anyway</b>.
 3. Open <b>Nexa Keyboard</b> and follow the setup: turn Nexa Keyboard on in the system keyboard settings, then choose it as your current keyboard.
-4. In the app, pick the layouts you want. While typing, long-press the spacebar and swipe — or tap the globe key — to switch.
+4. In the app, pick the layouts you want. While typing, swipe left or right on the spacebar to switch.
 
 **Windows** (Windows 10 or 11, 64-bit only)
 
@@ -267,7 +345,12 @@ Updating later? Nexa Keyboard tells you inside the app when a new version is out
 
 <details>
 <summary><b>Does it send what I type anywhere?</b></summary>
-<br>No. All typing, suggestions and word learning happen on your device. Nothing you type is ever uploaded.
+<br>No. All typing, suggestions, word learning, glide typing, handwriting, text scanning and offline translation happen on your device. Nothing you type is ever uploaded. The only exception is voice typing, which uses your phone’s own speech service — see <a href="#privacy">Privacy</a>.
+</details>
+
+<details>
+<summary><b>Why does a feature download something the first time?</b></summary>
+<br>To keep the app small, handwriting, text scanning and offline translation fetch their language data only when you first use them (translation is about 30 MB, the text reader about 18 MB). After that they work without internet. If you never use them, nothing is downloaded.
 </details>
 
 <details>
@@ -304,12 +387,16 @@ Nexa Keyboard is free, with no ads — and it always will be. If it helps you, a
 
 <p align="center"><sub>Open your bKash, Nagad or Rocket app, choose <b>Send Money</b> and paste the number. Any amount is welcome. Nobody from Nexa Keyboard will ever ask for your PIN or OTP.</sub></p>
 
+
 ## Privacy
 
 - No ads, no account, no trackers.
-- Everything you type — letters, words, suggestions and your learned words — stays on your device and is never sent anywhere.
+- Everything you type — letters, words, suggestions, your learned words, clipboard and typing statistics — stays on your device and is never sent anywhere.
 - On Android, password fields switch to private mode: nothing is learned or saved.
-- The only internet use is the update check against this project’s latest release.
+- **Anonymous usage count:** once a day, each app sends a random install ID, the app version, the OS and its version, the processor type and the app language — so the developer knows how many people use Nexa Keyboard. Never anything you type. Turn it off any time with <b>Send anonymous usage count</b> in Settings (it is on by default).
+- **Update check:** the app checks this project’s latest release for a new version.
+- **Downloads only when you use a feature:** handwriting, text scanning and offline translation download their language data the first time you use them, then work offline.
+- **Voice typing** uses your phone’s own speech service (for example Google’s), which may process your voice online under that service’s terms. Don’t want that? Turn voice typing off in Settings › Features.
 
 Found a security issue? Please report it privately — see [SECURITY.md](https://github.com/mdrakibhossainkst/nexa-keyboard/blob/main/SECURITY.md).
 
