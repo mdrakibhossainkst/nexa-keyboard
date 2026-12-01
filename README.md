@@ -15,6 +15,7 @@
 </p>
 
 <p align="center">
+  <a href="https://nexakeyboard.pages.dev/"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">Download</a> &nbsp;·&nbsp;
   <a href="#features">Features</a> &nbsp;·&nbsp;
   <a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
@@ -222,7 +223,7 @@ Real screenshots of version 1.0.0. On GitHub they follow your theme — switch G
   <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest"><img src="https://img.shields.io/badge/Mac-Universal-7C3AED?style=for-the-badge&logo=apple&logoColor=white&labelColor=0B0B12" alt="Download for Mac"></a>
 </p>
 
-<p align="center"><sub>Always the newest version on the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a> page</sub></p>
+<p align="center"><sub>Always the newest version on the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a> page · or open <a href="https://nexakeyboard.pages.dev/"><b>nexakeyboard.pages.dev</b></a> and the right file for your device is picked for you</sub></p>
 
 | Platform | File | Needs |
 |---|---|---|
