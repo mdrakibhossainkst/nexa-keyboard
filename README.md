@@ -17,7 +17,7 @@
 <p align="center">
   <a href="https://nexakeyboard.pages.dev/"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">Download</a> &nbsp;·&nbsp;
-  <a href="#whats-new-in-104">What’s new</a> &nbsp;·&nbsp;
+  <a href="#whats-new-in-105">What’s new</a> &nbsp;·&nbsp;
   <a href="#features">Features</a> &nbsp;·&nbsp;
   <a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
   <a href="#layouts">Layouts</a> &nbsp;·&nbsp;
@@ -48,46 +48,42 @@
   </tr>
 </table>
 
-## What’s new in 1.0.4
+## What’s new in 1.0.5
+
+<sub>1.0.5 fixes what real-device testing of 1.0.4 found in <b>Nexa Voice</b>. Everything else stays as in 1.0.4 (see <a href="#features">Features</a>).</sub>
 
 <table>
   <tr>
-    <td width="50%" valign="top"><b>New: iPhone</b>
+    <td width="50%" valign="top"><b>Android and iPhone</b>
       <ul>
-        <li>The same Nexa design and layouts as Android: English (default), Nexa Avro, প্রভাত, জাতীয় and Nexa Voice — swipe the spacebar to switch</li>
-        <li>Suggestions, tool row, emoji, clipboard, edit panel, themes (including nature, photo and occasion themes) and Translate</li>
-        <li>Offline voice typing (Bangla, English and more) inside the Nexa app, sent to the keyboard with one tap</li>
-        <li>Install the <code>.ipa</code> with TrollStore (iOS 15–16.6.1) or iloader / SideStore (newer iOS) — see <a href="#get-started">Get started</a></li>
+        <li><b>Nexa Voice never stops by itself</b>: it starts when you switch to it and keeps listening, whether you speak, pause or say something it doesn't understand. There's no more “Didn’t catch that”</li>
+        <li>The mic turns off only with the middle mic button (tap it again to carry on) or when you leave Nexa Voice (ABC, a spacebar swipe or another layout)</li>
+        <li>iPhone: the Nexa app keeps listening in the background and types each phrase straight into the keyboard, with no <b>Send to keyboard</b> step</li>
+        <li>iPhone: offline Bangla, English and Auto voice typing now type the words you speak</li>
       </ul>
     </td>
-    <td width="50%" valign="top"><b>Android</b>
+    <td width="50%" valign="top"><b>Voice prompts (all platforms)</b>
       <ul>
-        <li>Fresh design inspired by Jolpai Keyboard, with the solid-blue Nexa icon everywhere</li>
-        <li>English is the default layout and the app is in English (বাংলা in Settings)</li>
-        <li>Order: English → Nexa Avro → জাতীয় → প্রভাত → Nexa Voice; the spacebar swipe uses only the layouts you turned on, and your layout stays until you swipe</li>
-        <li>New <b>Nexa Voice</b> layout with offline voice languages, automatic language and spoken punctuation</li>
-        <li>With text selected, long-press <b>X</b> = cut, <b>C</b> = copy; long-press <b>V</b> = paste; long-press <b>Z</b> = undo, <b>Shift</b> + long-press <b>Z</b> = redo</li>
-        <li>In Nexa Avro the ?123 colon key types <b>ঃ</b> — long-press it for “:”</li>
-        <li>Asks once on first open to allow notifications, so the <b>Update ready</b> alert can reach you</li>
+        <li><b>Download a language</b> and <b>Allow the microphone</b> close the moment you tap or click them, and the page or the settings open</li>
+        <li>They appear only while a language or the microphone permission is really missing, each time you switch to Nexa Voice, and never once both are set</li>
+        <li>When you allow the microphone, Nexa Voice starts listening by itself</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top"><b>Windows</b>
       <ul>
-        <li>Left-click the tray icon for a list: Windows English, Nexa Avro, Nexa Bijoy 52 (Phonetic), Nexa Bijoy 52, Nexa Voice — the current one is marked</li>
-        <li>New classic <b>Nexa Bijoy 52</b> input (the fixed Bijoy 52 keys) next to the phonetic one</li>
-        <li>New <b>Nexa Voice</b> input with a small floating mic bar and offline voice languages</li>
-        <li>The clipboard history shortcut now shows <i>and hides</i> the list</li>
-        <li>Everything in English by default (বাংলা in Settings)</li>
+        <li>A <b>redesigned voice bar</b> with the language picker, live level meter and clear states, in light and dark</li>
+        <li>The bar <b>hides when you switch</b> to any other input, and the microphone stops</li>
+        <li><b>No automatic pause</b>: it keeps listening until you press <b>Esc</b>. Press <b>Esc</b> again (or ▶) to resume</li>
+        <li>The <b>speech engine comes with the installer</b>, so “This speech engine could not be installed” is gone, and voice-language downloads retry and resume by themselves</li>
       </ul>
     </td>
     <td width="50%" valign="top"><b>Mac</b>
       <ul>
-        <li>Four inputs: Nexa Avro, Nexa Bijoy 52 (Phonetic), Nexa Bijoy 52 (classic keys) and Nexa Voice with a floating mic indicator</li>
-        <li>The DMG installs all inputs at once — no repeated “enable input method” pop-up. Log out once, and every input is there</li>
-        <li>The clipboard history shortcut now shows and hides the list</li>
-        <li>Only the <code>.dmg</code> now — there is no <code>.pkg</code> any more</li>
+        <li>Every install and every update ends with <b>one button: Log out</b> (no Done). Log in again, and all four inputs work</li>
+        <li>The same <b>redesigned voice bar</b>; it hides when you switch input and has no automatic pause (<b>Esc</b> pauses and resumes)</li>
+        <li>Still one <code>.dmg</code> for Apple Silicon and Intel, with no <code>.pkg</code></li>
       </ul>
     </td>
   </tr>
@@ -105,7 +101,31 @@
 
 ## Screenshots
 
-Real screenshots of version 1.0.4 (taken on the build machines: Android emulator, iPhone simulator, Windows and macOS runners). On GitHub, images with a light and a dark version follow your theme.
+Real screenshots taken on the build machines (Android emulator, iPhone simulator, Windows and macOS runners): the new Nexa Voice screens are from version 1.0.5, and the rest are from 1.0.4, which 1.0.5 doesn’t change. On GitHub, images with a light and a dark version follow your theme.
+
+**Android** <sub>(Nexa Voice in 1.0.5)</sub>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v105-listening-light.webp" width="197" alt="Nexa Voice on Android 1.0.5: listening, words typed while you speak">
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v105-silence-light.webp" width="197" alt="Nexa Voice keeps listening after silence and never stops by itself">
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v105-nopack-dark.webp" width="197" alt="Download a language prompt: shown only while no voice language is downloaded">
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v105-mic-dark.webp" width="197" alt="Allow microphone prompt: shown only while the permission is missing">
+</p>
+<p align="center"><sub>Keeps listening until you tap the mic or leave Nexa Voice &nbsp;·&nbsp; Prompts only while a language or the microphone is missing</sub></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v105-nopack-light.webp" width="197" alt="Download a language prompt, light">
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v105-download-light.webp" width="197" alt="Tapping Download a language opens the language page and the prompt closes at once">
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v105-mic-light.webp" width="197" alt="Allow microphone prompt, light">
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v105-permission-light.webp" width="197" alt="Tapping Allow microphone shows Android permission dialog; Nexa Voice then starts listening by itself">
+</p>
+<p align="center"><sub>Tap a prompt and it closes at once &nbsp;·&nbsp; the download page or the permission dialog opens</sub></p>
 
 **Android**
 
@@ -149,9 +169,22 @@ Real screenshots of version 1.0.4 (taken on the build machines: Android emulator
   &nbsp;
   <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-notification-light.webp" width="197" alt="First open: Android asks once to allow notifications (for update alerts)">
   &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-about-light.webp" width="197" alt="About Nexa Keyboard 1.0.4, developed by Md. Rakib Hossain">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-about-light.webp" width="197" alt="About Nexa Keyboard (shown in 1.0.4), developed by Md. Rakib Hossain">
 </p>
 <p align="center"><sub>Home &nbsp;·&nbsp; Settings &nbsp;·&nbsp; Notification prompt on first open &nbsp;·&nbsp; About</sub></p>
+
+**iPhone** <sub>(Nexa Voice in 1.0.5)</sub>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v105-voice-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v105-voice-light.webp" width="197" alt="Nexa Voice on iPhone 1.0.5: the keyboard shows Listening and types what you say"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v105-needmic-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v105-needmic-light.webp" width="197" alt="iPhone keyboard: Allow the microphone, tap the mic"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v105-needpack-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v105-needpack-light.webp" width="197" alt="iPhone keyboard: Download a language, tap the mic"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v105-appmic-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v105-appmic-light.webp" width="197" alt="Nexa app voice page waiting for microphone access, starts by itself once allowed"></picture>
+</p>
+<p align="center"><sub>Listening, typed live &nbsp;·&nbsp; Microphone missing &nbsp;·&nbsp; Language missing &nbsp;·&nbsp; The app waits and starts by itself</sub></p>
 
 **iPhone** <sub>(new in 1.0.4)</sub>
 
@@ -173,9 +206,9 @@ Real screenshots of version 1.0.4 (taken on the build machines: Android emulator
   &nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-edit-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-edit-light.webp" width="197" alt="Edit panel on iPhone"></picture>
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-voice-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-voice-light.webp" width="197" alt="Nexa Voice layout on iPhone — opens the Nexa app to listen"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v105-apppack-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v105-apppack-light.webp" width="197" alt="Nexa app voice page: Download a language"></picture>
 </p>
-<p align="center"><sub>প্রভাত &nbsp;·&nbsp; জাতীয় &nbsp;·&nbsp; Edit panel &nbsp;·&nbsp; Nexa Voice</sub></p>
+<p align="center"><sub>প্রভাত &nbsp;·&nbsp; জাতীয় &nbsp;·&nbsp; Edit panel &nbsp;·&nbsp; Voice languages in the app</sub></p>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-home-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-home-light.webp" width="197" alt="Nexa Keyboard app home on iPhone with the setup steps"></picture>
@@ -202,14 +235,19 @@ Real screenshots of version 1.0.4 (taken on the build machines: Android emulator
 **Windows**
 
 <p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v105-voice-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v105-voice-light.webp" width="600" alt="Windows 1.0.5: the redesigned Nexa Voice bar, listening, with Settings and Nexa Voice and the engine built in"></picture>
+</p>
+<p align="center"><sub>New in 1.0.5: the redesigned Nexa Voice bar (Esc pauses and resumes; it hides when you switch input)</sub></p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v105-popups-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v105-popups-light.webp" width="600" alt="Windows 1.0.5: Download a language and microphone pop-ups, and the bar listening and paused"></picture>
+</p>
+<p align="center"><sub>Pop-ups close as soon as you click them &nbsp;·&nbsp; Listening &nbsp;·&nbsp; Paused, press Esc to resume</sub></p>
+
+<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-tray-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-tray-light.webp" width="600" alt="Windows: left-click the tray icon for the Choose input list — Windows English, Nexa Avro, Nexa Bijoy 52 (Phonetic), Nexa Bijoy 52, Nexa Voice"></picture>
 </p>
 <p align="center"><sub>Left-click the tray icon — pick an input from the list (the current one is marked)</sub></p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-voice-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-voice-light.webp" width="600" alt="Windows: Settings → Nexa Voice with offline voice languages, and the floating Nexa Voice mic bar listening"></picture>
-</p>
-<p align="center"><sub>Nexa Voice — offline voice languages and the floating mic bar</sub></p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-notepad-voice-light.webp" width="400" alt="Windows: offline Bangla speech typed into Notepad with Nexa Voice">
@@ -221,11 +259,23 @@ Real screenshots of version 1.0.4 (taken on the build machines: Android emulator
 **Mac**
 
 <p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v105-logout-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v105-logout-light.webp" width="600" alt="Mac 1.0.5: the installer and the update both end with one button, Log out"></picture>
+</p>
+<p align="center"><sub>Every install and update ends with one button: <b>Log out</b></sub></p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v105-voice-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v105-voice-light.webp" width="400" alt="Mac 1.0.5: Preferences, Voice and the redesigned Nexa Voice bar, listening and paused"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v105-popups-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v105-popups-light.webp" width="400" alt="Mac 1.0.5: Download a language and Allow the microphone prompts, and Bangla being typed by voice"></picture>
+</p>
+<p align="center"><sub>Redesigned voice bar (Esc pauses and resumes) &nbsp;·&nbsp; Prompts close as soon as you click them</sub></p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-dmg-light.webp" width="400" alt="The Nexa Keyboard disk image on a Mac: double-click to install">
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-install-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-install-light.webp" width="400" alt="The Mac installer: Install adds all four inputs, then Log out once"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v105-install-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v105-install-light.webp" width="400" alt="The Mac installer: Install adds all four inputs, then the only button is Log out"></picture>
 </p>
-<p align="center"><sub>Open the <code>.dmg</code> and double-click Nexa Keyboard &nbsp;·&nbsp; Install → log out once</sub></p>
+<p align="center"><sub>Open the <code>.dmg</code> and double-click Nexa Keyboard &nbsp;·&nbsp; Install, then Log out</sub></p>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-menu-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-menu-light.webp" width="600" alt="The macOS input menu after logging in: Nexa Avro, Nexa Bijoy 52 (Phonetic), Nexa Bijoy 52 and Nexa Voice, each once"></picture>
@@ -233,11 +283,9 @@ Real screenshots of version 1.0.4 (taken on the build machines: Android emulator
 <p align="center"><sub>After logging in again, all four inputs are in the input menu</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-voice-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-voice-light.webp" width="400" alt="Mac: Preferences → Voice and the floating Nexa Voice indicator"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-tools-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-tools-light.webp" width="400" alt="Mac: the Nexa Keyboard menu and clipboard history"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-tools-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-tools-light.webp" width="600" alt="Mac: the Nexa Keyboard menu and clipboard history"></picture>
 </p>
-<p align="center"><sub>Nexa Voice &nbsp;·&nbsp; Menu and clipboard history (⌃⌥H shows and hides it)</sub></p>
+<p align="center"><sub>Menu and clipboard history (⌃⌥H shows and hides it)</sub></p>
 
 
 ## Features
@@ -288,7 +336,7 @@ Real screenshots of version 1.0.4 (taken on the build machines: Android emulator
       <ul>
         <li>The same design and layouts as Android: English (default), Nexa Avro, প্রভাত, জাতীয় and Nexa Voice</li>
         <li>Suggestions, tool row, emoji, clipboard, edit panel, themes and Translate</li>
-        <li>Voice typing in the Nexa app (offline packs, Auto language), handed to the keyboard with <b>Send to keyboard</b></li>
+        <li>Nexa Voice: the Nexa app listens in the background (offline packs, Auto language) and the keyboard types each phrase as you speak. The middle mic button pauses and resumes</li>
         <li>The app tells you when a new version is out (install it the same way as the first time)</li>
       </ul>
     </td>
@@ -311,7 +359,7 @@ Real screenshots of version 1.0.4 (taken on the build machines: Android emulator
       <b>Mac</b> <sub>(Apple Silicon and Intel, macOS 11 or newer)</sub>
       <ul>
         <li>A real macOS input method with four inputs: <b>Nexa Avro</b>, <b>Nexa Bijoy 52 (Phonetic)</b>, <b>Nexa Bijoy 52</b> and <b>Nexa Voice</b> (English is macOS’s own ABC)</li>
-        <li>Install from the <code>.dmg</code> for your account only — no password — then log out once</li>
+        <li>Install from the <code>.dmg</code> for your account only, with no password. The last screen has one button, <b>Log out</b>. Logging out is required after every install and update</li>
         <li>Slim candidate bar, horizontal or vertical — pick with the arrow keys or 1–9</li>
         <li>Unicode ⇄ Bijoy (<b>⌃⌥X</b>), clipboard history (<b>⌃⌥H</b>, press again to hide), Bangla date (<b>⌃⌥D</b>), emoji picker (<b>⌃⌥E</b>), Bijoy 52 key chart</li>
         <li>Switch with macOS <b>⌃Space</b> or the input menu; silent background updates</li>
@@ -350,10 +398,10 @@ Real screenshots of version 1.0.4 (taken on the build machines: Android emulator
 
 | Platform | File | Needs |
 |---|---|---|
-| Android | `NexaKeyboard-1.0.4-android.apk` (24.0 MB) | Android 7.0 or newer, on an ARM phone (almost every phone) |
-| iPhone | `NexaKeyboard-1.0.4-ios.ipa` (15.9 MB) | iOS 15 or newer; installed with TrollStore, iloader or SideStore |
-| Windows | `NexaKeyboard-1.0.4-windows-x64-setup.exe` (1.2 MB) or `NexaKeyboard-1.0.4-windows-x64.msi` (2.2 MB) | Windows 10 or 11, 64-bit |
-| Mac | `NexaKeyboard-1.0.4-mac-universal.dmg` (23.6 MB) | macOS 11 or newer — Apple Silicon and Intel |
+| Android | `NexaKeyboard-1.0.5-android.apk` (24.0 MB) | Android 7.0 or newer, on an ARM phone (almost every phone) |
+| iPhone | `NexaKeyboard-1.0.5-ios.ipa` (16.0 MB) | iOS 15 or newer; installed with TrollStore, iloader or SideStore |
+| Windows | `NexaKeyboard-1.0.5-windows-x64-setup.exe` (6.9 MB) or `NexaKeyboard-1.0.5-windows-x64.msi` (8.6 MB) | Windows 10 or 11, 64-bit |
+| Mac | `NexaKeyboard-1.0.5-mac-universal.dmg` (23.7 MB) | macOS 11 or newer — Apple Silicon and Intel |
 
 ## Get started
 
@@ -366,7 +414,7 @@ Real screenshots of version 1.0.4 (taken on the build machines: Android emulator
 
 **iPhone** (iOS 15 or newer)
 
-1. Download <code>NexaKeyboard-1.0.4-ios.ipa</code> from the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a>. It is not on the App Store (that needs a paid Apple developer account), so it is installed from the file:
+1. Download <code>NexaKeyboard-1.0.5-ios.ipa</code> from the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a>. It is not on the App Store (that needs a paid Apple developer account), so it is installed from the file:
    - <b>iOS 15 – 16.6.1:</b> open the <code>.ipa</code> with <b>TrollStore</b> and tap <b>Install</b>. It stays installed for good.
    - <b>Newer iOS:</b> install it with <b>iloader</b> (“Import IPA”, from a computer) or <b>SideStore</b>, using your free Apple ID. Turn on <b>Settings › Privacy &amp; Security › Developer Mode</b> when asked. With a free Apple ID the app must be <b>re-signed every 7 days</b> (SideStore can refresh it for you).
 2. Open <b>Settings › General › Keyboard › Keyboards › Add New Keyboard…</b> and choose <b>Nexa Keyboard</b>.
@@ -377,13 +425,13 @@ Real screenshots of version 1.0.4 (taken on the build machines: Android emulator
 <summary><b>What iPhone does not allow (honest limits)</b></summary>
 <br>
 
-- **No microphone inside keyboards** (an Apple rule): the Nexa Voice layout opens the Nexa app, you speak there and tap <b>Send to keyboard</b>; back in your app, the text is typed.
+- **No microphone inside keyboards** (an Apple rule): the Nexa app does the listening for Nexa Voice. It keeps listening in the background and the keyboard types each phrase live. If the app isn’t running, the keyboard opens it once, then go back to your app and keep talking.
 - **Password and phone-number fields** always use Apple’s keyboard.
 - **Without Allow Full Access:** no clipboard history, copy/cut long-press, sounds, Translate or shared settings. Typing, layouts and suggestions still work.
 - **Undo / redo** only covers Nexa’s own typing and edits, and is cleared when you move the cursor.
 - **Selecting text** is done with the iOS loupe; the edit panel moves the cursor and cuts / copies / pastes your own selection.
 - **Not on iPhone:** video and live themes, glide typing, handwriting, camera text scan and Nexa বিজয় ৫২. Picture themes are included.
-- **Translate** needs Full Access and internet (no offline translation on iPhone yet); the AI writing tools are not on iPhone in 1.0.4.
+- **Translate** needs Full Access and internet (no offline translation on iPhone yet); the AI writing tools are not on iPhone yet.
 - **Updates:** the app tells you about a new version, but you install it yourself with TrollStore, iloader or SideStore.
 - Opening the Nexa app from the keyboard works on iOS 15–18 today but is not officially supported by Apple; if it ever stops, open the app yourself.
 
@@ -398,13 +446,13 @@ Real screenshots of version 1.0.4 (taken on the build machines: Android emulator
 
 **Mac** (macOS 11 or newer)
 
-1. Download <code>NexaKeyboard-1.0.4-mac-universal.dmg</code> and open it.
+1. Download <code>NexaKeyboard-1.0.5-mac-universal.dmg</code> and open it.
 2. Double-click <b>Nexa Keyboard</b> in the window that opens, then click <b>Install</b>. It installs for your account only — no password — and adds all four inputs at once.
-3. Click <b>Log out</b> (save your work first) and log in again. Now <b>Nexa Avro</b>, <b>Nexa Bijoy 52 (Phonetic)</b>, <b>Nexa Bijoy 52</b> and <b>Nexa Voice</b> are in the input menu and keep working after every restart.
+3. The last screen has only one button, <b>Log out</b>. Logging out is required on every Mac. Save your work, click <b>Log out</b>, confirm macOS’s own message and log in again with your password. Now <b>Nexa Avro</b>, <b>Nexa Bijoy 52 (Phonetic)</b>, <b>Nexa Bijoy 52</b> and <b>Nexa Voice</b> are in the input menu and keep working after every restart.
 4. If macOS says it can’t open the app the first time (it isn’t notarized with a paid Apple account): <b>right-click Nexa Keyboard › Open › Open</b>. On macOS 15 or later, open <b>System Settings › Privacy &amp; Security</b> and click <b>Open Anyway</b>.
 5. Switch with <b>Control + Space</b> or from the input menu in the menu bar.
 
-**Updating later?** Windows and Mac update in the background and show What’s New afterwards. Android downloads the update and shows an <b>Update ready</b> notification — tap <b>Install</b> once. Your settings always stay. (Mac, coming from 1.0.3: after the update, log out once so the two new inputs appear.)
+**Updating later?** Windows updates silently in the background and shows What’s New afterwards. The Mac updates in the background, then shows What’s New with one <b>Log out</b> button, so log out once and log in again. Android downloads the update and shows an <b>Update ready</b> notification, so tap <b>Install</b> once. iPhone: install the new <code>.ipa</code> the same way as the first time. Your settings always stay.
 
 ## FAQ
 
@@ -430,7 +478,7 @@ Real screenshots of version 1.0.4 (taken on the build machines: Android emulator
 
 <details>
 <summary><b>Why do I have to log out on the Mac?</b></summary>
-<br>macOS adds new input methods to the input menu at log-in. Logging out once after installing means every Nexa input is there — without the “enable input method” pop-up appearing again and again.
+<br>macOS only loads new or updated input methods properly at log-in. That’s why every install and every update ends with a single <b>Log out</b> button. After you log in again, every Nexa input is in the input menu and works, with no repeated “enable input method” pop-up.
 </details>
 
 <details>
