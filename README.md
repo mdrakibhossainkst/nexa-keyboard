@@ -17,7 +17,7 @@
 <p align="center">
   <a href="https://nexakeyboard.pages.dev/"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">Download</a> &nbsp;·&nbsp;
-  <a href="#whats-new-in-105">What’s new</a> &nbsp;·&nbsp;
+  <a href="#whats-new-in-106">What’s new</a> &nbsp;·&nbsp;
   <a href="#features">Features</a> &nbsp;·&nbsp;
   <a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
   <a href="#layouts">Layouts</a> &nbsp;·&nbsp;
@@ -48,42 +48,43 @@
   </tr>
 </table>
 
-## What’s new in 1.0.5
+## What’s new in 1.0.6
 
-<sub>1.0.5 fixes what real-device testing of 1.0.4 found in <b>Nexa Voice</b>. Everything else stays as in 1.0.4 (see <a href="#features">Features</a>).</sub>
+<sub>1.0.6 makes <b>Nexa Avro</b> and <b>Nexa বিজয় ৫২ (ফোনেটিক)</b> follow the official OmicronLab phonetic guide exactly, adds a phone-style number pad on Android and iPhone, and lets you choose how many suggestions the computer bar shows. 1.0.5’s Nexa Voice fixes stay (see <a href="#features">Features</a>).</sub>
 
 <table>
   <tr>
-    <td width="50%" valign="top"><b>Android and iPhone</b>
+    <td width="50%" valign="top"><b>Nexa Avro follows the official guide</b> <sub>(all devices)</sub>
       <ul>
-        <li><b>Nexa Voice never stops by itself</b>: it starts when you switch to it and keeps listening, whether you speak, pause or say something it doesn't understand. There's no more “Didn’t catch that”</li>
-        <li>The mic turns off only with the middle mic button (tap it again to carry on) or when you leave Nexa Voice (ABC, a spacebar swipe or another layout)</li>
-        <li>iPhone: the Nexa app keeps listening in the background and types each phrase straight into the keyboard, with no <b>Send to keyboard</b> step</li>
-        <li>iPhone: offline Bangla, English and Auto voice typing now type the words you speak</li>
+        <li><code>c</code> = চ, <code>ch</code> = ছ (<code>chobi</code> → ছবি), <code>kx</code> = ক্ষ, <code>nk</code> = ঙ্ক</li>
+        <li><code>rr</code> before a consonant gives রেফ (<code>orrtho</code> → অর্থ); <code>J</code> = জ় (shown as জ in Nexa বিজয় ৫২ — SutonnyMJ has no জ়)</li>
+        <li>Lowercase <code>oi</code> / <code>ou</code> = ই / উ (<code>boi</code> → বই); <code>OI</code> / <code>OU</code> give ঐ / ঔ (<code>bOI</code> → বৈ)</li>
+        <li><code>y</code> at the start of a word = ইয় (<code>yahoo</code> → ইয়াহু); <code>a</code> after a vowel = য়া; the guide’s accent rules and new conjuncts</li>
+        <li><code>.`</code> types a real dot “.” and <code>:`</code> an English colon “:” (plain “.” is still । and “:” still ঃ)</li>
+        <li>When what you typed is a real word, that exact word is suggested first</li>
       </ul>
     </td>
-    <td width="50%" valign="top"><b>Voice prompts (all platforms)</b>
+    <td width="50%" valign="top"><b>Android and iPhone: number pad</b>
       <ul>
-        <li><b>Download a language</b> and <b>Allow the microphone</b> close the moment you tap or click them, and the page or the settings open</li>
-        <li>They appear only while a language or the microphone permission is really missing, each time you switch to Nexa Voice, and never once both are set</li>
-        <li>When you allow the microphone, Nexa Voice starts listening by itself</li>
+        <li><b>123</b> now sits on the top toolbar, always visible, and is highlighted while the pad is open. Tap it again (or <b>ABC</b>) to go back</li>
+        <li>A new number pad laid out like a phone dialler: + − * / , . and a big 0</li>
+        <li>Bangla layouts and Nexa Avro type ০–৯; English types 0–9. Real number fields on Android always get 0–9</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top"><b>Windows</b>
       <ul>
-        <li>A <b>redesigned voice bar</b> with the language picker, live level meter and clear states, in light and dark</li>
-        <li>The bar <b>hides when you switch</b> to any other input, and the microphone stops</li>
-        <li><b>No automatic pause</b>: it keeps listening until you press <b>Esc</b>. Press <b>Esc</b> again (or ▶) to resume</li>
-        <li>The <b>speech engine comes with the installer</b>, so “This speech engine could not be installed” is gone, and voice-language downloads retry and resume by themselves</li>
+        <li><b>Number of suggestions</b> in Settings: 1 to 9 (default 4). The bar shows fewer when fewer fit, and its width follows the count</li>
+        <li>After every install and every update Nexa Keyboard starts in <b>English</b>; you switch to Bangla yourself. A normal restart keeps the layout you used last</li>
+        <li>The NumPad “.” key types a dot; a digit typed after a word stays in the word</li>
       </ul>
     </td>
     <td width="50%" valign="top"><b>Mac</b>
       <ul>
-        <li>Every install and every update ends with <b>one button: Log out</b> (no Done). Log in again, and all four inputs work</li>
-        <li>The same <b>redesigned voice bar</b>; it hides when you switch input and has no automatic pause (<b>Esc</b> pauses and resumes)</li>
-        <li>Still one <code>.dmg</code> for Apple Silicon and Intel, with no <code>.pkg</code></li>
+        <li><b>Number of suggestions</b> in Preferences: 1 to 9 (default 4), fewer when fewer fit; pick with 1–9</li>
+        <li>The NumPad “.” key types a dot</li>
+        <li>Install and update still end with one button, <b>Log out</b></li>
       </ul>
     </td>
   </tr>
@@ -101,7 +102,20 @@
 
 ## Screenshots
 
-Real screenshots taken on the build machines (Android emulator, iPhone simulator, Windows and macOS runners): the new Nexa Voice screens are from version 1.0.5, and the rest are from 1.0.4, which 1.0.5 doesn’t change. On GitHub, images with a light and a dark version follow your theme.
+Real screenshots taken on the build machines (Android emulator, iPhone simulator, Windows and macOS runners): the number pad, the new Nexa Avro rules and the suggestion setting are from version 1.0.6, the Nexa Voice screens from 1.0.5, and the rest from 1.0.4. On GitHub, images with a light and a dark version follow your theme.
+
+**Android** <sub>(new in 1.0.6)</sub>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v106-toolbar-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v106-toolbar-light.webp" width="197" alt="Android 1.0.6: 123 now sits on the top toolbar, always visible"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v106-numpad-avro-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v106-numpad-avro-light.webp" width="197" alt="Android 1.0.6: the new number pad in Nexa Avro types Bangla digits"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v106-numpad-english-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v106-numpad-english-light.webp" width="197" alt="Android 1.0.6: the number pad in English types 0 to 9"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v106-newrules-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v106-newrules-light.webp" width="197" alt="Android 1.0.6: Nexa Avro follows the official guide, orrtho gives অর্থ and chobi gives ছবি"></picture>
+</p>
+<p align="center"><sub>123 on the toolbar &nbsp;·&nbsp; Number pad: ০–৯ in Nexa Avro, 0–9 in English &nbsp;·&nbsp; New Nexa Avro rules (chobi → ছবি)</sub></p>
 
 **Android** <sub>(Nexa Voice in 1.0.5)</sub>
 
@@ -173,6 +187,19 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
 </p>
 <p align="center"><sub>Home &nbsp;·&nbsp; Settings &nbsp;·&nbsp; Notification prompt on first open &nbsp;·&nbsp; About</sub></p>
 
+**iPhone** <sub>(new in 1.0.6)</sub>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v106-toolbar-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v106-toolbar-light.webp" width="197" alt="iPhone 1.0.6: 123 on the top toolbar"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v106-numpad-avro-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v106-numpad-avro-light.webp" width="197" alt="iPhone 1.0.6: the new number pad in Nexa Avro types Bangla digits"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v106-numpad-english-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v106-numpad-english-light.webp" width="197" alt="iPhone 1.0.6: the number pad in English types 0 to 9"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v106-newrules-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v106-newrules-light.webp" width="197" alt="iPhone 1.0.6: Nexa Avro typing আমি বই ছবি অর্ক ইয়াহু with the new rules"></picture>
+</p>
+<p align="center"><sub>123 on the toolbar &nbsp;·&nbsp; Number pad in Nexa Avro and English &nbsp;·&nbsp; New Nexa Avro rules</sub></p>
+
 **iPhone** <sub>(Nexa Voice in 1.0.5)</sub>
 
 <p align="center">
@@ -235,6 +262,18 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
 **Windows**
 
 <p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v106-suggestions-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v106-suggestions-light.webp" width="600" alt="Windows 1.0.6: Settings, Number of suggestions 1 to 9, and the bar with 1, 2, 4 and 9 suggestions"></picture>
+</p>
+<p align="center"><sub>New in 1.0.6: choose 1 to 9 suggestions (default 4) — the bar shows fewer when fewer fit</sub></p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v106-english-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v106-english-light.webp" width="400" alt="Windows 1.0.6: after install or update the tray list starts on Windows English"></picture>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v106-restart-light.webp" width="400" alt="Windows 1.0.6: after a normal restart the last layout, Nexa Avro, is kept">
+</p>
+<p align="center"><sub>After every install or update: English &nbsp;·&nbsp; After a restart: the layout you used last</sub></p>
+
+<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v105-voice-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v105-voice-light.webp" width="600" alt="Windows 1.0.5: the redesigned Nexa Voice bar, listening, with Settings and Nexa Voice and the engine built in"></picture>
 </p>
 <p align="center"><sub>New in 1.0.5: the redesigned Nexa Voice bar (Esc pauses and resumes; it hides when you switch input)</sub></p>
@@ -257,6 +296,16 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
 <p align="center"><sub>Speech typed at the cursor &nbsp;·&nbsp; Clipboard history (press again to hide)</sub></p>
 
 **Mac**
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v106-suggestions-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v106-suggestions-light.webp" width="600" alt="Mac 1.0.6: Preferences, Number of suggestions 1 to 9, and the candidate bar with 1, 2, 4, 5 and 9 suggestions"></picture>
+</p>
+<p align="center"><sub>New in 1.0.6: choose 1 to 9 suggestions (default 4) in Preferences</sub></p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v106-live-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v106-live-light.webp" width="600" alt="Mac 1.0.6: the real candidate bar while typing, default 4 and set to 9"></picture>
+</p>
+<p align="center"><sub>While typing: the default 4 suggestions, and 9 when you choose 9</sub></p>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v105-logout-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v105-logout-light.webp" width="600" alt="Mac 1.0.5: the installer and the update both end with one button, Log out"></picture>
@@ -296,7 +345,7 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
       <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/keyboard.svg" width="36" alt=""><br>
       <b>Typing (everywhere)</b>
       <ul>
-        <li><b>Nexa Avro</b> phonetic: type “ami” and get আমি; “:” gives ঃ (du:kh → দুঃখ)</li>
+        <li><b>Nexa Avro</b> phonetic, following the official OmicronLab phonetic guide: type “ami” and get আমি; “:” gives ঃ (du:kh → দুঃখ), <code>.`</code> and <code>:`</code> give “.” and “:”</li>
         <li>The English word you typed is always offered too</li>
         <li>Punctuation joins the word: <code>ami.</code> → আমি।</li>
         <li>Remembers the spelling you pick and offers it first next time</li>
@@ -324,7 +373,7 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
       <ul>
         <li>Clean, Jolpai-inspired design; the tool row (settings, emoji, clipboard, edit, translate, more) is shown by default, suggestions take its place while you type</li>
         <li>Layouts English (default), Nexa Avro, জাতীয়, প্রভাত and Nexa Voice — turn any on or off; swipe the spacebar to switch</li>
-        <li>Hold the spacebar and slide to move the cursor; Bangla layouts type ০–৯</li>
+        <li>Hold the spacebar and slide to move the cursor; <b>123</b> on the toolbar opens a phone-style number pad (০–৯ in Bangla layouts, 0–9 in English)</li>
         <li>Long-press X / C / V to cut / copy / paste, Z to undo, Shift + Z to redo</li>
         <li>338 Quick Themes, a custom theme builder, a theme from your own photo, Bangladeshi occasion themes and theme sharing as a text code</li>
         <li>Updates: downloads in the background, then an <b>Update ready</b> notification — tap <b>Install</b> once</li>
@@ -335,7 +384,7 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
       <b>iPhone</b> <sub>(iOS 15 or newer)</sub>
       <ul>
         <li>The same design and layouts as Android: English (default), Nexa Avro, প্রভাত, জাতীয় and Nexa Voice</li>
-        <li>Suggestions, tool row, emoji, clipboard, edit panel, themes and Translate</li>
+        <li>Suggestions, tool row with <b>123</b> number pad, emoji, clipboard, edit panel, themes and Translate</li>
         <li>Nexa Voice: the Nexa app listens in the background (offline packs, Auto language) and the keyboard types each phrase as you speak. The middle mic button pauses and resumes</li>
         <li>The app tells you when a new version is out (install it the same way as the first time)</li>
       </ul>
@@ -348,7 +397,7 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
       <ul>
         <li>Inputs: <b>Nexa Avro</b>, <b>Nexa Bijoy 52 (Phonetic)</b>, <b>Nexa Bijoy 52</b> (classic keys) and <b>Nexa Voice</b>; when Nexa is off you type with Windows’ own English</li>
         <li><b>Left-click the tray icon</b> for the input list; <b>Ctrl+Alt+1 … 5</b> pick an input directly, <b>Ctrl+Alt+B</b> turns Nexa on / off (all changeable in Settings)</li>
-        <li>Slim suggestion bar under the cursor in the Anek Bangla font</li>
+        <li>Slim suggestion bar under the cursor in the Anek Bangla font — choose 1 to 9 suggestions (default 4)</li>
         <li>Unicode ⇄ Bijoy in place (<b>Ctrl+Alt+Shift+X</b>), clipboard history (<b>Ctrl+Alt+Shift+H</b>, press again to hide), Bangla date (<b>Ctrl+Alt+Shift+D</b>), emoji picker (<b>Ctrl+Alt+E</b>)</li>
         <li>Your own text shortcuts, a floating Bijoy 52 key chart; password boxes switch to English</li>
         <li><code>.exe</code> and <code>.msi</code> installers; silent background updates</li>
@@ -360,7 +409,7 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
       <ul>
         <li>A real macOS input method with four inputs: <b>Nexa Avro</b>, <b>Nexa Bijoy 52 (Phonetic)</b>, <b>Nexa Bijoy 52</b> and <b>Nexa Voice</b> (English is macOS’s own ABC)</li>
         <li>Install from the <code>.dmg</code> for your account only, with no password. The last screen has one button, <b>Log out</b>. Logging out is required after every install and update</li>
-        <li>Slim candidate bar, horizontal or vertical — pick with the arrow keys or 1–9</li>
+        <li>Slim candidate bar, horizontal or vertical, showing 1 to 9 suggestions (default 4) — pick with the arrow keys or 1–9</li>
         <li>Unicode ⇄ Bijoy (<b>⌃⌥X</b>), clipboard history (<b>⌃⌥H</b>, press again to hide), Bangla date (<b>⌃⌥D</b>), emoji picker (<b>⌃⌥E</b>), Bijoy 52 key chart</li>
         <li>Switch with macOS <b>⌃Space</b> or the input menu; silent background updates</li>
       </ul>
@@ -398,10 +447,10 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
 
 | Platform | File | Needs |
 |---|---|---|
-| Android | `NexaKeyboard-1.0.5-android.apk` (24.0 MB) | Android 7.0 or newer, on an ARM phone (almost every phone) |
-| iPhone | `NexaKeyboard-1.0.5-ios.ipa` (16.0 MB) | iOS 15 or newer; installed with TrollStore, iloader or SideStore |
-| Windows | `NexaKeyboard-1.0.5-windows-x64-setup.exe` (6.9 MB) or `NexaKeyboard-1.0.5-windows-x64.msi` (8.6 MB) | Windows 10 or 11, 64-bit |
-| Mac | `NexaKeyboard-1.0.5-mac-universal.dmg` (23.7 MB) | macOS 11 or newer — Apple Silicon and Intel |
+| Android | `NexaKeyboard-1.0.6-android.apk` (24.0 MB) | Android 7.0 or newer, on an ARM phone (almost every phone) |
+| iPhone | `NexaKeyboard-1.0.6-ios.ipa` (16.0 MB) | iOS 15 or newer; installed with TrollStore, iloader or SideStore |
+| Windows | `NexaKeyboard-1.0.6-windows-x64-setup.exe` (6.9 MB) or `NexaKeyboard-1.0.6-windows-x64.msi` (8.6 MB) | Windows 10 or 11, 64-bit |
+| Mac | `NexaKeyboard-1.0.6-mac-universal.dmg` (23.7 MB) | macOS 11 or newer — Apple Silicon and Intel |
 
 ## Get started
 
@@ -414,7 +463,7 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
 
 **iPhone** (iOS 15 or newer)
 
-1. Download <code>NexaKeyboard-1.0.5-ios.ipa</code> from the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a>. It is not on the App Store (that needs a paid Apple developer account), so it is installed from the file:
+1. Download <code>NexaKeyboard-1.0.6-ios.ipa</code> from the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a>. It is not on the App Store (that needs a paid Apple developer account), so it is installed from the file:
    - <b>iOS 15 – 16.6.1:</b> open the <code>.ipa</code> with <b>TrollStore</b> and tap <b>Install</b>. It stays installed for good.
    - <b>Newer iOS:</b> install it with <b>iloader</b> (“Import IPA”, from a computer) or <b>SideStore</b>, using your free Apple ID. Turn on <b>Settings › Privacy &amp; Security › Developer Mode</b> when asked. With a free Apple ID the app must be <b>re-signed every 7 days</b> (SideStore can refresh it for you).
 2. Open <b>Settings › General › Keyboard › Keyboards › Add New Keyboard…</b> and choose <b>Nexa Keyboard</b>.
@@ -441,12 +490,12 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
 
 1. Download the <code>-setup.exe</code> or the <code>.msi</code> (both install the same app — use only one) and open it.
 2. If Windows shows “Windows protected your PC” (Unknown publisher), click <b>More info › Run anyway</b>. Nexa Keyboard isn’t signed with a paid certificate.
-3. Click through the installer — no administrator rights and nothing else to install. Nexa Keyboard sits in the tray (bottom right) and starts by itself every time you sign in.
+3. Click through the installer — no administrator rights and nothing else to install. Nexa Keyboard sits in the tray (bottom right), starts in English after installing, and starts by itself every time you sign in.
 4. <b>Left-click the tray icon</b> and pick Windows English, Nexa Avro, Nexa Bijoy 52 (Phonetic), Nexa Bijoy 52 or Nexa Voice. Or press <b>Ctrl+Alt+B</b> to turn Nexa on or off.
 
 **Mac** (macOS 11 or newer)
 
-1. Download <code>NexaKeyboard-1.0.5-mac-universal.dmg</code> and open it.
+1. Download <code>NexaKeyboard-1.0.6-mac-universal.dmg</code> and open it.
 2. Double-click <b>Nexa Keyboard</b> in the window that opens, then click <b>Install</b>. It installs for your account only — no password — and adds all four inputs at once.
 3. The last screen has only one button, <b>Log out</b>. Logging out is required on every Mac. Save your work, click <b>Log out</b>, confirm macOS’s own message and log in again with your password. Now <b>Nexa Avro</b>, <b>Nexa Bijoy 52 (Phonetic)</b>, <b>Nexa Bijoy 52</b> and <b>Nexa Voice</b> are in the input menu and keep working after every restart.
 4. If macOS says it can’t open the app the first time (it isn’t notarized with a paid Apple account): <b>right-click Nexa Keyboard › Open › Open</b>. On macOS 15 or later, open <b>System Settings › Privacy &amp; Security</b> and click <b>Open Anyway</b>.
@@ -497,8 +546,18 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
 </details>
 
 <details>
-<summary><b>How do I type an English colon in Nexa Avro?</b></summary>
-<br>In Nexa Avro “:” always gives ঃ. On Android and iPhone, long-press the colon key in the ?123 panel and pick “:”. Or switch to English.
+<summary><b>How do I type an English colon or a dot in Nexa Avro?</b></summary>
+<br>In Nexa Avro “:” gives ঃ and “.” gives । — type <code>:`</code> for “:” and <code>.`</code> for “.”. On Android and iPhone you can also long-press the colon key in the ?123 panel, or use the “.” on the number pad. On a computer the NumPad “.” key types a dot.
+</details>
+
+<details>
+<summary><b>Why does “ch” give ছ now?</b></summary>
+<br>From 1.0.6 Nexa Avro and Nexa বিজয় ৫২ (ফোনেটিক) follow the official OmicronLab phonetic guide: <code>c</code> = চ, <code>ch</code> = ছ, lowercase <code>oi</code> / <code>ou</code> = ই / উ and <code>OI</code> / <code>OU</code> = ঐ / ঔ. Suggestions and your learned words still help with common spellings.
+</details>
+
+<details>
+<summary><b>Windows started in English after the update.</b></summary>
+<br>That is intended: after every install and update Nexa Keyboard starts in English, and you pick Nexa Avro or another input from the tray or with Ctrl+Alt+2…5. After a normal restart it keeps the input you used last.
 </details>
 
 <details>
