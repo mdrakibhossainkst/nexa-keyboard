@@ -17,7 +17,7 @@
 <p align="center">
   <a href="https://nexakeyboard.pages.dev/"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">Download</a> &nbsp;·&nbsp;
-  <a href="#whats-new-in-106">What’s new</a> &nbsp;·&nbsp;
+  <a href="#whats-new-in-108">What’s new</a> &nbsp;·&nbsp;
   <a href="#features">Features</a> &nbsp;·&nbsp;
   <a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
   <a href="#layouts">Layouts</a> &nbsp;·&nbsp;
@@ -48,7 +48,46 @@
   </tr>
 </table>
 
-## What’s new in 1.0.7
+## What’s new in 1.0.8
+
+<sub>1.0.8 fixes the update check that showed “HTTP 403” or “offline?”, puts the Emoji and Clipboard panels inside the keyboard, brings the full emoji set with skin tones, keeps pinned clips forever and turns on the Android AI writing tools. Suggestions now stay until you press Space. Everything from 1.0.7 stays (see <a href="#whats-new-in-107">below</a>).</sub>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>All platforms</b>
+      <ul>
+        <li><b>Update check fixed</b>: Nexa asks its own update server first and GitHub only as a fallback, so the shared-network limit behind “HTTP 403” / “offline?” no longer blocks it</li>
+        <li>Clear messages: “Update server is busy — please try again in a little while”, and “No internet connection” only when there really is none. Background checks retry quietly</li>
+        <li><b>Pinned clipboard items are never deleted</b> — not by auto-clear, <b>Clear</b> or the history limit</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top"><b>Android and iPhone</b>
+      <ul>
+        <li><b>Emoji and Clipboard open inside the keyboard</b>, like the 123 pad — same height, emoji search kept</li>
+        <li><b>Swipe</b> the emoji grid for the next or previous category</li>
+        <li><b>Full Unicode emoji set</b> (about 1,900), only the ones your phone can draw; search and Recents</li>
+        <li><b>Skin tones</b>: long-press 👍 or 👋 and pick a tone — remembered next time</li>
+        <li><b>Suggestions stay until Space</b> (or Enter / punctuation) in every layout</li>
+        <li>Backup and restore brings back settings, learned words, pinned clips and custom themes</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>Android</b>
+      <ul>
+        <li><b>AI writing tools are on</b>: fix grammar, rewrite, translate and reply — no API key needed. Only the text you choose is sent; never in private mode or password fields</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top"><b>Windows</b> &nbsp;·&nbsp; <b>Mac</b>
+      <ul>
+        <li>Settings shows the real reason when an update check fails — no more “HTTP 403” or wrong “offline?”</li>
+        <li>The input chip at the left of the suggestion bar is now a rounded square</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### What’s new in 1.0.7
 
 <sub>1.0.7 fixes what was found on real phones in 1.0.6: the number pad keeps the keyboard height, iPhone’s Nexa Voice types into any app, Android’s Install button works, Back keeps your place, and Themes are reworked so every theme is fully customisable. Every app now has <b>Support the developer</b>, and the logo is crisp everywhere as a rounded square. 1.0.6’s OmicronLab rules for <b>Nexa Avro</b> and the suggestion setting stay (see <a href="#features">Features</a>).</sub>
 
@@ -101,7 +140,62 @@
 
 ## Screenshots
 
-Real screenshots taken on the build machines (Android emulator, iPhone simulator, Windows and macOS runners): the screens marked 1.0.7 are from version 1.0.7, the number pad toolbar, Nexa Avro rules and suggestion setting from 1.0.6, the Nexa Voice screens from 1.0.5, and the rest from 1.0.4. On GitHub, images with a light and a dark version follow your theme.
+Real screenshots taken on the build machines (Android emulator, iPhone simulator, Windows and macOS runners): the screens marked 1.0.8 are from version 1.0.8, those marked 1.0.7 from 1.0.7, the number pad toolbar, Nexa Avro rules and suggestion setting from 1.0.6, the Nexa Voice screens from 1.0.5, and the rest from 1.0.4. On GitHub, images with a light and a dark version follow your theme.
+
+**Android** <sub>(new in 1.0.8)</sub>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v108-emoji-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v108-emoji-light.webp" width="197" alt="Android 1.0.8: the Emoji panel opens inside the keyboard, at the same height as the letters, with emoji search"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v108-swipe-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v108-swipe-light.webp" width="197" alt="Android 1.0.8: swipe the emoji grid to go to the next category"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v108-tones-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v108-tones-light.webp" width="197" alt="Android 1.0.8: long-press an emoji to pick one of five skin tones"></picture>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v108-search-light.webp" width="197" alt="Android 1.0.8: emoji search, thumbs finds 👍 and 👎">
+</p>
+<p align="center"><sub>Emoji inside the keyboard &nbsp;·&nbsp; Swipe for the next category &nbsp;·&nbsp; Skin tones &nbsp;·&nbsp; Search the full set</sub></p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v108-clip-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v108-clip-light.webp" width="197" alt="Android 1.0.8: the Clipboard panel inside the keyboard, with a pinned item"></picture>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v108-stay-light.webp" width="197" alt="Android 1.0.8: suggestions stay on screen after a pause, until you press Space">
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v108-ai-light.webp" width="197" alt="Android 1.0.8: AI tools fixed the grammar, I has a apple became I have an apple">
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v108-busy-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v108-busy-light.webp" width="197" alt="Android 1.0.8: Updates says Update server is busy, please try again in a little while, instead of HTTP 403"></picture>
+</p>
+<p align="center"><sub>Clipboard inside, pins kept forever &nbsp;·&nbsp; Suggestions stay until Space &nbsp;·&nbsp; AI writing tools &nbsp;·&nbsp; Clear update messages</sub></p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v108-backup-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v108-backup-light.webp" width="197" alt="Android 1.0.8: Backup and restore, save all settings, shortcuts and learned words"></picture>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v108-restored-light.webp" width="197" alt="Android 1.0.8: after a restore the pinned clipboard item is back">
+</p>
+<p align="center"><sub>Backup &amp; restore &nbsp;·&nbsp; Pinned clip back after restore</sub></p>
+
+**iPhone** <sub>(new in 1.0.8)</sub>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v108-emoji-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v108-emoji-light.webp" width="197" alt="iPhone 1.0.8: the Emoji panel inside the keyboard, at the same height as the letters"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v108-tones-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v108-tones-light.webp" width="197" alt="iPhone 1.0.8: long-press 👍 for five skin tones"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v108-search-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v108-search-light.webp" width="197" alt="iPhone 1.0.8: emoji search, cat finds the cat faces"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v108-clip-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v108-clip-light.webp" width="197" alt="iPhone 1.0.8: the Clipboard panel inside the keyboard, pinned note kept forever"></picture>
+</p>
+<p align="center"><sub>Emoji inside the keyboard &nbsp;·&nbsp; Skin tones &nbsp;·&nbsp; Emoji search &nbsp;·&nbsp; Clipboard inside, pins kept</sub></p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v108-clipapp-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v108-clipapp-light.webp" width="197" alt="iPhone 1.0.8: Clipboard settings, auto-clear never deletes pinned clips"></picture>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v108-stay-light.webp" width="197" alt="iPhone 1.0.8: suggestions stay while you type, until you press Space">
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v108-busy-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v108-busy-light.webp" width="197" alt="iPhone 1.0.8: Updates says Update server is busy, please try again in a little while"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v108-backup-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v108-backup-light.webp" width="197" alt="iPhone 1.0.8: Backup, create a backup or restore from a file or the clipboard"></picture>
+</p>
+<p align="center"><sub>Pinned clips survive auto-clear &nbsp;·&nbsp; Suggestions stay until Space &nbsp;·&nbsp; Clear update messages &nbsp;·&nbsp; Backup &amp; restore</sub></p>
 
 **Android** <sub>(new in 1.0.7)</sub>
 
@@ -309,6 +403,11 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
 **Windows**
 
 <p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v108-updates-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v108-updates-light.webp" width="600" alt="Windows 1.0.8: Updates and privacy says Update server is busy, try again in a little while; clipboard history keeps the pinned item after Clear; the suggestion-bar chip is a rounded square"></picture>
+</p>
+<p align="center"><sub>New in 1.0.8: clear update messages &nbsp;·&nbsp; pinned clip kept after Clear &nbsp;·&nbsp; rounded-square bar chip</sub></p>
+
+<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v107-support-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v107-support-light.webp" width="600" alt="Windows 1.0.7: Settings, Support the developer with bKash, Nagad and Rocket, and the tray list with rounded-square chips"></picture>
 </p>
 <p align="center"><sub>New in 1.0.7: Support the developer (click a number to copy it) &nbsp;·&nbsp; rounded-square input chips</sub></p>
@@ -353,6 +452,11 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
 <p align="center"><sub>Speech typed at the cursor &nbsp;·&nbsp; Clipboard history (press again to hide)</sub></p>
 
 **Mac**
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v108-updates-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v108-updates-light.webp" width="600" alt="Mac 1.0.8: Preferences says Update server is busy, please try again in a little while; the suggestion-bar chip is a rounded square for অ and ফো"></picture>
+</p>
+<p align="center"><sub>New in 1.0.8: clear update messages &nbsp;·&nbsp; rounded-square chip in the suggestion bar</sub></p>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v107-support-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v107-support-light.webp" width="600" alt="Mac 1.0.7: Preferences, the Support tab with bKash, Nagad and Rocket, and the General tab with rounded-square input chips"></picture>
@@ -412,7 +516,7 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
         <li>Punctuation joins the word: <code>ami.</code> → আমি।</li>
         <li>Remembers the spelling you pick and offers it first next time</li>
         <li>Autocorrect for common chat spellings (<code>korsi</code> → করছি)</li>
-        <li>Next-word suggestions; emoji suggestions while you type</li>
+        <li>Next-word suggestions; emoji suggestions while you type; suggestions stay until you press Space</li>
         <li>Personal dictionary that learns your words and stays on your device</li>
         <li>App in English (default) or বাংলা, light or dark</li>
       </ul>
@@ -438,6 +542,9 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
         <li>Hold the spacebar and slide to move the cursor; <b>123</b> on the toolbar opens a phone-style number pad (০–৯ in Bangla layouts, 0–9 in English)</li>
         <li>Long-press X / C / V to cut / copy / paste, Z to undo, Shift + Z to redo</li>
         <li>Quick Themes, photo, nature and Bangladeshi occasion themes — every one fully customisable (key shape, colours, your own photo or video), with the preview pinned on top; theme from your own photo and theme sharing as a text code</li>
+        <li>Full Unicode emoji set with skin tones and swipe between categories; Emoji and Clipboard open inside the keyboard; pinned clips are kept forever</li>
+        <li><b>AI writing tools</b> (grammar, rewrite, translate, reply) — no API key needed</li>
+        <li>Backup and restore of settings, learned words, pinned clips and custom themes</li>
         <li>Updates: downloads in the background, then an <b>Update ready</b> notification — tap <b>Install</b> once and Android’s installer opens</li>
       </ul>
     </td>
@@ -446,7 +553,7 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
       <b>iPhone</b> <sub>(iOS 15 or newer)</sub>
       <ul>
         <li>The same design and layouts as Android: English (default), Nexa Avro, প্রভাত, জাতীয় and Nexa Voice</li>
-        <li>Suggestions, tool row with <b>123</b> number pad, emoji, clipboard, edit panel, themes and Translate</li>
+        <li>Suggestions, tool row with <b>123</b> number pad, emoji (full Unicode set with skin tones), clipboard (pinned clips kept forever), edit panel, themes and Translate</li>
         <li>Nexa Voice types into any app (needs Allow Full Access); the microphone is on only in Nexa Voice. Bangla and Auto use the Nexa app in the background (offline packs). The middle mic button pauses and resumes</li>
         <li>Every theme fully customisable, including your own photo or video background</li>
         <li>The app tells you when a new version is out (install it the same way as the first time)</li>
@@ -510,10 +617,10 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
 
 | Platform | File | Needs |
 |---|---|---|
-| Android | `NexaKeyboard-1.0.7-android.apk` (24.0 MB) | Android 7.0 or newer, on an ARM phone (almost every phone) |
-| iPhone | `NexaKeyboard-1.0.7-ios.ipa` (16.2 MB) | iOS 15 or newer; installed with TrollStore, iloader or SideStore |
-| Windows | `NexaKeyboard-1.0.7-windows-x64-setup.exe` (7.4 MB) or `NexaKeyboard-1.0.7-windows-x64.msi` (10.3 MB) | Windows 10 or 11, 64-bit |
-| Mac | `NexaKeyboard-1.0.7-mac-universal.dmg` (23.8 MB) | macOS 11 or newer — Apple Silicon and Intel |
+| Android | `NexaKeyboard-1.0.8-android.apk` (24.0 MB) | Android 7.0 or newer, on an ARM phone (almost every phone) |
+| iPhone | `NexaKeyboard-1.0.8-ios.ipa` (16.4 MB) | iOS 15 or newer; installed with TrollStore, iloader or SideStore |
+| Windows | `NexaKeyboard-1.0.8-windows-x64-setup.exe` (7.4 MB) or `NexaKeyboard-1.0.8-windows-x64.msi` (10.3 MB) | Windows 10 or 11, 64-bit |
+| Mac | `NexaKeyboard-1.0.8-mac-universal.dmg` (23.9 MB) | macOS 11 or newer — Apple Silicon and Intel |
 
 ## Get started
 
@@ -526,7 +633,7 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
 
 **iPhone** (iOS 15 or newer)
 
-1. Download <code>NexaKeyboard-1.0.7-ios.ipa</code> from the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a>. It is not on the App Store (that needs a paid Apple developer account), so it is installed from the file:
+1. Download <code>NexaKeyboard-1.0.8-ios.ipa</code> from the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a>. It is not on the App Store (that needs a paid Apple developer account), so it is installed from the file:
    - <b>iOS 15 – 16.6.1:</b> open the <code>.ipa</code> with <b>TrollStore</b> and tap <b>Install</b>. It stays installed for good.
    - <b>Newer iOS:</b> install it with <b>iloader</b> (“Import IPA”, from a computer) or <b>SideStore</b>, using your free Apple ID. Turn on <b>Settings › Privacy &amp; Security › Developer Mode</b> when asked. With a free Apple ID the app must be <b>re-signed every 7 days</b> (SideStore can refresh it for you).
 2. Open <b>Settings › General › Keyboard › Keyboards › Add New Keyboard…</b> and choose <b>Nexa Keyboard</b>.
@@ -558,7 +665,7 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
 
 **Mac** (macOS 11 or newer)
 
-1. Download <code>NexaKeyboard-1.0.7-mac-universal.dmg</code> and open it.
+1. Download <code>NexaKeyboard-1.0.8-mac-universal.dmg</code> and open it.
 2. Double-click <b>Nexa Keyboard</b> in the window that opens, then click <b>Install</b>. It installs for your account only — no password — and adds all four inputs at once.
 3. The last screen has only one button, <b>Log out</b>. Logging out is required on every Mac. Save your work, click <b>Log out</b>, confirm macOS’s own message and log in again with your password. Now <b>Nexa Avro</b>, <b>Nexa Bijoy 52 (Phonetic)</b>, <b>Nexa Bijoy 52</b> and <b>Nexa Voice</b> are in the input menu and keep working after every restart.
 4. If macOS says it can’t open the app the first time (it isn’t notarized with a paid Apple account): <b>right-click Nexa Keyboard › Open › Open</b>. On macOS 15 or later, open <b>System Settings › Privacy &amp; Security</b> and click <b>Open Anyway</b>.
@@ -575,7 +682,7 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
 
 <details>
 <summary><b>Does it send what I type anywhere?</b></summary>
-<br>No. Typing, suggestions and word learning happen on your device. Nothing you type is ever uploaded. See <a href="#privacy">Privacy</a>.
+<br>No. Typing, suggestions and word learning happen on your device. Nothing you type is uploaded — the only exception is text you yourself choose for Translate or the Android AI tools. See <a href="#privacy">Privacy</a>.
 </details>
 
 <details>
@@ -649,9 +756,10 @@ Nexa Keyboard is free, with no ads — and it always will be. If it helps you, a
 - Everything you type — letters, words, suggestions, your learned words, clipboard and typing statistics — stays on your device and is never sent anywhere.
 - On Android, password fields switch to private mode: nothing is learned or saved.
 - **Anonymous usage count:** once a day, each app sends a random install ID, the app version, the OS and its version, the processor type and the app language — so the developer knows how many people use Nexa Keyboard. Never anything you type. Turn it off any time with <b>Send anonymous usage count</b> in Settings (it is on by default).
-- **Updates:** the app checks this project’s latest release for a new version and downloads it from GitHub.
+- **Updates:** the app asks Nexa’s own update page (nexakeyboard.pages.dev, which reads this project’s latest release) for a new version — GitHub directly only as a fallback — and downloads it from GitHub.
 - **Nexa Voice offline packs** run on your device: your voice is not sent anywhere. Packs are downloaded from Hugging Face the first time you choose a language. (Android’s online voice option and the iPhone app’s online option use the phone’s own speech service, which may process your voice online under its terms.)
 - **Translate** sends only the text you choose to translate.
+- **AI writing tools (Android)** send only the text you choose (your selection, or the text before the cursor) to Nexa’s server to get the result; nothing is saved there. They never work in private mode or password fields.
 
 Found a security issue? Please report it privately — see [SECURITY.md](https://github.com/mdrakibhossainkst/nexa-keyboard/blob/main/SECURITY.md).
 
