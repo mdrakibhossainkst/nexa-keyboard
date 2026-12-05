@@ -48,43 +48,42 @@
   </tr>
 </table>
 
-## What’s new in 1.0.6
+## What’s new in 1.0.7
 
-<sub>1.0.6 makes <b>Nexa Avro</b> and <b>Nexa বিজয় ৫২ (ফোনেটিক)</b> follow the official OmicronLab phonetic guide exactly, adds a phone-style number pad on Android and iPhone, and lets you choose how many suggestions the computer bar shows. 1.0.5’s Nexa Voice fixes stay (see <a href="#features">Features</a>).</sub>
+<sub>1.0.7 fixes what was found on real phones in 1.0.6: the number pad keeps the keyboard height, iPhone’s Nexa Voice types into any app, Android’s Install button works, Back keeps your place, and Themes are reworked so every theme is fully customisable. Every app now has <b>Support the developer</b>, and the logo is crisp everywhere as a rounded square. 1.0.6’s OmicronLab rules for <b>Nexa Avro</b> and the suggestion setting stay (see <a href="#features">Features</a>).</sub>
 
 <table>
   <tr>
-    <td width="50%" valign="top"><b>Nexa Avro follows the official guide</b> <sub>(all devices)</sub>
+    <td width="50%" valign="top"><b>Android and iPhone</b>
       <ul>
-        <li><code>c</code> = চ, <code>ch</code> = ছ (<code>chobi</code> → ছবি), <code>kx</code> = ক্ষ, <code>nk</code> = ঙ্ক</li>
-        <li><code>rr</code> before a consonant gives রেফ (<code>orrtho</code> → অর্থ); <code>J</code> = জ় (shown as জ in Nexa বিজয় ৫২ — SutonnyMJ has no জ়)</li>
-        <li>Lowercase <code>oi</code> / <code>ou</code> = ই / উ (<code>boi</code> → বই); <code>OI</code> / <code>OU</code> give ঐ / ঔ (<code>bOI</code> → বৈ)</li>
-        <li><code>y</code> at the start of a word = ইয় (<code>yahoo</code> → ইয়াহু); <code>a</code> after a vowel = য়া; the guide’s accent rules and new conjuncts</li>
-        <li><code>.`</code> types a real dot “.” and <code>:`</code> an English colon “:” (plain “.” is still । and “:” still ঃ)</li>
-        <li>When what you typed is a real word, that exact word is suggested first</li>
+        <li>The <b>123</b> number pad has exactly the same height as the letters — no jump up or down — and its <b>০</b> is a real Bangla ০</li>
+        <li><b>Back keeps your place</b> in Settings: come back from About, Updates or any screen to the same spot</li>
+        <li><b>Themes reworked</b>: fewer, better themes; <b>every theme is fully customisable</b> — key shape, colours, your own photo or video. The preview stays pinned at the top while you scroll</li>
+        <li><b>Support the developer</b> in Settings and About — tap a number to copy it</li>
       </ul>
     </td>
-    <td width="50%" valign="top"><b>Android and iPhone: number pad</b>
+    <td width="50%" valign="top"><b>Android</b> &nbsp;·&nbsp; <b>iPhone</b>
       <ul>
-        <li><b>123</b> now sits on the top toolbar, always visible, and is highlighted while the pad is open. Tap it again (or <b>ABC</b>) to go back</li>
-        <li>A new number pad laid out like a phone dialler: + − * / , . and a big 0</li>
-        <li>Bangla layouts and Nexa Avro type ০–৯; English types 0–9. Real number fields on Android always get 0–9</li>
+        <li>Android: <b>Install</b> in Updates now opens Android’s installer (the first time it asks to allow <b>Install unknown apps</b>)</li>
+        <li>iPhone: <b>Nexa Voice types into any app</b> and starts by itself; the microphone is on <b>only</b> in Nexa Voice, never in English or Nexa Avro</li>
+        <li>iPhone needs <b>Allow Full Access</b> for voice. Bangla voice may open the Nexa app <b>once</b>; going back is automatic below iOS 26.4, on iOS 26.4+ tap ◀ at the top-left</li>
+        <li>iPhone: your own video themes; Updates offers TrollStore or the IPA download</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top"><b>Windows</b>
       <ul>
-        <li><b>Number of suggestions</b> in Settings: 1 to 9 (default 4). The bar shows fewer when fewer fit, and its width follows the count</li>
-        <li>After every install and every update Nexa Keyboard starts in <b>English</b>; you switch to Bangla yourself. A normal restart keeps the layout you used last</li>
-        <li>The NumPad “.” key types a dot; a digit typed after a word stays in the word</li>
+        <li><b>Support the developer</b> page in Settings, and a button in About — click a number to copy it</li>
+        <li>Sharp logo at every size (16–256 px icon), as a rounded square, in the installer, Settings, About, tray and taskbar</li>
+        <li>Input chips (EN / অ / ফো / বি) are rounded squares</li>
       </ul>
     </td>
     <td width="50%" valign="top"><b>Mac</b>
       <ul>
-        <li><b>Number of suggestions</b> in Preferences: 1 to 9 (default 4), fewer when fewer fit; pick with 1–9</li>
-        <li>The NumPad “.” key types a dot</li>
-        <li>Install and update still end with one button, <b>Log out</b></li>
+        <li><b>Support</b> tab in Preferences, and a button in About — click a number to copy it</li>
+        <li>Icon and logo drawn from the vector master at every size, as a rounded square</li>
+        <li>Input chips (অ / ফো / বি) in the menu bar, Preferences and installer are rounded squares</li>
       </ul>
     </td>
   </tr>
@@ -102,7 +101,31 @@
 
 ## Screenshots
 
-Real screenshots taken on the build machines (Android emulator, iPhone simulator, Windows and macOS runners): the number pad, the new Nexa Avro rules and the suggestion setting are from version 1.0.6, the Nexa Voice screens from 1.0.5, and the rest from 1.0.4. On GitHub, images with a light and a dark version follow your theme.
+Real screenshots taken on the build machines (Android emulator, iPhone simulator, Windows and macOS runners): the screens marked 1.0.7 are from version 1.0.7, the number pad toolbar, Nexa Avro rules and suggestion setting from 1.0.6, the Nexa Voice screens from 1.0.5, and the rest from 1.0.4. On GitHub, images with a light and a dark version follow your theme.
+
+**Android** <sub>(new in 1.0.7)</sub>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v107-pad-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v107-pad-light.webp" width="197" alt="Android 1.0.7: the 123 number pad in Nexa Avro, exactly as tall as the letters, with a real Bangla ০"></picture>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v107-letters-light.webp" width="197" alt="Android 1.0.7: the Nexa Avro letters, the same height as the number pad">
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v107-themes-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v107-themes-light.webp" width="197" alt="Android 1.0.7: Themes with the keyboard preview pinned at the top and Customize"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v107-customize-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v107-customize-light.webp" width="197" alt="Android 1.0.7: customize any theme: background colours, theme picture, your own photo or video, key shape and corners"></picture>
+</p>
+<p align="center"><sub>123 pad = same height, real ০ &nbsp;·&nbsp; Letters &nbsp;·&nbsp; Preview pinned on top &nbsp;·&nbsp; Every theme fully customisable</sub></p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v107-support-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v107-support-light.webp" width="197" alt="Android 1.0.7: Support the developer, bKash, Nagad and Rocket numbers, tap to copy"></picture>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v107-unknown-apps-light.webp" width="197" alt="Android 1.0.7: the first Install asks to allow Install unknown apps for Nexa Keyboard">
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v107-installer-light.webp" width="197" alt="Android 1.0.7: Install opens the Android installer: Do you want to update this app?">
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v107-back-light.webp" width="197" alt="Android 1.0.7: after Back from About, Settings stays at the same place">
+</p>
+<p align="center"><sub>Support the developer &nbsp;·&nbsp; Install: allow unknown apps once, then the Android installer &nbsp;·&nbsp; Back keeps your place</sub></p>
 
 **Android** <sub>(new in 1.0.6)</sub>
 
@@ -166,7 +189,7 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
 <p align="center"><sub>Nexa Voice layout, light and dark &nbsp;·&nbsp; Offline voice languages &nbsp;·&nbsp; Auto language and spoken punctuation</sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-themes-dark.webp" width="197" alt="Themes on Android: 338 Quick Themes, custom theme, theme from a photo">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-themes-dark.webp" width="197" alt="Themes on Android (1.0.4): Quick Themes, custom theme, theme from a photo">
   &nbsp;
   <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-quicktheme-light.webp" width="197" alt="A Quick Theme on the keyboard">
   &nbsp;
@@ -186,6 +209,30 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
   <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-about-light.webp" width="197" alt="About Nexa Keyboard (shown in 1.0.4), developed by Md. Rakib Hossain">
 </p>
 <p align="center"><sub>Home &nbsp;·&nbsp; Settings &nbsp;·&nbsp; Notification prompt on first open &nbsp;·&nbsp; About</sub></p>
+
+**iPhone** <sub>(new in 1.0.7)</sub>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v107-pad-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v107-pad-light.webp" width="197" alt="iPhone 1.0.7: the number pad, as tall as the letters, with a real Bangla ০"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v107-themes-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v107-themes-light.webp" width="197" alt="iPhone 1.0.7: Themes with the keyboard preview pinned at the top, key shapes and Customize"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v107-customize-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v107-customize-light.webp" width="197" alt="iPhone 1.0.7: customize any theme: key shape, background, your own photo or video, colours"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v107-support-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v107-support-light.webp" width="197" alt="iPhone 1.0.7: Support the developer, tap a number to copy it"></picture>
+</p>
+<p align="center"><sub>Number pad = same height, real ০ &nbsp;·&nbsp; Preview pinned on top &nbsp;·&nbsp; Every theme fully customisable &nbsp;·&nbsp; Support the developer</sub></p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v107-voice-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v107-voice-light.webp" width="197" alt="iPhone 1.0.7: Nexa Voice is ready, go back to your app and speak, it types right there"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v107-micoff-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v107-micoff-light.webp" width="197" alt="iPhone 1.0.7: typing in Nexa Avro with the microphone off, the mic is used only in Nexa Voice"></picture>
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v107-video-light.webp" width="197" alt="iPhone 1.0.7: a theme with your own video behind the keys">
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v107-back-light.webp" width="197" alt="iPhone 1.0.7: Back keeps your place in the Nexa app">
+</p>
+<p align="center"><sub>Nexa Voice types in any app &nbsp;·&nbsp; No microphone in Nexa Avro &nbsp;·&nbsp; Own video theme &nbsp;·&nbsp; Back keeps your place</sub></p>
 
 **iPhone** <sub>(new in 1.0.6)</sub>
 
@@ -262,6 +309,16 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
 **Windows**
 
 <p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v107-support-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v107-support-light.webp" width="600" alt="Windows 1.0.7: Settings, Support the developer with bKash, Nagad and Rocket, and the tray list with rounded-square chips"></picture>
+</p>
+<p align="center"><sub>New in 1.0.7: Support the developer (click a number to copy it) &nbsp;·&nbsp; rounded-square input chips</sub></p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v107-about-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v107-about-light.webp" width="600" alt="Windows 1.0.7: About with the crisp rounded-square logo and the Support the developer button, and a number copied"></picture>
+</p>
+<p align="center"><sub>Sharp rounded-square logo &nbsp;·&nbsp; About → Support the developer &nbsp;·&nbsp; Copied to clipboard</sub></p>
+
+<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v106-suggestions-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v106-suggestions-light.webp" width="600" alt="Windows 1.0.6: Settings, Number of suggestions 1 to 9, and the bar with 1, 2, 4 and 9 suggestions"></picture>
 </p>
 <p align="center"><sub>New in 1.0.6: choose 1 to 9 suggestions (default 4) — the bar shows fewer when fewer fit</sub></p>
@@ -296,6 +353,11 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
 <p align="center"><sub>Speech typed at the cursor &nbsp;·&nbsp; Clipboard history (press again to hide)</sub></p>
 
 **Mac**
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v107-support-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v107-support-light.webp" width="600" alt="Mac 1.0.7: Preferences, the Support tab with bKash, Nagad and Rocket, and the General tab with rounded-square input chips"></picture>
+</p>
+<p align="center"><sub>New in 1.0.7: Support tab (click a number to copy it) &nbsp;·&nbsp; rounded-square logo and input chips</sub></p>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v106-suggestions-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v106-suggestions-light.webp" width="600" alt="Mac 1.0.6: Preferences, Number of suggestions 1 to 9, and the candidate bar with 1, 2, 4, 5 and 9 suggestions"></picture>
@@ -375,8 +437,8 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
         <li>Layouts English (default), Nexa Avro, জাতীয়, প্রভাত and Nexa Voice — turn any on or off; swipe the spacebar to switch</li>
         <li>Hold the spacebar and slide to move the cursor; <b>123</b> on the toolbar opens a phone-style number pad (০–৯ in Bangla layouts, 0–9 in English)</li>
         <li>Long-press X / C / V to cut / copy / paste, Z to undo, Shift + Z to redo</li>
-        <li>338 Quick Themes, a custom theme builder, a theme from your own photo, Bangladeshi occasion themes and theme sharing as a text code</li>
-        <li>Updates: downloads in the background, then an <b>Update ready</b> notification — tap <b>Install</b> once</li>
+        <li>Quick Themes, photo, nature and Bangladeshi occasion themes — every one fully customisable (key shape, colours, your own photo or video), with the preview pinned on top; theme from your own photo and theme sharing as a text code</li>
+        <li>Updates: downloads in the background, then an <b>Update ready</b> notification — tap <b>Install</b> once and Android’s installer opens</li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -385,7 +447,8 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
       <ul>
         <li>The same design and layouts as Android: English (default), Nexa Avro, প্রভাত, জাতীয় and Nexa Voice</li>
         <li>Suggestions, tool row with <b>123</b> number pad, emoji, clipboard, edit panel, themes and Translate</li>
-        <li>Nexa Voice: the Nexa app listens in the background (offline packs, Auto language) and the keyboard types each phrase as you speak. The middle mic button pauses and resumes</li>
+        <li>Nexa Voice types into any app (needs Allow Full Access); the microphone is on only in Nexa Voice. Bangla and Auto use the Nexa app in the background (offline packs). The middle mic button pauses and resumes</li>
+        <li>Every theme fully customisable, including your own photo or video background</li>
         <li>The app tells you when a new version is out (install it the same way as the first time)</li>
       </ul>
     </td>
@@ -427,7 +490,7 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
 | Nexa বিজয় ৫২ (classic Bijoy 52 keys) | — | — | ✅ | ✅ | Bijoy ANSI for **SutonnyMJ** |
 | জাতীয় | ✅ | ✅ | — | — | Unicode Bangla |
 | প্রভাত | ✅ | ✅ | — | — | Unicode Bangla |
-| Nexa Voice | ✅ | ✅ (in the app) | ✅ | ✅ | Text in the spoken language |
+| Nexa Voice | ✅ | ✅ | ✅ | ✅ | Text in the spoken language |
 
 <sub>Use the Unicode layouts for chats, the web and modern apps. Use Nexa বিজয় ৫২ when you write in SutonnyMJ (for example in Photoshop, PixelLab or older Word documents). Bijoy ANSI text only looks like Bangla with the <b>SutonnyMJ</b> font installed — the font is not included with Nexa Keyboard. On Android, use the Unicode ⇄ Bijoy converter.</sub>
 
@@ -447,10 +510,10 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
 
 | Platform | File | Needs |
 |---|---|---|
-| Android | `NexaKeyboard-1.0.6-android.apk` (24.0 MB) | Android 7.0 or newer, on an ARM phone (almost every phone) |
-| iPhone | `NexaKeyboard-1.0.6-ios.ipa` (16.0 MB) | iOS 15 or newer; installed with TrollStore, iloader or SideStore |
-| Windows | `NexaKeyboard-1.0.6-windows-x64-setup.exe` (6.9 MB) or `NexaKeyboard-1.0.6-windows-x64.msi` (8.6 MB) | Windows 10 or 11, 64-bit |
-| Mac | `NexaKeyboard-1.0.6-mac-universal.dmg` (23.7 MB) | macOS 11 or newer — Apple Silicon and Intel |
+| Android | `NexaKeyboard-1.0.7-android.apk` (24.0 MB) | Android 7.0 or newer, on an ARM phone (almost every phone) |
+| iPhone | `NexaKeyboard-1.0.7-ios.ipa` (16.2 MB) | iOS 15 or newer; installed with TrollStore, iloader or SideStore |
+| Windows | `NexaKeyboard-1.0.7-windows-x64-setup.exe` (7.4 MB) or `NexaKeyboard-1.0.7-windows-x64.msi` (10.3 MB) | Windows 10 or 11, 64-bit |
+| Mac | `NexaKeyboard-1.0.7-mac-universal.dmg` (23.8 MB) | macOS 11 or newer — Apple Silicon and Intel |
 
 ## Get started
 
@@ -463,7 +526,7 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
 
 **iPhone** (iOS 15 or newer)
 
-1. Download <code>NexaKeyboard-1.0.6-ios.ipa</code> from the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a>. It is not on the App Store (that needs a paid Apple developer account), so it is installed from the file:
+1. Download <code>NexaKeyboard-1.0.7-ios.ipa</code> from the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a>. It is not on the App Store (that needs a paid Apple developer account), so it is installed from the file:
    - <b>iOS 15 – 16.6.1:</b> open the <code>.ipa</code> with <b>TrollStore</b> and tap <b>Install</b>. It stays installed for good.
    - <b>Newer iOS:</b> install it with <b>iloader</b> (“Import IPA”, from a computer) or <b>SideStore</b>, using your free Apple ID. Turn on <b>Settings › Privacy &amp; Security › Developer Mode</b> when asked. With a free Apple ID the app must be <b>re-signed every 7 days</b> (SideStore can refresh it for you).
 2. Open <b>Settings › General › Keyboard › Keyboards › Add New Keyboard…</b> and choose <b>Nexa Keyboard</b>.
@@ -474,14 +537,14 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
 <summary><b>What iPhone does not allow (honest limits)</b></summary>
 <br>
 
-- **No microphone inside keyboards** (an Apple rule): the Nexa app does the listening for Nexa Voice. It keeps listening in the background and the keyboard types each phrase live. If the app isn’t running, the keyboard opens it once, then go back to your app and keep talking.
+- **Nexa Voice needs Allow Full Access.** The microphone is used only while Nexa Voice is the layout and the keyboard is on screen. English and other Apple-supported languages are recognised in the keyboard; Bangla and Auto are recognised by the Nexa app in the background (without its own microphone). If the app isn’t running, the keyboard opens it **once** on a “Nexa Voice is ready” screen. Going back is automatic below iOS 26.4; on iOS 26.4 and newer, tap ◀ at the very top-left (an iOS limit). This route uses public WebKit features that Apple could change in a future iOS.
 - **Password and phone-number fields** always use Apple’s keyboard.
 - **Without Allow Full Access:** no clipboard history, copy/cut long-press, sounds, Translate or shared settings. Typing, layouts and suggestions still work.
 - **Undo / redo** only covers Nexa’s own typing and edits, and is cleared when you move the cursor.
 - **Selecting text** is done with the iOS loupe; the edit panel moves the cursor and cuts / copies / pastes your own selection.
-- **Not on iPhone:** video and live themes, glide typing, handwriting, camera text scan and Nexa বিজয় ৫২. Picture themes are included.
+- **Not on iPhone:** live themes, glide typing, handwriting, camera text scan and Nexa বিজয় ৫২. Picture themes and your own short video background (needs Full Access) are included.
 - **Translate** needs Full Access and internet (no offline translation on iPhone yet); the AI writing tools are not on iPhone yet.
-- **Updates:** the app tells you about a new version, but you install it yourself with TrollStore, iloader or SideStore.
+- **Updates:** the app tells you about a new version; tap <b>Install with TrollStore</b>, or download the IPA and install it with iloader or SideStore.
 - Opening the Nexa app from the keyboard works on iOS 15–18 today but is not officially supported by Apple; if it ever stops, open the app yourself.
 
 </details>
@@ -495,7 +558,7 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
 
 **Mac** (macOS 11 or newer)
 
-1. Download <code>NexaKeyboard-1.0.6-mac-universal.dmg</code> and open it.
+1. Download <code>NexaKeyboard-1.0.7-mac-universal.dmg</code> and open it.
 2. Double-click <b>Nexa Keyboard</b> in the window that opens, then click <b>Install</b>. It installs for your account only — no password — and adds all four inputs at once.
 3. The last screen has only one button, <b>Log out</b>. Logging out is required on every Mac. Save your work, click <b>Log out</b>, confirm macOS’s own message and log in again with your password. Now <b>Nexa Avro</b>, <b>Nexa Bijoy 52 (Phonetic)</b>, <b>Nexa Bijoy 52</b> and <b>Nexa Voice</b> are in the input menu and keep working after every restart.
 4. If macOS says it can’t open the app the first time (it isn’t notarized with a paid Apple account): <b>right-click Nexa Keyboard › Open › Open</b>. On macOS 15 or later, open <b>System Settings › Privacy &amp; Security</b> and click <b>Open Anyway</b>.
