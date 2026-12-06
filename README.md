@@ -283,7 +283,7 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
 <p align="center"><sub>Nexa Voice layout, light and dark &nbsp;·&nbsp; Offline voice languages &nbsp;·&nbsp; Auto language and spoken punctuation</sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-themes-dark.webp" width="197" alt="Themes on Android (1.0.4): Quick Themes, custom theme, theme from a photo">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-themes-dark.webp" width="197" alt="Themes on Android: Quick Themes, custom theme, theme from a photo">
   &nbsp;
   <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-quicktheme-light.webp" width="197" alt="A Quick Theme on the keyboard">
   &nbsp;
@@ -300,7 +300,7 @@ Real screenshots taken on the build machines (Android emulator, iPhone simulator
   &nbsp;
   <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-notification-light.webp" width="197" alt="First open: Android asks once to allow notifications (for update alerts)">
   &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-about-light.webp" width="197" alt="About Nexa Keyboard (shown in 1.0.4), developed by Md. Rakib Hossain">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-about-light.webp" width="197" alt="About Nexa Keyboard 1.0.8, developed by Md. Rakib Hossain">
 </p>
 <p align="center"><sub>Home &nbsp;·&nbsp; Settings &nbsp;·&nbsp; Notification prompt on first open &nbsp;·&nbsp; About</sub></p>
 
