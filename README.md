@@ -17,7 +17,7 @@
 <p align="center">
   <a href="https://nexakeyboard.pages.dev/"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">Download</a> &nbsp;·&nbsp;
-  <a href="#whats-new-in-110">What’s new</a> &nbsp;·&nbsp;
+  <a href="#whats-new-in-111">What’s new</a> &nbsp;·&nbsp;
   <a href="#features">Features</a> &nbsp;·&nbsp;
   <a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
   <a href="#layouts">Layouts</a> &nbsp;·&nbsp;
@@ -29,9 +29,9 @@
 <br>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v110-general-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v110-general-light.webp" width="600" alt="Nexa Keyboard 1.1.0 on a Mac: three inputs — Nexa Avro, Nexa Bijoy 52 and Nexa Voice — in Preferences, with the ANSI candidate bar showing the live preview"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v111-general-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v111-general-light.webp" width="600" alt="Nexa Keyboard 1.1.1 on a Mac: Preferences with silent data updates — themes, words, spelling and emoji data update by themselves"></picture>
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v110-liquid-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v110-liquid-light.webp" width="197" alt="Nexa Keyboard 1.1.0 on Android: the new Liquid Glass theme"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-ansi-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-ansi-light.webp" width="197" alt="Nexa Keyboard 1.1.1 on Android: Nexa Avro ANSI — symbols and digits stay in ANSI form with normal spaces"></picture>
 </p>
 <p align="center"><sub>Computer &nbsp;·&nbsp; Phone</sub></p>
 
@@ -48,7 +48,51 @@
   </tr>
 </table>
 
-## What’s new in 1.1.0
+## What’s new in 1.1.1
+
+<sub>1.1.1 makes the mode rule exact everywhere: <b>output follows the mode you are in</b> — Unicode gives Unicode, ANSI gives Bijoy ANSI, English gives English — and <b>your selected font never changes by itself</b>. In ANSI mode the space is a normal-width space and digits and symbols (for example <code>/</code>, <code>%</code>, <code>2026</code>) stay in your selected ANSI font, for example SutonnyMJ in Word. <b>Nexa Voice</b> now follows your selected mode too, in Unicode or ANSI. Small data updates arrive silently with no tap. Everything from 1.1.0 stays (see <a href="#whats-new-in-110">below</a>).</sub>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>ANSI mode, fixed end to end</b>
+      <ul>
+        <li><b>Output follows your mode</b>: Unicode → Unicode, ANSI → Bijoy ANSI, English → English — on Android, iPhone, Windows and Mac, in Nexa Avro ANSI and with the classic বিজয় keys</li>
+        <li><b>Your font never auto-changes</b>: the font you selected stays selected while you type — letters, digits, symbols and the space after a word</li>
+        <li><b>Normal space width</b>: the ANSI space is one normal space, no longer about half width</li>
+        <li><b>Digits and symbols stay in the ANSI font</b>: <code>0–9</code>, <code>/</code> and other common symbols no longer flip Word away from SutonnyMJ (or your chosen ANSI font)</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top"><b>Nexa Voice follows your mode</b>
+      <ul>
+        <li>Speak Bangla in <b>Unicode mode</b> and it types Unicode; speak in <b>ANSI mode</b> and it types Bijoy ANSI for SutonnyMJ — whichever mode you selected, on every platform</li>
+        <li>The voice bar shows the current mode (UNI / ANSI) on the computer</li>
+      </ul>
+      <b>Silent data updates</b>
+      <ul>
+        <li>Themes and images, word lists and suggestions, spelling rules, emoji search words, layout data, announcements, settings defaults, small voice improvements and feature flags now update <b>by themselves in the background — no tap, no notification</b></li>
+        <li>Your typing is never uploaded for this; a bad or offline download simply keeps the data you already have</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>Bigger updates</b>
+      <ul>
+        <li><b>Windows and Mac</b>: major updates download and install automatically in the background, then relaunch when you are idle — nothing to tap</li>
+        <li><b>Android</b>: the update pre-downloads in the background; tap <b>Install</b> once when it is ready</li>
+        <li><b>iPhone</b>: outside the App Store an app cannot install itself, so install the new <code>.ipa</code> the same way as before (TrollStore is one tap)</li>
+        <li>Settings, learned words, your bank, shortcuts and themes are kept when you update</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top"><b>Everything from 1.1.0 stays</b>
+      <ul>
+        <li>ANSI live typing on Windows and Mac, the clash-free Unicode ⇄ ANSI shortcut, automatic suggestion count on every device, Liquid Glass, photo and nature themes, and the Windows bottom bar</li>
+        <li>English-in-phonetic, Flexible/Strict, your suggestion bank, Text Expander, <code>_keyword</code> emoji, auto-correction with spelling alerts, smart formatting and stronger learning</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### What’s new in 1.1.0
 
 <sub>1.1.0 makes ANSI typing feel live on the computer: while you type in Nexa Avro ANSI (or with the classic বিজয় keys) on Windows and Mac, the word appears on the page with the suggestion bar before you press Space, and your chosen font stays selected. The Unicode ⇄ ANSI shortcut is new and clash-free, the suggestion count is now automatic on <b>every</b> device, there is a Liquid Glass theme, fresh photo and nature themes on the phones, and a quiet on-screen bottom bar on Windows. Everything from 1.0.9 stays (see <a href="#whats-new-in-109">below</a>).</sub>
 
@@ -142,163 +186,199 @@
 
 ## Screenshots
 
-Real screenshots from version 1.1.0, taken on the build machines (Android emulator, iPhone simulator, Windows and macOS runners) and shown in device frames. On GitHub, images with a light and a dark version follow your theme.
+Real screenshots from version 1.1.1 (new ANSI, voice and silent-update screens) together with still-current screens, taken on the build machines (Android emulator, iPhone simulator, Windows and macOS runners) and shown in device frames. On GitHub, images with a light and a dark version follow your theme.
 
-**Android** <sub>(new in 1.1.0)</sub>
+**Android** <sub>(new in 1.1.1)</sub>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v110-liquid-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v110-liquid-light.webp" width="197" alt="Android 1.1.0: the new Liquid Glass theme in Nexa Avro, light and dark"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-ansi-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-ansi-light.webp" width="197" alt="Android 1.1.1: Nexa Avro ANSI — symbols and digits stay in ANSI form, normal space width"></picture>
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v110-ansi-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v110-ansi-light.webp" width="197" alt="Android 1.1.0: Nexa Avro in ANSI mode — the ANSI chip is on and suggestions are automatic"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-updates-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-updates-light.webp" width="197" alt="Android 1.1.1: Updates — version 1.1.1 and silent data updates, nothing to tap"></picture>
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v110-uni-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v110-uni-light.webp" width="197" alt="Android 1.1.0: Nexa Avro in Unicode mode with the Uni chip"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-voice-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-voice-light.webp" width="197" alt="Android 1.1.1: Nexa Voice follows your selected Unicode or ANSI mode"></picture>
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v110-suggwin-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v110-suggwin-light.webp" width="197" alt="Android 1.1.0: suggestion window — how many suggestions: Automatic, no number to choose"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-liquid-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-liquid-light.webp" width="197" alt="Android: the Liquid Glass theme in Nexa Avro, light and dark"></picture>
 </p>
-<p align="center"><sub>Liquid Glass theme &nbsp;·&nbsp; Nexa Avro ANSI chip &nbsp;·&nbsp; Unicode mode &nbsp;·&nbsp; Automatic suggestions</sub></p>
+<p align="center"><sub>ANSI symbols &amp; digits &nbsp;·&nbsp; Silent data updates &nbsp;·&nbsp; Nexa Voice &nbsp;·&nbsp; Liquid Glass</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v110-themes-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v110-themes-light.webp" width="197" alt="Android 1.1.0: Themes with the Liquid Glass preview pinned on top"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-uni-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-uni-light.webp" width="197" alt="Android: Nexa Avro in Unicode mode with the Uni chip"></picture>
   &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v110-nature-forest.webp" width="197" alt="Android 1.1.0: nature theme — forest, with readable keys">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-suggwin-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-suggwin-light.webp" width="197" alt="Android: suggestion window — how many suggestions: Automatic, no number to choose"></picture>
   &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v110-nature-padma.webp" width="197" alt="Android 1.1.0: nature theme — Padma river">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-themes-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-themes-light.webp" width="197" alt="Android: Themes with the Liquid Glass preview pinned on top"></picture>
   &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v110-nature-sunset.webp" width="197" alt="Android 1.1.0: nature theme — sea sunset">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-jatiyo-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-jatiyo-light.webp" width="197" alt="Android: জাতীয় layout"></picture>
 </p>
-<p align="center"><sub>Themes, Liquid Glass preview &nbsp;·&nbsp; Nature: forest &nbsp;·&nbsp; Padma &nbsp;·&nbsp; Sunset</sub></p>
+<p align="center"><sub>Unicode mode &nbsp;·&nbsp; Automatic suggestions &nbsp;·&nbsp; Themes &nbsp;·&nbsp; জাতীয়</sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v110-nature-tea.webp" width="197" alt="Android 1.1.0: nature theme — tea garden">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-nature-forest.webp" width="197" alt="Android: nature theme — forest, with readable keys">
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v110-jatiyo-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v110-jatiyo-light.webp" width="197" alt="Android 1.1.0: জাতীয় layout"></picture>
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-nature-padma.webp" width="197" alt="Android: nature theme — Padma river">
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v110-english-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v110-english-light.webp" width="197" alt="Android 1.1.0: English layout with automatic suggestions"></picture>
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-nature-sunset.webp" width="197" alt="Android: nature theme — sea sunset">
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-nature-tea.webp" width="197" alt="Android: nature theme — tea garden">
 </p>
-<p align="center"><sub>Nature: tea garden &nbsp;·&nbsp; জাতীয় &nbsp;·&nbsp; English</sub></p>
-
-**iPhone** <sub>(new in 1.1.0)</sub>
+<p align="center"><sub>Nature: forest &nbsp;·&nbsp; Padma &nbsp;·&nbsp; Sunset &nbsp;·&nbsp; Tea garden</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-home-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-home-light.webp" width="197" alt="iPhone 1.1.0: the Nexa app home with the two setup steps"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-ansi-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-ansi-light.webp" width="197" alt="iPhone 1.1.0: Nexa Avro in ANSI mode — আমি with automatic suggestions and the ANSI chip"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-liquid-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-liquid-light.webp" width="197" alt="iPhone 1.1.0: the new Liquid Glass theme"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-suggwin-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-suggwin-light.webp" width="197" alt="iPhone 1.1.0: suggestion window — number of suggestions: Automatic (fits the space)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-english-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v111-english-light.webp" width="197" alt="Android: English layout with automatic suggestions"></picture>
 </p>
-<p align="center"><sub>App home &nbsp;·&nbsp; Nexa Avro ANSI, automatic suggestions &nbsp;·&nbsp; Liquid Glass &nbsp;·&nbsp; Suggestion window</sub></p>
+<p align="center"><sub>English</sub></p>
+
+**iPhone** <sub>(new in 1.1.1)</sub>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-themes-nature-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-themes-nature-light.webp" width="197" alt="iPhone 1.1.0: 10 nature photo themes — Green Village, Tea Garden, Padma River and more"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-ansisymbols-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-ansisymbols-light.webp" width="197" alt="iPhone 1.1.1: ANSI symbols and digits stay in ANSI form with normal spaces"></picture>
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-themes-photo-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-themes-photo-light.webp" width="197" alt="iPhone 1.1.0: 6 new photo themes — Tropical Beach, Cherry Blossom, Lavender Sunset and more"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-updates-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-updates-light.webp" width="197" alt="iPhone 1.1.1: Updates — this version 1.1.1 and silent data updates, nothing to tap"></picture>
   &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-nature-padma.webp" width="197" alt="iPhone 1.1.0: Padma River nature theme with readable keys">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-voice-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-voice-light.webp" width="197" alt="iPhone 1.1.1: Nexa Voice follows your selected Unicode or ANSI mode"></picture>
   &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-photo-beach.webp" width="197" alt="iPhone 1.1.0: Tropical Beach photo theme">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-home-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-home-light.webp" width="197" alt="iPhone: the Nexa app home with the two setup steps"></picture>
 </p>
-<p align="center"><sub>Nature themes &nbsp;·&nbsp; Photo themes &nbsp;·&nbsp; Padma River &nbsp;·&nbsp; Tropical Beach</sub></p>
+<p align="center"><sub>ANSI symbols &amp; digits &nbsp;·&nbsp; Silent data updates &nbsp;·&nbsp; Nexa Voice &nbsp;·&nbsp; App home</sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-nature-forest.webp" width="197" alt="iPhone 1.1.0: Forest Light nature theme">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-ansi-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-ansi-light.webp" width="197" alt="iPhone: Nexa Avro in ANSI mode — আমি with automatic suggestions and the ANSI chip"></picture>
   &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-photo-blossom.webp" width="197" alt="iPhone 1.1.0: Cherry Blossom photo theme">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-liquid-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-liquid-light.webp" width="197" alt="iPhone: the Liquid Glass theme"></picture>
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-bankapp-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-bankapp-light.webp" width="197" alt="iPhone 1.1.0: My suggestions — your own suggestion bank"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-suggwin-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-suggwin-light.webp" width="197" alt="iPhone: suggestion window — number of suggestions: Automatic (fits the space)"></picture>
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-expanderapp-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-expanderapp-light.webp" width="197" alt="iPhone 1.1.0: Text Expander shortcuts"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-themes-nature-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-themes-nature-light.webp" width="197" alt="iPhone: 10 nature photo themes — Green Village, Tea Garden, Padma River and more"></picture>
 </p>
-<p align="center"><sub>Forest Light &nbsp;·&nbsp; Cherry Blossom &nbsp;·&nbsp; Suggestion bank &nbsp;·&nbsp; Text Expander</sub></p>
+<p align="center"><sub>Nexa Avro ANSI &nbsp;·&nbsp; Liquid Glass &nbsp;·&nbsp; Suggestion window &nbsp;·&nbsp; Nature themes</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-emojikwapp-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-emojikwapp-light.webp" width="197" alt="iPhone 1.1.0: _ emoji and symbols with your own search words"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-themes-photo-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-themes-photo-light.webp" width="197" alt="iPhone: 6 photo themes — Tropical Beach, Cherry Blossom, Lavender Sunset and more"></picture>
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-underscore-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-underscore-light.webp" width="197" alt="iPhone 1.1.0: typing _keyword brings up emoji suggestions"></picture>
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-nature-padma.webp" width="197" alt="iPhone: Padma River nature theme with readable keys">
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-englishphonetic-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v110-englishphonetic-light.webp" width="197" alt="iPhone 1.1.0: English inside phonetic typing — computer stays English"></picture>
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-photo-beach.webp" width="197" alt="iPhone: Tropical Beach photo theme">
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-nature-forest.webp" width="197" alt="iPhone: Forest Light nature theme">
 </p>
-<p align="center"><sub>_ emoji keywords &nbsp;·&nbsp; _keyword emoji &nbsp;·&nbsp; English in phonetic</sub></p>
-
-**Windows** <sub>(new in 1.1.0)</sub>
+<p align="center"><sub>Photo themes &nbsp;·&nbsp; Padma River &nbsp;·&nbsp; Tropical Beach &nbsp;·&nbsp; Forest Light</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v110-ansi-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v110-ansi-light.webp" width="600" alt="Windows 1.1.0: ANSI live typing in Notepad — the word is on the page with the suggestion bar before Space (ANSI bytes show as wkÿv without the SutonnyMJ font)"></picture>
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-photo-blossom.webp" width="197" alt="iPhone: Cherry Blossom photo theme">
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-bankapp-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-bankapp-light.webp" width="197" alt="iPhone: My suggestions — your own suggestion bank"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-expanderapp-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-expanderapp-light.webp" width="197" alt="iPhone: Text Expander shortcuts"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-emojikwapp-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-emojikwapp-light.webp" width="197" alt="iPhone: _ emoji and symbols with your own search words"></picture>
 </p>
-<p align="center"><sub>ANSI live typing: the word on the page + suggestion bar, before Space</sub></p>
+<p align="center"><sub>Cherry Blossom &nbsp;·&nbsp; Suggestion bank &nbsp;·&nbsp; Text Expander &nbsp;·&nbsp; _ emoji keywords</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v110-tray-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v110-tray-light.webp" width="600" alt="Windows 1.1.0: tray list with three inputs — Nexa Avro with its UNI/ANSI switch, Nexa Bijoy 52, Nexa Voice — and the ANSI suggestion bar"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-underscore-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-underscore-light.webp" width="197" alt="iPhone: typing _keyword brings up emoji suggestions"></picture>
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-englishphonetic-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v111-englishphonetic-light.webp" width="197" alt="iPhone: English inside phonetic typing — computer stays English"></picture>
+</p>
+<p align="center"><sub>_keyword emoji &nbsp;·&nbsp; English in phonetic</sub></p>
+
+**Windows** <sub>(new in 1.1.1)</sub>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v111-ansi-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v111-ansi-light.webp" width="600" alt="Windows 1.1.1: ANSI symbols, digits and normal spaces in Notepad with the suggestion bar (ANSI bytes show without the SutonnyMJ font; with SutonnyMJ they read as Bangla)"></picture>
+</p>
+<p align="center"><sub>ANSI symbols, digits &amp; normal spaces — font never changes</sub></p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v111-datapack-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v111-datapack-light.webp" width="600" alt="Windows 1.1.1: Silent data updates — applied automatically, no tap needed"></picture>
+</p>
+<p align="center"><sub>Silent data updates: applied automatically, no tap needed</sub></p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v111-voice-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v111-voice-light.webp" width="600" alt="Windows 1.1.1: Nexa Voice follows your selected mode — Unicode page and the ANSI voice bar"></picture>
+</p>
+<p align="center"><sub>Nexa Voice in your selected mode: Unicode or ANSI</sub></p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v111-tray-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v111-tray-light.webp" width="600" alt="Windows: tray list with three inputs — Nexa Avro with its UNI/ANSI switch, Nexa Bijoy 52, Nexa Voice — and the ANSI suggestion bar"></picture>
 </p>
 <p align="center"><sub>Three inputs in the tray list, UNI/ANSI switch &nbsp;·&nbsp; ANSI suggestion bar</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v110-general-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v110-general-light.webp" width="600" alt="Windows 1.1.0: master Settings — three inputs, Nexa Avro output Unicode/ANSI, suggestions Automatic"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v111-general-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v111-general-light.webp" width="600" alt="Windows: master Settings — three inputs, Nexa Avro output Unicode/ANSI, suggestions Automatic"></picture>
 </p>
 <p align="center"><sub>Master Settings: three inputs &nbsp;·&nbsp; Nexa Avro output &nbsp;·&nbsp; suggestions Automatic</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v110-automatic-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v110-automatic-light.webp" width="600" alt="Windows 1.1.0: Suggestions: Automatic — as many useful suggestions as fit, with the Liquid Glass bar theme choice"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v111-automatic-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v111-automatic-light.webp" width="600" alt="Windows: Suggestions: Automatic — as many useful suggestions as fit, with the Liquid Glass bar theme choice"></picture>
 </p>
-<p align="center"><sub>Suggestions automatic on Windows too &nbsp;·&nbsp; Liquid Glass bar theme</sub></p>
+<p align="center"><sub>Suggestions automatic &nbsp;·&nbsp; Liquid Glass bar theme</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v110-shortcuts-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v110-shortcuts-light.webp" width="600" alt="Windows 1.1.0: shortcuts — Nexa Avro Unicode ⇄ ANSI is now Ctrl+Alt+Shift+U"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v111-shortcuts-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v111-shortcuts-light.webp" width="600" alt="Windows: shortcuts — Nexa Avro Unicode ⇄ ANSI is Ctrl+Alt+Shift+U"></picture>
 </p>
-<p align="center"><sub>New shortcut: Ctrl+Alt+Shift+U for Unicode ⇄ ANSI</sub></p>
+<p align="center"><sub>Shortcut: Ctrl+Alt+Shift+U for Unicode ⇄ ANSI</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v110-liquid-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v110-liquid-light.webp" width="600" alt="Windows 1.1.0: the Liquid Glass suggestion bar and the automatic suggestion bar"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v111-liquid-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v111-liquid-light.webp" width="600" alt="Windows: the Liquid Glass suggestion bar and the automatic suggestion bar"></picture>
 </p>
 <p align="center"><sub>Liquid Glass bar &nbsp;·&nbsp; automatic suggestions</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v110-bottombar-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v110-bottombar-light.webp" width="600" alt="Windows 1.1.0: the on-screen bottom bar expanded on hover — Nexa Avro, click to choose input — with the tray list"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v111-bottombar-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v111-bottombar-light.webp" width="600" alt="Windows: the on-screen bottom bar expanded on hover — Nexa Avro, click to choose input — with the tray list"></picture>
 </p>
 <p align="center"><sub>On-screen bottom bar: hidden strip, hover to expand, click to choose input</sub></p>
 
-**Mac** <sub>(new in 1.1.0)</sub>
+**Mac** <sub>(new in 1.1.1)</sub>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v110-general-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v110-general-light.webp" width="600" alt="Mac 1.1.0: master Preferences — three input sources, suggestions Automatic, and the ANSI candidate bar with live preview"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v111-general-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v111-general-light.webp" width="600" alt="Mac 1.1.1: Preferences — suggestions Automatic and silent data updates that apply by themselves"></picture>
 </p>
-<p align="center"><sub>Master Preferences: three inputs &nbsp;·&nbsp; suggestions Automatic &nbsp;·&nbsp; ANSI bar</sub></p>
+<p align="center"><sub>Preferences 1.1.1: suggestions Automatic &nbsp;·&nbsp; silent data updates</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v110-ansi-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v110-ansi-light.webp" width="600" alt="Mac 1.1.0: ANSI live preview with the candidate bar in Nexa Avro, and classic Nexa Bijoy 52 live preview on the page"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v111-ansisymbols-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v111-ansisymbols-light.webp" width="600" alt="Mac 1.1.1: ANSI symbols, digits and normal spaces in Nexa Avro ANSI and classic Nexa Bijoy 52 — one normal space, font never changes"></picture>
+</p>
+<p align="center"><sub>ANSI symbols &amp; digits: Nexa Avro ANSI &nbsp;·&nbsp; classic বিজয় — font never changes</sub></p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v111-voice-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v111-voice-light.webp" width="600" alt="Mac 1.1.1: Nexa Voice follows the selected mode — Unicode আমি বাংলা and ANSI Avwg evsjv"></picture>
+</p>
+<p align="center"><sub>Nexa Voice: Unicode or ANSI, following your selected mode</sub></p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v111-ansi-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v111-ansi-light.webp" width="600" alt="Mac: ANSI live preview with the candidate bar in Nexa Avro, and classic Nexa Bijoy 52 live preview on the page"></picture>
 </p>
 <p align="center"><sub>ANSI live typing with the bar &nbsp;·&nbsp; classic বিজয় live preview</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v110-shortcuts-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v110-shortcuts-light.webp" width="600" alt="Mac 1.1.0: Shortcuts — Nexa Avro Unicode ⇄ ANSI is now Control+Option+Shift+U, works in Word and every app"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v111-shortcuts-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v111-shortcuts-light.webp" width="600" alt="Mac: Shortcuts — Nexa Avro Unicode ⇄ ANSI is Control+Option+Shift+U, works in Word and every app"></picture>
 </p>
-<p align="center"><sub>New shortcut: Control+Option+Shift+U for Unicode ⇄ ANSI</sub></p>
+<p align="center"><sub>Shortcut: Control+Option+Shift+U for Unicode ⇄ ANSI</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v110-style-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v110-style-light.webp" width="600" alt="Mac 1.1.0: suggestion window with live preview — suggestions Automatic, Liquid Glass theme choice"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v111-style-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v111-style-light.webp" width="600" alt="Mac: suggestion window with live preview — suggestions Automatic, Liquid Glass theme choice"></picture>
 </p>
 <p align="center"><sub>Suggestion window, live preview — count automatic, Liquid Glass theme</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v110-typing-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v110-typing-light.webp" width="600" alt="Mac 1.1.0: Typing — Nexa Avro output Uni/ANSI, Flexible/Strict, English in Nexa Avro, auto-correction and spelling alert"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v111-typing-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v111-typing-light.webp" width="600" alt="Mac: Typing — Nexa Avro output Uni/ANSI, Flexible/Strict, English in Nexa Avro, auto-correction and spelling alert"></picture>
 </p>
 <p align="center"><sub>Typing: Uni/ANSI output, Flexible/Strict, English-in-phonetic, spelling</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v110-liquid-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v110-liquid-light.webp" width="600" alt="Mac 1.1.0: the Liquid Glass candidate bar, in Unicode and in ANSI mode"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v111-liquid-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v111-liquid-light.webp" width="600" alt="Mac: the Liquid Glass candidate bar, in Unicode and in ANSI mode"></picture>
 </p>
 <p align="center"><sub>Liquid Glass candidate bar — Unicode and ANSI</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v110-install-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v110-install-light.webp" width="600" alt="Mac 1.1.0: the installer — Nexa Avro, Nexa Bijoy 52 and Nexa Voice, installs for your account only, no password, log out once at the end"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v111-install-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v111-install-light.webp" width="600" alt="Mac: the installer — Nexa Avro, Nexa Bijoy 52 and Nexa Voice, installs for your account only, no password, log out once at the end"></picture>
 </p>
 <p align="center"><sub>Installer: three inputs, no password, log out once</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v110-menu-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v110-menu-light.webp" width="600" alt="Mac 1.1.0: the input menu with the new Control+Option+Shift+U shortcut, and Nexa Voice listening"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v111-menu-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v111-menu-light.webp" width="600" alt="Mac: the input menu with the Control+Option+Shift+U shortcut, and Nexa Voice listening"></picture>
 </p>
-<p align="center"><sub>Input menu with the new shortcut &nbsp;·&nbsp; Nexa Voice</sub></p>
+<p align="center"><sub>Input menu with the shortcut &nbsp;·&nbsp; Nexa Voice</sub></p>
 
 
 ## Features
@@ -319,6 +399,8 @@ Real screenshots from version 1.1.0, taken on the build machines (Android emulat
         <li>English words stay English inside Nexa Avro, Flexible/Strict modes, your own suggestion bank, Text Expander shortcuts, <code>_keyword</code> emoji/symbols, auto-correction with spelling alerts and smart formatting</li>
         <li>Nexa Avro switches between <b>Unicode</b> and <b>Bijoy ANSI</b> (SutonnyMJ) with a visible Uni/ANSI chip — whole-word commits keep every conjunct intact, and on Windows and Mac the ANSI word is visible on the page with the suggestion bar while you type (1.1.0)</li>
         <li><b>Automatic suggestion count</b> on every device (1.1.0): as many useful suggestions as fit, no number to choose</li>
+        <li><b>Mode rule (1.1.1)</b>: output follows the mode you are in — Unicode, ANSI or English — your selected font never changes by itself, the ANSI space is normal width, and digits and symbols stay in your selected ANSI font</li>
+        <li><b>Silent data updates (1.1.1)</b>: themes, word lists, spelling, emoji words, layout data and small voice improvements update in the background with no tap</li>
         <li>App in English (default) or বাংলা, light or dark</li>
       </ul>
     </td>
@@ -328,6 +410,7 @@ Real screenshots from version 1.1.0, taken on the build machines (Android emulat
       <ul>
         <li>Download only the languages you need — then voice typing works fully offline</li>
         <li>89 languages from free-licence models: Bangla (94 MB) and English (73 MB) with words appearing while you speak, plus many more (some marked <i>Beta</i>)</li>
+        <li><b>Follows your selected mode (1.1.1)</b>: Bangla voice types Unicode in Unicode mode and Bijoy ANSI in ANSI mode</li>
         <li>Say the punctuation: “কমা”, “দাঁড়ি”, “প্রশ্নচিহ্ন”, “নতুন লাইন” — or “comma”, “full stop”, “question mark”, “new line”</li>
         <li><b>Auto</b> language: one extra 103 MB download lets Nexa Voice pick among your downloaded languages after each pause. For Bangla it needs a full sentence — short phrases often keep the previous language — and you can always choose the language yourself</li>
       </ul>
@@ -418,10 +501,10 @@ Real screenshots from version 1.1.0, taken on the build machines (Android emulat
 
 | Platform | File | Needs |
 |---|---|---|
-| Android | `NexaKeyboard-1.1.0-android.apk` | Android 7.0 or newer, on an ARM phone (almost every phone) |
-| iPhone | `NexaKeyboard-1.1.0-ios.ipa` | iOS 15 or newer; installed with TrollStore, iloader or SideStore |
-| Windows | `NexaKeyboard-1.1.0-windows-x64-setup.exe` or `NexaKeyboard-1.1.0-windows-x64.msi` | Windows 10 or 11, 64-bit |
-| Mac | `NexaKeyboard-1.1.0-mac-universal.dmg` | macOS 11 or newer — Apple Silicon and Intel |
+| Android | `NexaKeyboard-1.1.1-android.apk` | Android 7.0 or newer, on an ARM phone (almost every phone) |
+| iPhone | `NexaKeyboard-1.1.1-ios.ipa` | iOS 15 or newer; installed with TrollStore, iloader or SideStore |
+| Windows | `NexaKeyboard-1.1.1-windows-x64-setup.exe` or `NexaKeyboard-1.1.1-windows-x64.msi` | Windows 10 or 11, 64-bit |
+| Mac | `NexaKeyboard-1.1.1-mac-universal.dmg` | macOS 11 or newer — Apple Silicon and Intel |
 
 ## Get started
 
@@ -434,7 +517,7 @@ Real screenshots from version 1.1.0, taken on the build machines (Android emulat
 
 **iPhone** (iOS 15 or newer)
 
-1. Download <code>NexaKeyboard-1.1.0-ios.ipa</code> from the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a>. It is not on the App Store (that needs a paid Apple developer account), so it is installed from the file:
+1. Download <code>NexaKeyboard-1.1.1-ios.ipa</code> from the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a>. It is not on the App Store (that needs a paid Apple developer account), so it is installed from the file:
    - <b>iOS 15 – 16.6.1:</b> open the <code>.ipa</code> with <b>TrollStore</b> and tap <b>Install</b>. It stays installed for good.
    - <b>Newer iOS:</b> install it with <b>iloader</b> (“Import IPA”, from a computer) or <b>SideStore</b>, using your free Apple ID. Turn on <b>Settings › Privacy &amp; Security › Developer Mode</b> when asked. With a free Apple ID the app must be <b>re-signed every 7 days</b> (SideStore can refresh it for you).
 2. Open <b>Settings › General › Keyboard › Keyboards › Add New Keyboard…</b> and choose <b>Nexa Keyboard</b>.
@@ -466,13 +549,13 @@ Real screenshots from version 1.1.0, taken on the build machines (Android emulat
 
 **Mac** (macOS 11 or newer)
 
-1. Download <code>NexaKeyboard-1.1.0-mac-universal.dmg</code> and open it.
+1. Download <code>NexaKeyboard-1.1.1-mac-universal.dmg</code> and open it.
 2. Double-click <b>Nexa Keyboard</b> in the window that opens, then click <b>Install</b>. It installs for your account only — no password — and adds all three inputs at once.
 3. The last screen has only one button, <b>Log out</b>. Logging out is required on every Mac. Save your work, click <b>Log out</b>, confirm macOS’s own message and log in again with your password. Now <b>Nexa Avro</b>, <b>Nexa Bijoy 52</b> and <b>Nexa Voice</b> are in the input menu and keep working after every restart — switching between them never asks for another log out.
 4. If macOS says it can’t open the app the first time (it isn’t notarized with a paid Apple account): <b>right-click Nexa Keyboard › Open › Open</b>. On macOS 15 or later, open <b>System Settings › Privacy &amp; Security</b> and click <b>Open Anyway</b>.
 5. Switch with <b>Control + Space</b> or from the input menu in the menu bar.
 
-**Updating later?** Windows updates silently in the background and shows What’s New afterwards. The Mac updates in the background, then shows What’s New with one <b>Log out</b> button, so log out once and log in again. Android downloads the update and shows an <b>Update ready</b> notification, so tap <b>Install</b> once. iPhone: install the new <code>.ipa</code> the same way as the first time. Your settings always stay.
+**Updating later?** Small data updates (themes, words, spelling, emoji words, layout data) arrive silently with no tap on every platform. For a bigger update: Windows and Mac download, install and relaunch automatically in the background (Mac shows What’s New with one <b>Log out</b> button); Android pre-downloads it and shows an <b>Update ready</b> notification, so tap <b>Install</b> once; iPhone: install the new <code>.ipa</code> the same way as the first time. Your settings always stay.
 
 ## FAQ
 
@@ -557,6 +640,7 @@ Nexa Keyboard is free, with no ads — and it always will be. If it helps you, a
 - Everything you type — letters, words, suggestions, your learned words, clipboard and typing statistics — stays on your device and is never sent anywhere.
 - On Android, password fields switch to private mode: nothing is learned or saved.
 - **Anonymous usage count:** once a day, each app sends a random install ID, the app version, the OS and its version, the processor type and the app language — so the developer knows how many people use Nexa Keyboard. Never anything you type. Turn it off any time with <b>Send anonymous usage count</b> in Settings (it is on by default).
+- **Silent data updates:** the app downloads a small data pack (themes, word lists, spelling rules, emoji search words, layout data, announcements) from nexakeyboard.pages.dev in the background and applies it with no tap. Nothing you type is uploaded, and a failed download keeps your current data.
 - **Updates:** the app asks Nexa’s own update page (nexakeyboard.pages.dev, which reads this project’s latest release) for a new version — GitHub directly only as a fallback — and downloads it from GitHub.
 - **Nexa Voice offline packs** run on your device: your voice is not sent anywhere. Packs are downloaded from Hugging Face the first time you choose a language. (Android’s online voice option and the iPhone app’s online option use the phone’s own speech service, which may process your voice online under its terms.)
 - **Translate** sends only the text you choose to translate.
