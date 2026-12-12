@@ -237,108 +237,22 @@ Real screenshots from version 1.1.2 (context Enter, text-only UNI/ANSI, silently
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-enter-search-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-enter-search-light.webp" width="197" alt="Android 1.1.2: in a search field the Enter key shows a search icon and searches — uncoloured, like Shift"></picture>
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-enter-normal-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-enter-normal-light.webp" width="197" alt="Android 1.1.2: in a normal typing field Enter stays Enter, styled like the other special keys"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-ansi-textonly-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-ansi-textonly-light.webp" width="197" alt="Android 1.1.2: the UNI/ANSI indicator is text only, with no coloured fill, like the other top-bar icons"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-updates-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-updates-light.webp" width="197" alt="Android 1.1.2: Updates — version 1.1.2, silent data updates and the “New themes arrived” announcement"></picture>
-</p>
-<p align="center"><sub>Enter follows the field &nbsp;·&nbsp; Normal Enter &nbsp;·&nbsp; UNI/ANSI text only &nbsp;·&nbsp; New themes arrived</sub></p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-nav-threebutton-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-nav-threebutton-light.webp" width="197" alt="Android 1.1.2: with Back/Home/Recent buttons the keyboard sits above them and the strip follows the theme"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-nav-gesture-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-nav-gesture-light.webp" width="197" alt="Android 1.1.2: gesture navigation — only the exact system strip stays, themed, with the minimise and keyboard-switch buttons"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-topbar-blur-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-topbar-blur-light.webp" width="197" alt="Android 1.1.2: the top bar is its own section over the background, with an optional blur"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-opacity-blur-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-opacity-blur-light.webp" width="197" alt="Android 1.1.2: top-bar blur, background image opacity and blur, video opacity and blur sliders"></picture>
-</p>
-<p align="center"><sub>Above the nav buttons &nbsp;·&nbsp; Gesture strip &nbsp;·&nbsp; Top-bar section &nbsp;·&nbsp; Opacity &amp; blur</sub></p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-pack-sunrise.webp" width="197" alt="Android 1.1.2: Pack Sunrise — a theme that arrived silently in a data update">
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-pack-midnight.webp" width="197" alt="Android 1.1.2: Pack Midnight Rose — a theme that arrived silently in a data update">
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-professional.webp" width="197" alt="Android 1.1.2: professional mode — the suggestion bar is hidden while you type">
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-smart-edit.webp" width="197" alt="Android 1.1.2: Smart Editing — select a word and your originally typed roman is offered with the suggestions">
-</p>
-<p align="center"><sub>Pack Sunrise &nbsp;·&nbsp; Pack Midnight Rose &nbsp;·&nbsp; Professional mode &nbsp;·&nbsp; Smart Editing</sub></p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-shift-numbered.webp" width="197" alt="Android 1.1.2: numbered suggestions for Shift+1 to Shift+9 picks (off by default)">
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-photo-aurorateal.webp" width="197" alt="Android 1.1.2: new photo theme — Aurora Teal">
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-photo-cloud.webp" width="197" alt="Android 1.1.2: new photo theme — Cloud Sky">
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-photo-galaxy.webp" width="197" alt="Android 1.1.2: new photo theme — Night Sky">
-</p>
-<p align="center"><sub>Shift+1…9 picks &nbsp;·&nbsp; Aurora Teal &nbsp;·&nbsp; Cloud Sky &nbsp;·&nbsp; Night Sky</sub></p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-photo-leaf.webp" width="197" alt="Android 1.1.2: new photo theme — green leaves">
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-photo-neonwave.webp" width="197" alt="Android 1.1.2: new photo theme — Neon Wave">
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-photo-redblack.webp" width="197" alt="Android 1.1.2: new photo theme — red and black">
   &nbsp;
   <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-photo-sakura.webp" width="197" alt="Android 1.1.2: new photo theme — Sakura">
 </p>
-<p align="center"><sub>Leaves &nbsp;·&nbsp; Neon Wave &nbsp;·&nbsp; Red &amp; black &nbsp;·&nbsp; Sakura</sub></p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-photo-sunsettree.webp" width="197" alt="Android 1.1.2: new photo theme — sunset tree">
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-photo-darkgrey.webp" width="197" alt="Android 1.1.2: new photo theme — dark grey">
-</p>
-<p align="center"><sub>Sunset tree &nbsp;·&nbsp; Dark grey</sub></p>
+<p align="center"><sub>Enter follows the field &nbsp;·&nbsp; Pack Sunrise, arrived silently &nbsp;·&nbsp; Pink Sakura photo theme</sub></p>
 
 **iPhone** <sub>(new in 1.1.2)</sub>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-enter-search-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-enter-search-light.webp" width="197" alt="iPhone 1.1.2: in a search field the Enter key shows a search icon — uncoloured, like Shift"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-ansi-textonly-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-ansi-textonly-light.webp" width="197" alt="iPhone 1.1.2: the UNI/ANSI indicator is text only, with no coloured fill"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-updates-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-updates-light.webp" width="197" alt="iPhone 1.1.2: Updates — this version 1.1.2, silent data updates and the “New themes arrived” announcement"></picture>
-  &nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-themes-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-themes-light.webp" width="197" alt="iPhone 1.1.2: Themes — one theme per row, full width, so each is easy to see"></picture>
-</p>
-<p align="center"><sub>Enter follows the field &nbsp;·&nbsp; UNI/ANSI text only &nbsp;·&nbsp; New themes arrived &nbsp;·&nbsp; Themes one per row</sub></p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-themes-photo-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-themes-photo-light.webp" width="197" alt="iPhone 1.1.2: the new photo themes, one per row — Neon Wave, Cloud Sky and more"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-customize-bgfx-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-customize-bgfx-light.webp" width="197" alt="iPhone 1.1.2: Customize theme — background image opacity and blur and top-bar blur sliders"></picture>
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-topbar-blur-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-topbar-blur-light.webp" width="197" alt="iPhone 1.1.2: the top bar is its own frosted section over the background"></picture>
   &nbsp;
   <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-themes-pack-dark.webp" width="197" alt="iPhone 1.1.2: New themes from a silent data update — Pack Sunrise and Pack Midnight Rose, one per row">
-</p>
-<p align="center"><sub>Photo themes &nbsp;·&nbsp; Opacity &amp; blur &nbsp;·&nbsp; Top-bar section &nbsp;·&nbsp; New themes</sub></p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-pack-midnight.webp" width="197" alt="iPhone 1.1.2: Pack Midnight Rose keyboard — a theme that arrived silently">
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-professional.webp" width="197" alt="iPhone 1.1.2: professional mode — the suggestion bar is hidden while you type">
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-suggestions-settings.webp" width="197" alt="iPhone 1.1.2: Suggestions settings — Professional mode hides the suggestion bar, with Shift+number picks and English digits in Bangla">
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-photo-aurorateal.webp" width="197" alt="iPhone 1.1.2: new photo theme — Aurora Teal">
-</p>
-<p align="center"><sub>Pack Midnight Rose &nbsp;·&nbsp; Professional mode &nbsp;·&nbsp; Suggestions settings &nbsp;·&nbsp; Aurora Teal</sub></p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-photo-cloud.webp" width="197" alt="iPhone 1.1.2: new photo theme — Cloud Sky">
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-photo-neonwave.webp" width="197" alt="iPhone 1.1.2: new photo theme — Neon Wave">
   &nbsp;
   <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-photo-sakura.webp" width="197" alt="iPhone 1.1.2: new photo theme — Sakura">
 </p>
-<p align="center"><sub>Cloud Sky &nbsp;·&nbsp; Neon Wave &nbsp;·&nbsp; Sakura</sub></p>
+<p align="center"><sub>Themes one per row &nbsp;·&nbsp; New themes, arrived silently &nbsp;·&nbsp; Pink Sakura photo theme</sub></p>
 
 **Windows** <sub>(new in 1.1.2)</sub>
 
@@ -353,34 +267,9 @@ Real screenshots from version 1.1.2 (context Enter, text-only UNI/ANSI, silently
 <p align="center"><sub>Add your theme: colours &nbsp;·&nbsp; Use for Bangla / English &nbsp;·&nbsp; theme code</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v112-pack-bar-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v112-pack-bar-light.webp" width="600" alt="Windows 1.1.2: the suggestion bar in a silently downloaded theme"></picture>
-</p>
-<p align="center"><sub>Suggestion bar in a downloaded theme</sub></p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v112-announcement-light.webp" width="600" alt="Windows 1.1.2: Silent data updates applied automatically, and “New themes are here” — Teal Night and more arrived silently">
-</p>
-<p align="center"><sub>Silent data updates &nbsp;·&nbsp; “New themes are here”</sub></p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v112-smart-edit-light.webp" width="600" alt="Windows 1.1.2: Smart Editing in Notepad — the word you typed is offered with its suggestions, numbered for Shift+1 to Shift+9">
 </p>
 <p align="center"><sub>Smart Editing: your typed word, offered back with suggestions</sub></p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v112-professional-light.webp" width="600" alt="Windows 1.1.2: professional mode in Notepad — no suggestion bar while typing, English digit with the digit shortcut">
-</p>
-<p align="center"><sub>Professional mode: hidden bar, English digits on shortcut</sub></p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v112-my-theme-bar-light.webp" width="600" alt="Windows 1.1.2: the suggestion bar in your own added theme">
-</p>
-<p align="center"><sub>Your own theme on the suggestion bar</sub></p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v112-shortcuts-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v112-shortcuts-light.webp" width="600" alt="Windows 1.1.2: shortcuts — Nexa on/off, inputs and Nexa Avro Unicode ⇄ ANSI, all changeable"></picture>
-</p>
-<p align="center"><sub>Shortcuts: every Nexa shortcut in one place</sub></p>
 
 **Mac** <sub>(new in 1.1.2)</sub>
 
@@ -398,46 +287,6 @@ Real screenshots from version 1.1.2 (context Enter, text-only UNI/ANSI, silently
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-smart-edit-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-smart-edit-light.webp" width="600" alt="Mac 1.1.2: Smart Editing — select a word, Control+Option+Shift+E, and your originally typed English is offered with the suggestions"></picture>
 </p>
 <p align="center"><sub>Smart Editing: Control+Option+Shift+E, original roman on top</sub></p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-default-suggestion-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-default-suggestion-light.webp" width="600" alt="Mac 1.1.2: Default Suggestions — the most-used suggestion becomes the default; right-click one to make it the default"></picture>
-</p>
-<p align="center"><sub>Default Suggestions: most-used wins, right-click to pin</sub></p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-professional-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-professional-light.webp" width="600" alt="Mac 1.1.2: professional mode — suggestion window hidden, Control+Option+Shift+N then 5 types the English digit 5"></picture>
-</p>
-<p align="center"><sub>Professional mode: hidden window, English digits on shortcut</sub></p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-datapack-bar-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-datapack-bar-light.webp" width="600" alt="Mac 1.1.2: the candidate bar in a silently arrived new theme"></picture>
-</p>
-<p align="center"><sub>Candidate bar in a silently arrived theme</sub></p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-my-theme-bar-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-my-theme-bar-light.webp" width="600" alt="Mac 1.1.2: the candidate bar in your own added theme"></picture>
-</p>
-<p align="center"><sub>Candidate bar in your own theme</sub></p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-prefs-datapack-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-prefs-datapack-light.webp" width="600" alt="Mac 1.1.2: Preferences — silent data updates, and new themes that arrived by themselves"></picture>
-</p>
-<p align="center"><sub>Preferences: silent data updates, new themes arrived</sub></p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-shortcuts-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-shortcuts-light.webp" width="600" alt="Mac 1.1.2: Shortcuts — Smart Editing and Hide / show suggestion window with the other Nexa shortcuts"></picture>
-</p>
-<p align="center"><sub>Shortcuts: Smart Editing &nbsp;·&nbsp; hide / show suggestion window</sub></p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-style-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-style-light.webp" width="600" alt="Mac 1.1.2: Suggestion window — orientation, automatic count, Professional mode and Shift+1…9 picks"></picture>
-</p>
-<p align="center"><sub>Suggestion window: orientation &nbsp;·&nbsp; Professional &nbsp;·&nbsp; Shift+1…9</sub></p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-typing-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-typing-light.webp" width="600" alt="Mac 1.1.2: Typing — Nexa Avro output Uni/ANSI, Flexible/Strict, English in Nexa Avro and spelling"></picture>
-</p>
-<p align="center"><sub>Typing: Uni/ANSI output, Flexible/Strict, English-in-phonetic</sub></p>
 
 
 ## Features
