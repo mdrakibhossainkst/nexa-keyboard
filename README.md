@@ -17,7 +17,7 @@
 <p align="center">
   <a href="https://nexakeyboard.pages.dev/"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">Download</a> &nbsp;·&nbsp;
-  <a href="#whats-new-in-113">What’s new</a> &nbsp;·&nbsp;
+  <a href="#whats-new-in-114">What’s new</a> &nbsp;·&nbsp;
   <a href="#features">Features</a> &nbsp;·&nbsp;
   <a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
   <a href="#layouts">Layouts</a> &nbsp;·&nbsp;
@@ -29,9 +29,9 @@
 <br>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v113-themes-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v113-themes-light.webp" width="600" alt="Nexa Keyboard 1.1.3 on a Mac: the same suggestion-bar themes as Windows, in the new readable Hind Siliguri font"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v114-designs-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v114-designs-light.webp" width="600" alt="Nexa Keyboard 1.1.4 on a Mac: the new suggestion-bar designs in blue, Bangla in SolaimanLipi, your typed word first"></picture>
   &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v113-probhat-sakura.webp" width="197" alt="Nexa Keyboard 1.1.3 on Android: the exact প্রভাত layout in Hind Siliguri, every hint and vowel sign inside its key">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v114-avro-na-sakura.webp" width="197" alt="Nexa Keyboard 1.1.4 on Android: type na and না is suggestion 1, highlighted, na is suggestion 2 — no serial numbers, outline অ icon top-left">
 </p>
 <p align="center"><sub>Computer &nbsp;·&nbsp; Phone</sub></p>
 
@@ -45,6 +45,46 @@
     <td width="25%" valign="top"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/switch.svg" width="40" alt=""><br><b>Speak to type</b><br><sub>Nexa Voice with downloadable offline voice languages and spoken punctuation.</sub></td>
     <td width="25%" valign="top"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/shield.svg" width="40" alt=""><br><b>Private by design</b><br><sub>No ads. What you type never leaves your device.</sub></td>
     <td width="25%" valign="top"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/update.svg" width="40" alt=""><br><b>Always up to date</b><br><sub>Updates download in the background and keep all your settings — nothing to reinstall.</sub></td>
+  </tr>
+</table>
+
+## What’s new in 1.1.4
+
+<sub>1.1.4 brings a <b>brand-new logo</b>, Bangla in the clear <b>SolaimanLipi</b> font everywhere, and a suggestion bar that always puts <b>exactly what you typed first</b> — Space or Enter never replaces your word with a suggestion. The design is now fully Nexa's own. Everything from 1.1.3 stays (see <a href="#whats-new-in-113">below</a>).</sub>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>New logo, own design</b>
+      <ul>
+        <li><b>New main logo everywhere</b>: app icon on Android, iPhone, Mac and Windows, inside the Windows setup and the Mac installer, and only <b>one</b> Nexa icon on your home screen</li>
+        <li><b>Mobile keyboard top-left</b> shows the new outline অ icon — transparent inside, coloured to match your theme and background</li>
+        <li><b>Desktop layout icons</b>: অ for Nexa Avro, বি for বিজয়, a microphone only for Nexa Voice, and the main logo for English</li>
+        <li>The interface design is now <b>fully Nexa's own</b>, improved on mobile and desktop</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top"><b>Suggestions that respect your typing</b>
+      <ul>
+        <li><b>Suggestion 1 is exactly what you typed</b>, highlighted; suggestion 2 is the English form of the same word; the rest follow after</li>
+        <li><b>Space and Enter commit your word as typed</b> — type না and you get না, never নাম, unless you tap a suggestion yourself; mobile and desktop alike</li>
+        <li><b>Desktop suggestion bars</b>: 9 horizontal and 8 vertical designs in blue, green, red, purple, orange, teal and black — the same set on Mac and Windows — with dotted numbers (1. 2. 3.), a round UNI / ANSI / VOICE / EN badge, and lightly rounded corners</li>
+        <li><b>Mobile suggestions have no serial numbers</b>, and the keyboard's rounded top corners have nothing behind them</li>
+        <li><b>Choose how many suggestions show</b> in Settings — 6 by default, from 3 up to 10</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><b>SolaimanLipi font</b>
+      <ul>
+        <li><b>All Bangla</b> — keys, hints, suggestions, প্রভাত, জাতীয় and বিজয় layouts, on mobile and desktop — is now drawn in <b>SolaimanLipi</b> (free licence, bundled); English keeps its current font</li>
+        <li>Layouts, hints inside the keys and ফলা in their original shape stay exactly as corrected in 1.1.3</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top"><b>Honest limits</b>
+      <ul>
+        <li>In প্রভাত and জাতীয় there is no English form for a typed word, so after your word at position 1 the remaining suggestions follow directly</li>
+        <li>Some Bangla text in Android Settings still uses the previous font; the keyboard itself is SolaimanLipi throughout</li>
+      </ul>
+    </td>
   </tr>
 </table>
 
@@ -72,7 +112,7 @@
   </tr>
 </table>
 
-## What’s new in 1.1.2
+### What’s new in 1.1.2
 
 <sub>1.1.2 is about <b>smoother, smarter typing</b> and <b>themes that arrive by themselves</b>. Typing is measurably smoother on phone and computer. <b>Smart Editing</b> fixes a word you already wrote, <b>Default Suggestions</b> learn which suggestion you really use, and a <b>professional mode</b> can hide the suggestion bar completely. New themes, announcements, feature flags and settings defaults now arrive <b>silently in the background and appear in the theme picker</b> — no tap, no reinstall. On the phone the Enter key finally behaves: never coloured, and it follows the field you are in. Everything from 1.1.1 stays (see <a href="#whats-new-in-111">below</a>).</sub>
 
@@ -254,64 +294,63 @@
 
 ## Screenshots
 
-Real screenshots from version 1.1.3 (Hind Siliguri font, exact প্রভাত/জাতীয় layouts with hints inside the keys, clean gesture area, Search in search fields, and the same suggestion-bar themes on Mac and Windows), taken on the build machines (Android emulator, iPhone simulator, Windows and macOS runners) and shown in device frames. On GitHub, images with a light and a dark version follow your theme.
+Real screenshots from version 1.1.4 (new logo, SolaimanLipi Bangla, your typed word first — না highlighted with na second — and the new desktop suggestion-bar designs), taken on the build machines (Android emulator, iPhone simulator, Windows and macOS runners) and shown in device frames. On GitHub, images with a light and a dark version follow your theme.
 
-**Android** <sub>(new in 1.1.3)</sub>
+**Android** <sub>(new in 1.1.4)</sub>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v113-probhat-sakura.webp" width="197" alt="Android 1.1.3: the exact প্রভাত layout in Hind Siliguri on the Pink Sakura theme — hints and vowel signs inside the keys, no dotted circle">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v114-avro-na-sakura.webp" width="197" alt="Android 1.1.4: type na and না is suggestion 1, highlighted, na is suggestion 2 — no serial numbers, outline অ icon top-left, Pink Sakura theme">
   &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v113-jatiyo-sakura.webp" width="197" alt="Android 1.1.3: the exact জাতীয় layout, uniform label sizes and alignment">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v114-probhat-sakura.webp" width="197" alt="Android 1.1.4: the exact প্রভাত layout in SolaimanLipi, hints and vowel signs inside the keys">
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v113-enter-search-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v113-enter-search-light.webp" width="197" alt="Android 1.1.3: in a search field (Play Store and everywhere like it) the Enter key shows Search"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v114-home-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v114-home-light.webp" width="197" alt="Android 1.1.4: the app home with the new Nexa Keyboard logo"></picture>
 </p>
-<p align="center"><sub>প্রভাত exact &nbsp;·&nbsp; জাতীয় exact &nbsp;·&nbsp; Search in search fields</sub></p>
+<p align="center"><sub>Your word first &nbsp;·&nbsp; প্রভাত in SolaimanLipi &nbsp;·&nbsp; New logo</sub></p>
 
-**iPhone** <sub>(new in 1.1.3)</sub>
+**iPhone** <sub>(new in 1.1.4)</sub>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v113-probhat-sakura.webp" width="197" alt="iPhone 1.1.3: the exact প্রভাত layout in Hind Siliguri, hints inside the keys">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v114-avro-na-sakura.webp" width="197" alt="iPhone 1.1.4: type na and না is suggestion 1, highlighted, na is suggestion 2 — no serial numbers, outline অ icon top-left">
   &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v113-jatiyo-sakura.webp" width="197" alt="iPhone 1.1.3: the exact জাতীয় layout, ফলা in original shape, no dotted circle">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v114-probhat-sakura.webp" width="197" alt="iPhone 1.1.4: the exact প্রভাত layout in SolaimanLipi, hints inside the keys">
   &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v113-gesture-sakura.webp" width="197" alt="iPhone 1.1.3: gesture area — no switch icon, minimum gap, Pink Sakura background continuous to the bottom">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v114-jatiyo-sakura.webp" width="197" alt="iPhone 1.1.4: the exact জাতীয় layout in SolaimanLipi, ফলা in original shape, no dotted circle">
 </p>
-<p align="center"><sub>প্রভাত exact &nbsp;·&nbsp; জাতীয় exact &nbsp;·&nbsp; Clean gesture area</sub></p>
+<p align="center"><sub>Your word first &nbsp;·&nbsp; প্রভাত exact &nbsp;·&nbsp; জাতীয় exact</sub></p>
 
-**Windows** <sub>(new in 1.1.3)</sub>
+**Windows** <sub>(new in 1.1.4)</sub>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v113-themes-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v113-themes-light.webp" width="600" alt="Windows 1.1.3: suggestion-bar themes — the same set, names and colours as Mac, in Hind Siliguri"></picture>
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v114-designs.webp" width="600" alt="Windows 1.1.4: the new blue horizontal suggestion-bar designs — your typed word first, dotted numbers, UNI badge">
 </p>
-<p align="center"><sub>The same suggestion-bar themes as Mac</sub></p>
+<p align="center"><sub>New suggestion-bar designs</sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v113-bar-blue.webp" width="600" alt="Windows 1.1.3: Nexa Blue suggestion bar in Hind Siliguri">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v114-badges.webp" width="600" alt="Windows 1.1.4: UNI / ANSI / EN / VOICE badges and layout icons — অ for Nexa Avro, বি for বিজয়, microphone for Nexa Voice, main logo for English">
 </p>
-<p align="center"><sub>Nexa Blue bar, Hind Siliguri</sub></p>
+<p align="center"><sub>Badges and layout icons</sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v113-bar-liquid.webp" width="600" alt="Windows 1.1.3: Liquid Glass suggestion bar">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v114-settings-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v114-settings-light.webp" width="600" alt="Windows 1.1.4: Settings with the new logo and the suggestion-bar design picker"></picture>
 </p>
-<p align="center"><sub>Liquid Glass bar</sub></p>
+<p align="center"><sub>Settings, new logo</sub></p>
 
-**Mac** <sub>(new in 1.1.3)</sub>
+**Mac** <sub>(new in 1.1.4)</sub>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v113-themes-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v113-themes-light.webp" width="600" alt="Mac 1.1.3: suggestion-bar themes — the same set, names and colours as Windows"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v114-designs-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v114-designs-light.webp" width="600" alt="Mac 1.1.4: the same new suggestion-bar designs as Windows, in blue"></picture>
 </p>
-<p align="center"><sub>The same suggestion-bar themes as Windows</sub></p>
+<p align="center"><sub>Same designs as Windows</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v113-bijoy-chart-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v113-bijoy-chart-light.webp" width="600" alt="Mac 1.1.3: বিজয় ৫২ key chart in Hind Siliguri, ফলা and signs in original shape"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v114-badges-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v114-badges-light.webp" width="600" alt="Mac 1.1.4: UNI / ANSI / EN / VOICE badges and layout icons with the new main logo"></picture>
 </p>
-<p align="center"><sub>বিজয় ৫২ chart, Hind Siliguri</sub></p>
+<p align="center"><sub>Badges and layout icons</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v113-fola-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v113-fola-light.webp" width="600" alt="Mac 1.1.3: ফলা, কারচিহ্ন and রেফ in their original shape, no dotted circle"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v114-suggestions-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v114-suggestions-light.webp" width="600" alt="Mac 1.1.4: choose how many suggestions show — 6 by default, 3 to 10 — and pick from 7 colours and 17 designs"></picture>
 </p>
-<p align="center"><sub>ফলা and signs, original shape</sub></p>
-
+<p align="center"><sub>How many suggestions: your choice</sub></p>
 
 ## Features
 
@@ -324,13 +363,13 @@ Real screenshots from version 1.1.3 (Hind Siliguri font, exact প্রভা�
         <li><b>Nexa Avro</b> phonetic, following the official OmicronLab phonetic guide: type “ami” and get আমি; “:” gives ঃ (du:kh → দুঃখ), <code>.`</code> and <code>:`</code> give “.” and “:”</li>
         <li>The English word you typed is always offered too</li>
         <li>Punctuation joins the word: <code>ami.</code> → আমি।</li>
-        <li>Remembers the spelling you pick and offers it first next time</li>
+        <li>Remembers the spelling you pick and offers it as a suggestion next time (your typed word always stays first, 1.1.4)</li>
         <li>Autocorrect for common chat spellings (<code>korsi</code> → করছি)</li>
         <li>Next-word suggestions; emoji suggestions while you type; suggestions stay until you press Space</li>
         <li>Personal dictionary that learns your words and stays on your device</li>
         <li>English words stay English inside Nexa Avro, Flexible/Strict modes, your own suggestion bank, Text Expander shortcuts, <code>_keyword</code> emoji/symbols, auto-correction with spelling alerts and smart formatting</li>
         <li>Nexa Avro switches between <b>Unicode</b> and <b>Bijoy ANSI</b> (SutonnyMJ) with a visible Uni/ANSI chip — whole-word commits keep every conjunct intact, and on Windows and Mac the ANSI word is visible on the page with the suggestion bar while you type (1.1.0)</li>
-        <li><b>Automatic suggestion count</b> on every device (1.1.0): as many useful suggestions as fit, no number to choose</li>
+        <li><b>Your typed word first (1.1.4)</b>: suggestion 1 is exactly what you typed (highlighted), suggestion 2 is its English form, and Space/Enter never replace your word; choose <b>how many suggestions show</b> in Settings — 6 by default, 3 to 10</li>
         <li><b>Mode rule (1.1.1)</b>: output follows the mode you are in — Unicode, ANSI or English — your selected font never changes by itself, the ANSI space is normal width, and digits and symbols stay in your selected ANSI font</li>
         <li><b>Silent data updates</b>: new themes, announcements, feature flags and settings defaults arrive in the background with no tap and appear in the theme picker (1.1.2); layout data and small voice improvements still come with a normal app update</li>
         <li><b>Smart Editing (1.1.2)</b>: select a written word, press the shortcut, and your originally typed roman is on top to retype — or pick the English alternative</li>
@@ -356,7 +395,7 @@ Real screenshots from version 1.1.3 (Hind Siliguri font, exact প্রভা�
       <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/switch.svg" width="36" alt=""><br>
       <b>Android</b> <sub>(7.0 or newer)</sub>
       <ul>
-        <li>Clean, Jolpai-inspired design; the tool row (settings, emoji, clipboard, edit, translate, more) is shown by default, suggestions take its place while you type</li>
+        <li>Clean design, fully Nexa’s own (1.1.4, with the new logo); the tool row (settings, emoji, clipboard, edit, translate, more) is shown by default, suggestions take its place while you type</li>
         <li>Layouts English (default), Nexa Avro (Unicode ⇄ ANSI), জাতীয়, প্রভাত and Nexa Voice — turn any on or off, hide জাতীয়/প্রভাত if you like; swipe the spacebar to switch, swipe up for ANSI</li>
         <li>Hold the spacebar and slide to move the cursor; <b>123</b> on the toolbar opens a phone-style number pad (০–৯ in Bangla layouts, 0–9 in English)</li>
         <li>Long-press X / C / V to cut / copy / paste, Z to undo, Shift + Z to redo</li>
@@ -445,10 +484,10 @@ Real screenshots from version 1.1.3 (Hind Siliguri font, exact প্রভা�
 
 | Platform | File | Needs |
 |---|---|---|
-| Android | `NexaKeyboard-1.1.3-android.apk` | Android 7.0 or newer, on an ARM phone (almost every phone) |
-| iPhone | `NexaKeyboard-1.1.3-ios.ipa` | iOS 15 or newer; installed with TrollStore, iloader or SideStore |
-| Windows | `NexaKeyboard-1.1.3-windows-x64-setup.exe` or `NexaKeyboard-1.1.3-windows-x64.msi` | Windows 10 or 11, 64-bit |
-| Mac | `NexaKeyboard-1.1.3-mac-universal.dmg` | macOS 11 or newer — Apple Silicon and Intel |
+| Android | `NexaKeyboard-1.1.4-android.apk` | Android 7.0 or newer, on an ARM phone (almost every phone) |
+| iPhone | `NexaKeyboard-1.1.4-ios.ipa` | iOS 15 or newer; installed with TrollStore, iloader or SideStore |
+| Windows | `NexaKeyboard-1.1.4-windows-x64-setup.exe` or `NexaKeyboard-1.1.4-windows-x64.msi` | Windows 10 or 11, 64-bit |
+| Mac | `NexaKeyboard-1.1.4-mac-universal.dmg` | macOS 11 or newer — Apple Silicon and Intel |
 
 ## Get started
 
@@ -461,7 +500,7 @@ Real screenshots from version 1.1.3 (Hind Siliguri font, exact প্রভা�
 
 **iPhone** (iOS 15 or newer)
 
-1. Download <code>NexaKeyboard-1.1.3-ios.ipa</code> from the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a>. It is not on the App Store (that needs a paid Apple developer account), so it is installed from the file:
+1. Download <code>NexaKeyboard-1.1.4-ios.ipa</code> from the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a>. It is not on the App Store (that needs a paid Apple developer account), so it is installed from the file:
    - <b>iOS 15 – 16.6.1:</b> open the <code>.ipa</code> with <b>TrollStore</b> and tap <b>Install</b>. It stays installed for good.
    - <b>Newer iOS:</b> install it with <b>iloader</b> (“Import IPA”, from a computer) or <b>SideStore</b>, using your free Apple ID. Turn on <b>Settings › Privacy &amp; Security › Developer Mode</b> when asked. With a free Apple ID the app must be <b>re-signed every 7 days</b> (SideStore can refresh it for you).
 2. Open <b>Settings › General › Keyboard › Keyboards › Add New Keyboard…</b> and choose <b>Nexa Keyboard</b>.
@@ -493,7 +532,7 @@ Real screenshots from version 1.1.3 (Hind Siliguri font, exact প্রভা�
 
 **Mac** (macOS 11 or newer)
 
-1. Download <code>NexaKeyboard-1.1.3-mac-universal.dmg</code> and open it.
+1. Download <code>NexaKeyboard-1.1.4-mac-universal.dmg</code> and open it.
 2. Double-click <b>Nexa Keyboard</b> in the window that opens, then click <b>Install</b>. It installs for your account only — no password — and adds all three inputs at once.
 3. The last screen has only one button, <b>Log out</b>. Logging out is required on every Mac. Save your work, click <b>Log out</b>, confirm macOS’s own message and log in again with your password. Now <b>Nexa Avro</b>, <b>Nexa Bijoy 52</b> and <b>Nexa Voice</b> are in the input menu and keep working after every restart — switching between them never asks for another log out.
 4. If macOS says it can’t open the app the first time (it isn’t notarized with a paid Apple account): <b>right-click Nexa Keyboard › Open › Open</b>. On macOS 15 or later, open <b>System Settings › Privacy &amp; Security</b> and click <b>Open Anyway</b>.
@@ -594,15 +633,14 @@ Found a security issue? Please report it privately — see [SECURITY.md](https:/
 
 ## Credits
 
-- The Android and iPhone keyboard design is inspired by <a href="https://github.com/Yeamin-Talukder/jolpai-keyboard">Jolpai Keyboard</a> by Yeamin Talukder (Apache-2.0) — thank you to its authors.
 - Offline voice: <a href="https://github.com/k2-fsa/sherpa-onnx">sherpa-onnx</a> (Apache-2.0) with free-licence models (Apache-2.0, MIT, CC-BY-4.0) from Alpha Cephei (Vosk), k2-fsa / icefall, NVIDIA (Parakeet), Meta (Omnilingual ASR) and OpenAI (Whisper tiny, for language detection).
-- Bangla fonts: <a href="https://fonts.google.com/specimen/Anek+Bangla">Anek Bangla</a> and Hind Siliguri (SIL Open Font License).
+- Bangla font: SolaimanLipi (SIL Open Font License 1.0, bundled with its licence). English font: Hind (SIL Open Font License).
 
 ## More from Nexa
 
 <table align="center">
   <tr>
-    <td align="center" colspan="2"><a href="https://nexasoftwarehub.pages.dev/"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/nexa-software-hub.png" width="96" alt="Nexa Software Hub logo"></a><br><b><a href="https://nexasoftwarehub.pages.dev/">Nexa Software Hub</a></b> — all Nexa apps in one place<br><sub><a href="https://nexasoftwarehub.pages.dev/">nexasoftwarehub.pages.dev</a></sub></td>
+    <td align="center" colspan="2"><a href="https://nexasoftwarehub.pages.dev/"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/nexa-hub.png" width="96" alt="Nexa Software Hub logo"></a><br><b><a href="https://nexasoftwarehub.pages.dev/">Nexa Software Hub</a></b> — all Nexa apps in one place<br><sub><a href="https://nexasoftwarehub.pages.dev/">nexasoftwarehub.pages.dev</a></sub></td>
   </tr>
   <tr>
     <td align="center" width="220"><a href="https://nexatgdrive.pages.dev/"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-tg-drive/main/assets/readme/nexa-icon.svg" width="64" alt="Nexa TG Drive logo"></a><br><b><a href="https://nexatgdrive.pages.dev/">Nexa TG Drive</a></b><br><sub>Your Telegram account as a private cloud drive</sub></td>
