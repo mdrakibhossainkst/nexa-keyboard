@@ -17,7 +17,7 @@
 <p align="center">
   <a href="https://nexakeyboard.pages.dev/"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">Download</a> &nbsp;·&nbsp;
-  <a href="#whats-new-in-112">What’s new</a> &nbsp;·&nbsp;
+  <a href="#whats-new-in-113">What’s new</a> &nbsp;·&nbsp;
   <a href="#features">Features</a> &nbsp;·&nbsp;
   <a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
   <a href="#layouts">Layouts</a> &nbsp;·&nbsp;
@@ -29,9 +29,9 @@
 <br>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-datapack-picker-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-datapack-picker-light.webp" width="600" alt="Nexa Keyboard 1.1.2 on a Mac: new themes arrive silently and appear in the suggestion-window theme picker"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v113-themes-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v113-themes-light.webp" width="600" alt="Nexa Keyboard 1.1.3 on a Mac: the same suggestion-bar themes as Windows, in the new readable Hind Siliguri font"></picture>
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-enter-search-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-enter-search-light.webp" width="197" alt="Nexa Keyboard 1.1.2 on Android: the Enter key follows the field — a search icon in a search field, styled like Shift, never coloured"></picture>
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v113-probhat-sakura.webp" width="197" alt="Nexa Keyboard 1.1.3 on Android: the exact প্রভাত layout in Hind Siliguri, every hint and vowel sign inside its key">
 </p>
 <p align="center"><sub>Computer &nbsp;·&nbsp; Phone</sub></p>
 
@@ -45,6 +45,30 @@
     <td width="25%" valign="top"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/switch.svg" width="40" alt=""><br><b>Speak to type</b><br><sub>Nexa Voice with downloadable offline voice languages and spoken punctuation.</sub></td>
     <td width="25%" valign="top"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/shield.svg" width="40" alt=""><br><b>Private by design</b><br><sub>No ads. What you type never leaves your device.</sub></td>
     <td width="25%" valign="top"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/update.svg" width="40" alt=""><br><b>Always up to date</b><br><sub>Updates download in the background and keep all your settings — nothing to reinstall.</sub></td>
+  </tr>
+</table>
+
+## What’s new in 1.1.3
+
+<sub>1.1.3 is about <b>readability and smoothness</b>. Every platform now uses the clear <b>Hind Siliguri</b> font for Bangla and English, typing is smoother with less lag, and the <b>প্রভাত and জাতীয় layouts match their standard layouts exactly</b> — every letter, small hint and vowel sign sits neatly inside its key, with ফলা in their original shape and no dotted circle. Gesture navigation is clean, search fields show Search, and Mac and Windows share the <b>same suggestion-bar themes</b>. Everything from 1.1.2 stays (see <a href="#whats-new-in-112">below</a>).</sub>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>Readable font, smoother typing</b>
+      <ul>
+        <li><b>Hind Siliguri everywhere</b>: Android, iPhone, Mac and Windows draw Bangla and English in the Hind Siliguri font (free licence, bundled), chosen because it is much easier to read at keyboard size</li>
+        <li><b>Smoother, less lag</b>: drawing and key handling were reworked on every platform — cached measurements, backgrounds drawn once, only the changed key redraws</li>
+        <li><b>Same themes on Mac and Windows</b>: identical suggestion-bar theme names, order and colours on both, including your own and silently downloaded themes; the app icon is unchanged</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top"><b>Exact layouts, clean gesture area</b>
+      <ul>
+        <li><b>প্রভাত and জাতীয় exactly as standard</b>, normal and Shift layers, on Android and iPhone; long-press gives the small hint letter</li>
+        <li><b>Hints and কারচিহ্ন inside the keys</b> in English, Nexa Avro, প্রভাত and জাতীয়; <b>ফলা (্য, ্র, র্) in their original shape</b>, no dotted circle; uniform label sizes and alignment</li>
+        <li><b>Gesture mode</b>: no down-arrow or keyboard-switch icons, only a minimum gap above the gesture line, and your photo/video background continues through it; 3-button mode unchanged</li>
+        <li><b>Search shows Search</b> in the Play Store and everywhere like it, instead of a plain Enter</li>
+      </ul>
+    </td>
   </tr>
 </table>
 
@@ -230,63 +254,63 @@
 
 ## Screenshots
 
-Real screenshots from version 1.1.2 (context Enter, text-only UNI/ANSI, silently arrived themes, Smart Editing, professional mode and the new photo themes), taken on the build machines (Android emulator, iPhone simulator, Windows and macOS runners) and shown in device frames. On GitHub, images with a light and a dark version follow your theme.
+Real screenshots from version 1.1.3 (Hind Siliguri font, exact প্রভাত/জাতীয় layouts with hints inside the keys, clean gesture area, Search in search fields, and the same suggestion-bar themes on Mac and Windows), taken on the build machines (Android emulator, iPhone simulator, Windows and macOS runners) and shown in device frames. On GitHub, images with a light and a dark version follow your theme.
 
-**Android** <sub>(new in 1.1.2)</sub>
+**Android** <sub>(new in 1.1.3)</sub>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-enter-search-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-enter-search-light.webp" width="197" alt="Android 1.1.2: in a search field the Enter key shows a search icon and searches — uncoloured, like Shift"></picture>
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v113-probhat-sakura.webp" width="197" alt="Android 1.1.3: the exact প্রভাত layout in Hind Siliguri on the Pink Sakura theme — hints and vowel signs inside the keys, no dotted circle">
   &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-pack-sunrise.webp" width="197" alt="Android 1.1.2: Pack Sunrise — a theme that arrived silently in a data update">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v113-jatiyo-sakura.webp" width="197" alt="Android 1.1.3: the exact জাতীয় layout, uniform label sizes and alignment">
   &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v112-photo-sakura.webp" width="197" alt="Android 1.1.2: new photo theme — Sakura">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v113-enter-search-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v113-enter-search-light.webp" width="197" alt="Android 1.1.3: in a search field (Play Store and everywhere like it) the Enter key shows Search"></picture>
 </p>
-<p align="center"><sub>Enter follows the field &nbsp;·&nbsp; Pack Sunrise, arrived silently &nbsp;·&nbsp; Pink Sakura photo theme</sub></p>
+<p align="center"><sub>প্রভাত exact &nbsp;·&nbsp; জাতীয় exact &nbsp;·&nbsp; Search in search fields</sub></p>
 
-**iPhone** <sub>(new in 1.1.2)</sub>
+**iPhone** <sub>(new in 1.1.3)</sub>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-themes-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-themes-light.webp" width="197" alt="iPhone 1.1.2: Themes — one theme per row, full width, so each is easy to see"></picture>
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v113-probhat-sakura.webp" width="197" alt="iPhone 1.1.3: the exact প্রভাত layout in Hind Siliguri, hints inside the keys">
   &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-themes-pack-dark.webp" width="197" alt="iPhone 1.1.2: New themes from a silent data update — Pack Sunrise and Pack Midnight Rose, one per row">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v113-jatiyo-sakura.webp" width="197" alt="iPhone 1.1.3: the exact জাতীয় layout, ফলা in original shape, no dotted circle">
   &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v112-photo-sakura.webp" width="197" alt="iPhone 1.1.2: new photo theme — Sakura">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v113-gesture-sakura.webp" width="197" alt="iPhone 1.1.3: gesture area — no switch icon, minimum gap, Pink Sakura background continuous to the bottom">
 </p>
-<p align="center"><sub>Themes one per row &nbsp;·&nbsp; New themes, arrived silently &nbsp;·&nbsp; Pink Sakura photo theme</sub></p>
+<p align="center"><sub>প্রভাত exact &nbsp;·&nbsp; জাতীয় exact &nbsp;·&nbsp; Clean gesture area</sub></p>
 
-**Windows** <sub>(new in 1.1.2)</sub>
+**Windows** <sub>(new in 1.1.3)</sub>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v112-pack-picker-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v112-pack-picker-light.webp" width="600" alt="Windows 1.1.2: Downloaded themes — themes that arrived silently, ready to pick for the Bangla and English bars"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v113-themes-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v113-themes-light.webp" width="600" alt="Windows 1.1.3: suggestion-bar themes — the same set, names and colours as Mac, in Hind Siliguri"></picture>
 </p>
-<p align="center"><sub>Downloaded themes: arrived silently, pick one for each bar</sub></p>
+<p align="center"><sub>The same suggestion-bar themes as Mac</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v112-my-theme-editor-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v112-my-theme-editor-light.webp" width="600" alt="Windows 1.1.2: Add your theme — colours, corner roundness and glass, with Use for Bangla/English and copy/paste theme code"></picture>
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v113-bar-blue.webp" width="600" alt="Windows 1.1.3: Nexa Blue suggestion bar in Hind Siliguri">
 </p>
-<p align="center"><sub>Add your theme: colours &nbsp;·&nbsp; Use for Bangla / English &nbsp;·&nbsp; theme code</sub></p>
+<p align="center"><sub>Nexa Blue bar, Hind Siliguri</sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v112-smart-edit-light.webp" width="600" alt="Windows 1.1.2: Smart Editing in Notepad — the word you typed is offered with its suggestions, numbered for Shift+1 to Shift+9">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v113-bar-liquid.webp" width="600" alt="Windows 1.1.3: Liquid Glass suggestion bar">
 </p>
-<p align="center"><sub>Smart Editing: your typed word, offered back with suggestions</sub></p>
+<p align="center"><sub>Liquid Glass bar</sub></p>
 
-**Mac** <sub>(new in 1.1.2)</sub>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-datapack-picker-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-datapack-picker-light.webp" width="600" alt="Mac 1.1.2: Suggestion window — new themes arrive silently (Sunset Glow, Midnight Glow) and appear in the Bangla and English theme pickers"></picture>
-</p>
-<p align="center"><sub>New themes arrive silently, shown in the picker</sub></p>
+**Mac** <sub>(new in 1.1.3)</sub>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-my-theme-editor-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-my-theme-editor-light.webp" width="600" alt="Mac 1.1.2: Add your theme — name and colours for your own suggestion-bar theme"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v113-themes-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v113-themes-light.webp" width="600" alt="Mac 1.1.3: suggestion-bar themes — the same set, names and colours as Windows"></picture>
 </p>
-<p align="center"><sub>Add your theme: your own bar theme</sub></p>
+<p align="center"><sub>The same suggestion-bar themes as Windows</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-smart-edit-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v112-smart-edit-light.webp" width="600" alt="Mac 1.1.2: Smart Editing — select a word, Control+Option+Shift+E, and your originally typed English is offered with the suggestions"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v113-bijoy-chart-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v113-bijoy-chart-light.webp" width="600" alt="Mac 1.1.3: বিজয় ৫২ key chart in Hind Siliguri, ফলা and signs in original shape"></picture>
 </p>
-<p align="center"><sub>Smart Editing: Control+Option+Shift+E, original roman on top</sub></p>
+<p align="center"><sub>বিজয় ৫২ chart, Hind Siliguri</sub></p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v113-fola-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v113-fola-light.webp" width="600" alt="Mac 1.1.3: ফলা, কারচিহ্ন and রেফ in their original shape, no dotted circle"></picture>
+</p>
+<p align="center"><sub>ফলা and signs, original shape</sub></p>
 
 
 ## Features
@@ -342,7 +366,7 @@ Real screenshots from version 1.1.2 (context Enter, text-only UNI/ANSI, silently
         <li>Backup and restore of settings, learned words, pinned clips and custom themes</li>
         <li><b>Enter follows the field (1.1.2)</b> — search, send, go, next and done actions, never coloured, styled like Shift; <b>UNI/ANSI text only</b>, a separate top-bar section with optional blur, and image/video opacity and blur sliders</li>
         <li><b>Themes one per row, full width (1.1.2)</b> (Quick themes unchanged), 9 new built-in photo themes, and silently arrived themes in the picker</li>
-        <li><b>Never overlaps Back / Home / Recent (1.1.2)</b>: exact themed bottom strip in both navigation modes, minimise and keyboard-switch buttons visible, plus a <b>Hide keyboard</b> tile in Tools</li>
+        <li><b>Never overlaps Back / Home / Recent (1.1.2)</b>: exact themed bottom strip in both navigation modes, no minimise or keyboard-switch icons in gesture mode (1.1.3), background continuous through the strip, plus a <b>Hide keyboard</b> tile in Tools</li>
         <li>Updates: downloads in the background, then an <b>Update ready</b> notification — tap <b>Install</b> once and Android’s installer opens</li>
       </ul>
     </td>
@@ -421,10 +445,10 @@ Real screenshots from version 1.1.2 (context Enter, text-only UNI/ANSI, silently
 
 | Platform | File | Needs |
 |---|---|---|
-| Android | `NexaKeyboard-1.1.2-android.apk` | Android 7.0 or newer, on an ARM phone (almost every phone) |
-| iPhone | `NexaKeyboard-1.1.2-ios.ipa` | iOS 15 or newer; installed with TrollStore, iloader or SideStore |
-| Windows | `NexaKeyboard-1.1.2-windows-x64-setup.exe` or `NexaKeyboard-1.1.2-windows-x64.msi` | Windows 10 or 11, 64-bit |
-| Mac | `NexaKeyboard-1.1.2-mac-universal.dmg` | macOS 11 or newer — Apple Silicon and Intel |
+| Android | `NexaKeyboard-1.1.3-android.apk` | Android 7.0 or newer, on an ARM phone (almost every phone) |
+| iPhone | `NexaKeyboard-1.1.3-ios.ipa` | iOS 15 or newer; installed with TrollStore, iloader or SideStore |
+| Windows | `NexaKeyboard-1.1.3-windows-x64-setup.exe` or `NexaKeyboard-1.1.3-windows-x64.msi` | Windows 10 or 11, 64-bit |
+| Mac | `NexaKeyboard-1.1.3-mac-universal.dmg` | macOS 11 or newer — Apple Silicon and Intel |
 
 ## Get started
 
@@ -437,7 +461,7 @@ Real screenshots from version 1.1.2 (context Enter, text-only UNI/ANSI, silently
 
 **iPhone** (iOS 15 or newer)
 
-1. Download <code>NexaKeyboard-1.1.2-ios.ipa</code> from the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a>. It is not on the App Store (that needs a paid Apple developer account), so it is installed from the file:
+1. Download <code>NexaKeyboard-1.1.3-ios.ipa</code> from the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a>. It is not on the App Store (that needs a paid Apple developer account), so it is installed from the file:
    - <b>iOS 15 – 16.6.1:</b> open the <code>.ipa</code> with <b>TrollStore</b> and tap <b>Install</b>. It stays installed for good.
    - <b>Newer iOS:</b> install it with <b>iloader</b> (“Import IPA”, from a computer) or <b>SideStore</b>, using your free Apple ID. Turn on <b>Settings › Privacy &amp; Security › Developer Mode</b> when asked. With a free Apple ID the app must be <b>re-signed every 7 days</b> (SideStore can refresh it for you).
 2. Open <b>Settings › General › Keyboard › Keyboards › Add New Keyboard…</b> and choose <b>Nexa Keyboard</b>.
@@ -469,7 +493,7 @@ Real screenshots from version 1.1.2 (context Enter, text-only UNI/ANSI, silently
 
 **Mac** (macOS 11 or newer)
 
-1. Download <code>NexaKeyboard-1.1.2-mac-universal.dmg</code> and open it.
+1. Download <code>NexaKeyboard-1.1.3-mac-universal.dmg</code> and open it.
 2. Double-click <b>Nexa Keyboard</b> in the window that opens, then click <b>Install</b>. It installs for your account only — no password — and adds all three inputs at once.
 3. The last screen has only one button, <b>Log out</b>. Logging out is required on every Mac. Save your work, click <b>Log out</b>, confirm macOS’s own message and log in again with your password. Now <b>Nexa Avro</b>, <b>Nexa Bijoy 52</b> and <b>Nexa Voice</b> are in the input menu and keep working after every restart — switching between them never asks for another log out.
 4. If macOS says it can’t open the app the first time (it isn’t notarized with a paid Apple account): <b>right-click Nexa Keyboard › Open › Open</b>. On macOS 15 or later, open <b>System Settings › Privacy &amp; Security</b> and click <b>Open Anyway</b>.
