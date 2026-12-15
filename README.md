@@ -17,7 +17,7 @@
 <p align="center">
   <a href="https://nexakeyboard.pages.dev/"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">Download</a> &nbsp;·&nbsp;
-  <a href="#whats-new-in-114">What’s new</a> &nbsp;·&nbsp;
+  <a href="#whats-new-in-115">What’s new</a> &nbsp;·&nbsp;
   <a href="#features">Features</a> &nbsp;·&nbsp;
   <a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
   <a href="#layouts">Layouts</a> &nbsp;·&nbsp;
@@ -29,9 +29,9 @@
 <br>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v114-designs-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v114-designs-light.webp" width="600" alt="Nexa Keyboard 1.1.4 on a Mac: the new suggestion-bar designs in blue, Bangla in SolaimanLipi, your typed word first"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v114-designs-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v114-designs-light.webp" width="600" alt="Nexa Keyboard on a Mac: the suggestion-bar designs in blue, Bangla in SolaimanLipi, your typed word first"></picture>
   &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v114-avro-na-sakura.webp" width="197" alt="Nexa Keyboard 1.1.4 on Android: type na and না is suggestion 1, highlighted, na is suggestion 2 — no serial numbers, outline অ icon top-left">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v114-avro-na-sakura.webp" width="197" alt="Nexa Keyboard on Android: type na and না is suggestion 1, highlighted, na is suggestion 2 — no serial numbers, outline অ icon top-left">
 </p>
 <p align="center"><sub>Computer &nbsp;·&nbsp; Phone</sub></p>
 
@@ -45,6 +45,29 @@
     <td width="25%" valign="top"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/switch.svg" width="40" alt=""><br><b>Speak to type</b><br><sub>Nexa Voice with downloadable offline voice languages and spoken punctuation.</sub></td>
     <td width="25%" valign="top"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/shield.svg" width="40" alt=""><br><b>Private by design</b><br><sub>No ads. What you type never leaves your device.</sub></td>
     <td width="25%" valign="top"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/update.svg" width="40" alt=""><br><b>Always up to date</b><br><sub>Updates download in the background and keep all your settings — nothing to reinstall.</sub></td>
+  </tr>
+</table>
+
+## What’s new in 1.1.5
+
+<sub>1.1.5 fixes four things found in real use of 1.1.4: a stray <b>dot under a desktop suggestion</b> is gone, <b>spelling corrections</b> are offered again, a suggestion you <b>select with the arrow keys is the one Enter or Space commits</b>, and on the phone an <b>update popup</b> appears when you open the app, with a reminder notification every 6 hours while you don't. Everything from 1.1.4 stays (see <a href="#whats-new-in-114">below</a>).</sub>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>Suggestions, fixed (Mac and Windows)</b>
+      <ul>
+        <li><b>No dot under any suggestion</b>: typing <code>na</code> no longer shows a small dot under নাম (or under any other suggestion) in the desktop bar</li>
+        <li><b>Spelling corrections are back</b>: type দ্যাশবোর্ড and ড্যাশবোর্ড is offered as a correction suggestion — your typed word still stays first, and nothing is replaced unless you pick the correction</li>
+        <li><b>Selected means selected</b>: move to a suggestion with the arrow keys and press <b>Enter</b> or <b>Space</b> — the selected suggestion is committed. With nothing selected, Enter and Space still commit exactly what you typed</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top"><b>Update popup on the phone (Android and iPhone)</b>
+      <ul>
+        <li><b>Popup when you open the app</b>: if a new version is ready, opening Nexa Keyboard shows it — tap <b>Update</b> and it downloads, then one <b>Install</b> tap finishes it on Android</li>
+        <li><b>Reminder every 6 hours</b>: if you don't open the app, a notification reminds you every 6 hours; tap the notification to update</li>
+        <li>On iPhone the popup opens the download in Safari, where installation is done, as before; iOS itself decides the exact background timing, and notifications need your permission</li>
+      </ul>
+    </td>
   </tr>
 </table>
 
@@ -294,63 +317,73 @@
 
 ## Screenshots
 
-Real screenshots from version 1.1.4 (new logo, SolaimanLipi Bangla, your typed word first — না highlighted with na second — and the new desktop suggestion-bar designs), taken on the build machines (Android emulator, iPhone simulator, Windows and macOS runners) and shown in device frames. On GitHub, images with a light and a dark version follow your theme.
+Real screenshots from version 1.1.5 (the fixed desktop suggestion bar — no dot under নাম, ড্যাশবোর্ড offered for দ্যাশবোর্ড, the arrow-selected suggestion highlighted — and the app home showing Version 1.1.5), with the keyboard screens from 1.1.4 that are unchanged, taken on the build machines (Android emulator, iPhone simulator, Windows and macOS runners) and shown in device frames. On GitHub, images with a light and a dark version follow your theme.
 
-**Android** <sub>(new in 1.1.4)</sub>
+**Android** <sub>(home new in 1.1.5)</sub>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v114-avro-na-sakura.webp" width="197" alt="Android 1.1.4: type na and না is suggestion 1, highlighted, na is suggestion 2 — no serial numbers, outline অ icon top-left, Pink Sakura theme">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v114-avro-na-sakura.webp" width="197" alt="Android: type na and না is suggestion 1, highlighted, na is suggestion 2 — no serial numbers, outline অ icon top-left, Pink Sakura theme">
   &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v114-probhat-sakura.webp" width="197" alt="Android 1.1.4: the exact প্রভাত layout in SolaimanLipi, hints and vowel signs inside the keys">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v114-probhat-sakura.webp" width="197" alt="Android: the exact প্রভাত layout in SolaimanLipi, hints and vowel signs inside the keys">
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v114-home-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v114-home-light.webp" width="197" alt="Android 1.1.4: the app home with the new Nexa Keyboard logo"></picture>
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-v115-home-light.webp" width="197" alt="Android 1.1.5: the app home showing Version 1.1.5">
 </p>
-<p align="center"><sub>Your word first &nbsp;·&nbsp; প্রভাত in SolaimanLipi &nbsp;·&nbsp; New logo</sub></p>
+<p align="center"><sub>Your word first &nbsp;·&nbsp; প্রভাত in SolaimanLipi &nbsp;·&nbsp; Home (1.1.5)</sub></p>
 
-**iPhone** <sub>(new in 1.1.4)</sub>
+**iPhone** <sub>(home new in 1.1.5)</sub>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v114-avro-na-sakura.webp" width="197" alt="iPhone 1.1.4: type na and না is suggestion 1, highlighted, na is suggestion 2 — no serial numbers, outline অ icon top-left">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v114-avro-na-sakura.webp" width="197" alt="iPhone: type na and না is suggestion 1, highlighted, na is suggestion 2 — no serial numbers, outline অ icon top-left">
   &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v114-probhat-sakura.webp" width="197" alt="iPhone 1.1.4: the exact প্রভাত layout in SolaimanLipi, hints inside the keys">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v114-probhat-sakura.webp" width="197" alt="iPhone: the exact প্রভাত layout in SolaimanLipi, hints inside the keys">
   &nbsp;
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v114-jatiyo-sakura.webp" width="197" alt="iPhone 1.1.4: the exact জাতীয় layout in SolaimanLipi, ফলা in original shape, no dotted circle">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v115-home-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/iphone-v115-home-light.webp" width="197" alt="iPhone 1.1.5: the app home showing Version 1.1.5"></picture>
 </p>
-<p align="center"><sub>Your word first &nbsp;·&nbsp; প্রভাত exact &nbsp;·&nbsp; জাতীয় exact</sub></p>
+<p align="center"><sub>Your word first &nbsp;·&nbsp; প্রভাত exact &nbsp;·&nbsp; Home (1.1.5)</sub></p>
 
-**Windows** <sub>(new in 1.1.4)</sub>
+**Windows** <sub>(suggestion fixes new in 1.1.5)</sub>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v114-designs.webp" width="600" alt="Windows 1.1.4: the new blue horizontal suggestion-bar designs — your typed word first, dotted numbers, UNI badge">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v114-designs.webp" width="600" alt="Windows: the blue horizontal suggestion-bar designs — your typed word first, dotted numbers, UNI badge">
 </p>
 <p align="center"><sub>New suggestion-bar designs</sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v114-badges.webp" width="600" alt="Windows 1.1.4: UNI / ANSI / EN / VOICE badges and layout icons — অ for Nexa Avro, বি for বিজয়, microphone for Nexa Voice, main logo for English">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v115-na-no-dot.webp" width="600" alt="Windows 1.1.5: type na — না first, na second, নাম with no dot under it">
 </p>
-<p align="center"><sub>Badges and layout icons</sub></p>
+<p align="center"><sub>No dot under any suggestion (1.1.5)</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v114-settings-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v114-settings-light.webp" width="600" alt="Windows 1.1.4: Settings with the new logo and the suggestion-bar design picker"></picture>
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v115-dashboard.webp" width="600" alt="Windows 1.1.5: type দ্যাশবোর্ড and the spelling correction ড্যাশবোর্ড is offered">
 </p>
-<p align="center"><sub>Settings, new logo</sub></p>
-
-**Mac** <sub>(new in 1.1.4)</sub>
+<p align="center"><sub>Spelling correction offered (1.1.5)</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v114-designs-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v114-designs-light.webp" width="600" alt="Mac 1.1.4: the same new suggestion-bar designs as Windows, in blue"></picture>
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/windows-v115-selected.webp" width="600" alt="Windows 1.1.5: ভালো selected with the arrow keys — Enter or Space commits the selected suggestion">
+</p>
+<p align="center"><sub>Selected suggestion commits on Enter / Space (1.1.5)</sub></p>
+
+**Mac** <sub>(suggestion fixes new in 1.1.5)</sub>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v114-designs-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v114-designs-light.webp" width="600" alt="Mac: the same suggestion-bar designs as Windows, in blue"></picture>
 </p>
 <p align="center"><sub>Same designs as Windows</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v114-badges-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v114-badges-light.webp" width="600" alt="Mac 1.1.4: UNI / ANSI / EN / VOICE badges and layout icons with the new main logo"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v115-na-no-dot-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v115-na-no-dot-light.webp" width="600" alt="Mac 1.1.5: type na — না first, na second, নাম with no dot under it"></picture>
 </p>
-<p align="center"><sub>Badges and layout icons</sub></p>
+<p align="center"><sub>No dot under any suggestion (1.1.5)</sub></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v114-suggestions-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v114-suggestions-light.webp" width="600" alt="Mac 1.1.4: choose how many suggestions show — 6 by default, 3 to 10 — and pick from 7 colours and 17 designs"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v115-dashboard-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v115-dashboard-light.webp" width="600" alt="Mac 1.1.5: type দ্যাশবোর্ড and the spelling correction ড্যাশবোর্ড is offered"></picture>
 </p>
-<p align="center"><sub>How many suggestions: your choice</sub></p>
+<p align="center"><sub>Spelling correction offered (1.1.5)</sub></p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v115-selected-dark.webp"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/mac-v115-selected-light.webp" width="600" alt="Mac 1.1.5: ভালো selected with the arrow keys — Enter or Space commits the selected suggestion"></picture>
+</p>
+<p align="center"><sub>Selected suggestion commits on Enter / Space (1.1.5)</sub></p>
 
 ## Features
 
@@ -484,10 +517,10 @@ Real screenshots from version 1.1.4 (new logo, SolaimanLipi Bangla, your typed w
 
 | Platform | File | Needs |
 |---|---|---|
-| Android | `NexaKeyboard-1.1.4-android.apk` | Android 7.0 or newer, on an ARM phone (almost every phone) |
-| iPhone | `NexaKeyboard-1.1.4-ios.ipa` | iOS 15 or newer; installed with TrollStore, iloader or SideStore |
-| Windows | `NexaKeyboard-1.1.4-windows-x64-setup.exe` or `NexaKeyboard-1.1.4-windows-x64.msi` | Windows 10 or 11, 64-bit |
-| Mac | `NexaKeyboard-1.1.4-mac-universal.dmg` | macOS 11 or newer — Apple Silicon and Intel |
+| Android | `NexaKeyboard-1.1.5-android.apk` | Android 7.0 or newer, on an ARM phone (almost every phone) |
+| iPhone | `NexaKeyboard-1.1.5-ios.ipa` | iOS 15 or newer; installed with TrollStore, iloader or SideStore |
+| Windows | `NexaKeyboard-1.1.5-windows-x64-setup.exe` or `NexaKeyboard-1.1.5-windows-x64.msi` | Windows 10 or 11, 64-bit |
+| Mac | `NexaKeyboard-1.1.5-mac-universal.dmg` | macOS 11 or newer — Apple Silicon and Intel |
 
 ## Get started
 
@@ -500,7 +533,7 @@ Real screenshots from version 1.1.4 (new logo, SolaimanLipi Bangla, your typed w
 
 **iPhone** (iOS 15 or newer)
 
-1. Download <code>NexaKeyboard-1.1.4-ios.ipa</code> from the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a>. It is not on the App Store (that needs a paid Apple developer account), so it is installed from the file:
+1. Download <code>NexaKeyboard-1.1.5-ios.ipa</code> from the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a>. It is not on the App Store (that needs a paid Apple developer account), so it is installed from the file:
    - <b>iOS 15 – 16.6.1:</b> open the <code>.ipa</code> with <b>TrollStore</b> and tap <b>Install</b>. It stays installed for good.
    - <b>Newer iOS:</b> install it with <b>iloader</b> (“Import IPA”, from a computer) or <b>SideStore</b>, using your free Apple ID. Turn on <b>Settings › Privacy &amp; Security › Developer Mode</b> when asked. With a free Apple ID the app must be <b>re-signed every 7 days</b> (SideStore can refresh it for you).
 2. Open <b>Settings › General › Keyboard › Keyboards › Add New Keyboard…</b> and choose <b>Nexa Keyboard</b>.
@@ -532,13 +565,13 @@ Real screenshots from version 1.1.4 (new logo, SolaimanLipi Bangla, your typed w
 
 **Mac** (macOS 11 or newer)
 
-1. Download <code>NexaKeyboard-1.1.4-mac-universal.dmg</code> and open it.
+1. Download <code>NexaKeyboard-1.1.5-mac-universal.dmg</code> and open it.
 2. Double-click <b>Nexa Keyboard</b> in the window that opens, then click <b>Install</b>. It installs for your account only — no password — and adds all three inputs at once.
 3. The last screen has only one button, <b>Log out</b>. Logging out is required on every Mac. Save your work, click <b>Log out</b>, confirm macOS’s own message and log in again with your password. Now <b>Nexa Avro</b>, <b>Nexa Bijoy 52</b> and <b>Nexa Voice</b> are in the input menu and keep working after every restart — switching between them never asks for another log out.
 4. If macOS says it can’t open the app the first time (it isn’t notarized with a paid Apple account): <b>right-click Nexa Keyboard › Open › Open</b>. On macOS 15 or later, open <b>System Settings › Privacy &amp; Security</b> and click <b>Open Anyway</b>.
 5. Switch with <b>Control + Space</b> or from the input menu in the menu bar.
 
-**Updating later?** Small data updates (new themes, announcements, feature flags and settings defaults) arrive silently with no tap on every platform, and new themes appear in the theme picker; layout data and small voice improvements still come with a normal app update. For a bigger update: Windows and Mac download, install and relaunch automatically in the background (Mac shows What’s New with one <b>Log out</b> button); Android pre-downloads it and shows an <b>Update ready</b> notification, so tap <b>Install</b> once; iPhone: install the new <code>.ipa</code> the same way as the first time. Your settings always stay.
+**Updating later?** Small data updates (new themes, announcements, feature flags and settings defaults) arrive silently with no tap on every platform, and new themes appear in the theme picker; layout data and small voice improvements still come with a normal app update. For a bigger update: Windows and Mac download, install and relaunch automatically in the background (Mac shows What’s New with one <b>Log out</b> button); Android shows an <b>update popup when you open the app</b> (tap <b>Update</b>, then one <b>Install</b> tap) and reminds you by notification every 6 hours while the app stays unopened; iPhone shows the same popup on open, opening the download in Safari; iPhone: install the new <code>.ipa</code> the same way as the first time. Your settings always stay.
 
 ## FAQ
 
@@ -640,7 +673,7 @@ Found a security issue? Please report it privately — see [SECURITY.md](https:/
 
 <table align="center">
   <tr>
-    <td align="center" colspan="2"><a href="https://nexasoftwarehub.pages.dev/"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/nexa-software-hub.png" width="96" alt="Nexa Software Hub logo"></a><br><b><a href="https://nexasoftwarehub.pages.dev/">Nexa Software Hub</a></b> — all Nexa apps in one place<br><sub><a href="https://nexasoftwarehub.pages.dev/">nexasoftwarehub.pages.dev</a></sub></td>
+    <td align="center" colspan="2"><a href="https://nexasoftwarehub.pages.dev/"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/nexa-hub.png" width="96" alt="Nexa Software Hub logo"></a><br><b><a href="https://nexasoftwarehub.pages.dev/">Nexa Software Hub</a></b> — all Nexa apps in one place<br><sub><a href="https://nexasoftwarehub.pages.dev/">nexasoftwarehub.pages.dev</a></sub></td>
   </tr>
   <tr>
     <td align="center" width="220"><a href="https://nexatgdrive.pages.dev/"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-tg-drive/main/assets/readme/nexa-icon.svg" width="64" alt="Nexa TG Drive logo"></a><br><b><a href="https://nexatgdrive.pages.dev/">Nexa TG Drive</a></b><br><sub>Your Telegram account as a private cloud drive</sub></td>
