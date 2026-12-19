@@ -669,17 +669,14 @@ Found a security issue? Please report it privately — see [SECURITY.md](https:/
 - Offline voice: <a href="https://github.com/k2-fsa/sherpa-onnx">sherpa-onnx</a> (Apache-2.0) with free-licence models (Apache-2.0, MIT, CC-BY-4.0) from Alpha Cephei (Vosk), k2-fsa / icefall, NVIDIA (Parakeet), Meta (Omnilingual ASR) and OpenAI (Whisper tiny, for language detection).
 - Bangla font: SolaimanLipi (SIL Open Font License 1.0, bundled with its licence). English font: Hind (SIL Open Font License).
 
-## More from Nexa
+## Nexa Software Hub
 
-<table align="center">
-  <tr>
-    <td align="center" colspan="2"><a href="https://nexasoftwarehub.pages.dev/"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/nexa-software-hub.png" width="96" alt="Nexa Software Hub logo"></a><br><b><a href="https://nexasoftwarehub.pages.dev/">Nexa Software Hub</a></b> — all Nexa apps in one place<br><sub><a href="https://nexasoftwarehub.pages.dev/">nexasoftwarehub.pages.dev</a></sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="220"><a href="https://nexatgdrive.pages.dev/"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-tg-drive/main/assets/readme/nexa-icon.svg" width="64" alt="Nexa TG Drive logo"></a><br><b><a href="https://nexatgdrive.pages.dev/">Nexa TG Drive</a></b><br><sub>Your Telegram account as a private cloud drive</sub></td>
-    <td align="center" width="220"><a href="https://nexatube.pages.dev/"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-tube/main/assets/readme/nexatube-mark.png" width="64" alt="NexaTube logo"></a><br><b><a href="https://nexatube.pages.dev/">NexaTube</a></b><br><sub>YouTube &amp; YouTube Music, with no ads</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://nexasoftwarehub.pages.dev/"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/nexa-software-hub.png" width="96" alt="Nexa Software Hub logo"></a><br>
+  <b><a href="https://nexasoftwarehub.pages.dev/">Nexa Software Hub</a></b><br>
+  <sub>Making everyday work easier.</sub><br>
+  <sub><a href="https://nexasoftwarehub.pages.dev/">nexasoftwarehub.pages.dev</a></sub>
+</p>
 
 <br>
 
