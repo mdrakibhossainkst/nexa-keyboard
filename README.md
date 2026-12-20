@@ -17,7 +17,7 @@
 <p align="center">
   <a href="https://nexakeyboard.pages.dev/"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">Download</a> &nbsp;·&nbsp;
-  <a href="#whats-new-in-116">What’s new</a> &nbsp;·&nbsp;
+  <a href="#whats-new-in-117">What’s new</a> &nbsp;·&nbsp;
   <a href="#features">Features</a> &nbsp;·&nbsp;
   <a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
   <a href="#layouts">Layouts</a> &nbsp;·&nbsp;
@@ -45,6 +45,28 @@
     <td width="25%" valign="top"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/switch.svg" width="40" alt=""><br><b>Speak to type</b><br><sub>Nexa Voice with downloadable offline voice languages and spoken punctuation (Android, Windows, Mac).</sub></td>
     <td width="25%" valign="top"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/shield.svg" width="40" alt=""><br><b>Private by design</b><br><sub>No ads. What you type never leaves your device.</sub></td>
     <td width="25%" valign="top"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/update.svg" width="40" alt=""><br><b>Always up to date</b><br><sub>Updates download in the background and keep all your settings — nothing to reinstall.</sub></td>
+  </tr>
+</table>
+
+## What’s new in 1.1.7
+
+<sub>1.1.7 adds a <b>splash screen</b> with the Nexa Keyboard and <b>Nexa Software Hub</b> logos, puts the <b>new developer photo</b> inside the app, and brings <b>update improvements</b>. Everything from 1.1.6 stays (see <a href="#whats-new-in-116">below</a>).</sub>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>Splash screen</b>
+      <ul>
+        <li>When the app opens, a splash screen shows the Nexa Keyboard logo with the <b>Nexa Software Hub</b> logo and “A product of Nexa Software Hub”</li>
+        <li>The <b>new developer photo</b> is inside the app, with the developer name</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top"><b>Update improvements</b>
+      <ul>
+        <li>Notifications show the Nexa Keyboard logo, and an update notification appears in the notification bar</li>
+        <li>On mobile, tapping it (or opening the app) shows an update popup with download progress inside the app and direct install when done; desktop and Mac auto update stays as before</li>
+        <li>Everything from 1.1.6 stays — the fresh iPhone app, the globe switch button and Report a problem</li>
+      </ul>
+    </td>
   </tr>
 </table>
 
@@ -120,7 +142,7 @@
   <tr>
     <td width="50%" valign="top"><b>SolaimanLipi font</b>
       <ul>
-        <li><b>All Bangla</b> — keys, hints, suggestions, প্রভাত, জাতীয় and বিজয় layouts, on mobile and desktop — is now drawn in <b>SolaimanLipi</b> (free licence, bundled); English keeps its current font</li>
+        <li><b>All Bangla</b> — keys, hints, suggestions, প্রভাত, জাতীয় and বিজয় layouts, on mobile and desktop — is now drawn in <b>SolaimanLipi</b> (open licence, bundled); English keeps its current font</li>
         <li>Layouts, hints inside the keys and ফলা in their original shape stay exactly as corrected in 1.1.3</li>
       </ul>
     </td>
@@ -141,7 +163,7 @@
   <tr>
     <td width="50%" valign="top"><b>Readable font, smoother typing</b>
       <ul>
-        <li><b>Hind Siliguri everywhere</b>: Android, iPhone, Mac and Windows draw Bangla and English in the Hind Siliguri font (free licence, bundled), chosen because it is much easier to read at keyboard size</li>
+        <li><b>Hind Siliguri everywhere</b>: Android, iPhone, Mac and Windows draw Bangla and English in the Hind Siliguri font (open licence, bundled), chosen because it is much easier to read at keyboard size</li>
         <li><b>Smoother, less lag</b>: drawing and key handling were reworked on every platform — cached measurements, backgrounds drawn once, only the changed key redraws</li>
         <li><b>Same themes on Mac and Windows</b>: identical suggestion-bar theme names, order and colours on both, including your own and silently downloaded themes; the app icon is unchanged</li>
       </ul>
@@ -339,7 +361,7 @@
 
 ## Screenshots
 
-Real screenshots from version 1.1.6 on Android and iPhone (the fresh iPhone home, the globe keyboard-switch button and Report a problem), with the unchanged Windows and Mac suggestion bar, shown in device frames. On GitHub, images with a light and a dark version follow your theme.
+Real screenshots from version 1.1.6 on Android and iPhone (unchanged in 1.1.7) (the fresh iPhone home, the globe keyboard-switch button and Report a problem), with the unchanged Windows and Mac suggestion bar, shown in device frames. On GitHub, images with a light and a dark version follow your theme.
 
 **Android** <sub>(new in 1.1.6)</sub>
 
@@ -418,7 +440,7 @@ Real screenshots from version 1.1.6 on Android and iPhone (the fresh iPhone home
       <b>Nexa Voice</b> <sub>(Android, Windows, Mac — not on iPhone)</sub>
       <ul>
         <li>Download only the languages you need — then voice typing works fully offline</li>
-        <li>89 languages from free-licence models: Bangla (94 MB) and English (73 MB) with words appearing while you speak, plus many more (some marked <i>Beta</i>)</li>
+        <li>89 languages from open-licence models: Bangla (94 MB) and English (73 MB) with words appearing while you speak, plus many more (some marked <i>Beta</i>)</li>
         <li><b>Follows your selected mode (1.1.1)</b>: Bangla voice types Unicode in Unicode mode and Bijoy ANSI in ANSI mode</li>
         <li>Say the punctuation: “কমা”, “দাঁড়ি”, “প্রশ্নচিহ্ন”, “নতুন লাইন” — or “comma”, “full stop”, “question mark”, “new line”</li>
         <li><b>Auto</b> language: one extra 103 MB download lets Nexa Voice pick among your downloaded languages after each pause. For Bangla it needs a full sentence — short phrases often keep the previous language — and you can always choose the language yourself</li>
@@ -519,10 +541,10 @@ Real screenshots from version 1.1.6 on Android and iPhone (the fresh iPhone home
 
 | Platform | File | Needs |
 |---|---|---|
-| Android | `NexaKeyboard-1.1.6-android.apk` | Android 7.0 or newer, on an ARM phone (almost every phone) |
-| iPhone | `NexaKeyboard-1.1.6-ios.ipa` | iOS 15 or newer; installed with TrollStore, iloader or SideStore |
-| Windows | `NexaKeyboard-1.1.6-windows-x64-setup.exe` or `NexaKeyboard-1.1.6-windows-x64.msi` | Windows 10 or 11, 64-bit |
-| Mac | `NexaKeyboard-1.1.6-mac-universal.dmg` | macOS 11 or newer — Apple Silicon and Intel |
+| Android | `NexaKeyboard-1.1.7-android.apk` | Android 7.0 or newer, on an ARM phone (almost every phone) |
+| iPhone | `NexaKeyboard-1.1.7-ios.ipa` | iOS 15 or newer; installed with TrollStore, iloader or SideStore |
+| Windows | `NexaKeyboard-1.1.7-windows-x64-setup.exe` or `NexaKeyboard-1.1.7-windows-x64.msi` | Windows 10 or 11, 64-bit |
+| Mac | `NexaKeyboard-1.1.7-mac-universal.dmg` | macOS 11 or newer — Apple Silicon and Intel |
 
 ## Get started
 
@@ -535,7 +557,7 @@ Real screenshots from version 1.1.6 on Android and iPhone (the fresh iPhone home
 
 **iPhone** (iOS 15 or newer)
 
-1. Download <code>NexaKeyboard-1.1.6-ios.ipa</code> from the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a>. It is not on the App Store (that needs a paid Apple developer account), so it is installed from the file:
+1. Download <code>NexaKeyboard-1.1.7-ios.ipa</code> from the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a>. It is not on the App Store (that needs a paid Apple developer account), so it is installed from the file:
    - <b>iOS 15 – 16.6.1:</b> open the <code>.ipa</code> with <b>TrollStore</b> and tap <b>Install</b>. It stays installed for good.
    - <b>Newer iOS:</b> install it with <b>iloader</b> (“Import IPA”, from a computer) or <b>SideStore</b>, using your Apple ID. Turn on <b>Settings › Privacy &amp; Security › Developer Mode</b> when asked. With that Apple ID the app must be <b>re-signed every 7 days</b> (SideStore can refresh it for you).
 2. Open <b>Settings › General › Keyboard › Keyboards › Add New Keyboard…</b> and choose <b>Nexa Keyboard</b>.
@@ -567,7 +589,7 @@ Real screenshots from version 1.1.6 on Android and iPhone (the fresh iPhone home
 
 **Mac** (macOS 11 or newer)
 
-1. Download <code>NexaKeyboard-1.1.6-mac-universal.dmg</code> and open it.
+1. Download <code>NexaKeyboard-1.1.7-mac-universal.dmg</code> and open it.
 2. Double-click <b>Nexa Keyboard</b> in the window that opens, then click <b>Install</b>. It installs for your account only — no password — and adds all three inputs at once.
 3. The last screen has only one button, <b>Log out</b>. Logging out is required on every Mac. Save your work, click <b>Log out</b>, confirm macOS’s own message and log in again with your password. Now <b>Nexa Avro</b>, <b>Nexa Bijoy 52</b> and <b>Nexa Voice</b> are in the input menu and keep working after every restart — switching between them never asks for another log out.
 4. If macOS says it can’t open the app the first time (it isn’t notarized with a paid Apple account): <b>right-click Nexa Keyboard › Open › Open</b>. On macOS 15 or later, open <b>System Settings › Privacy &amp; Security</b> and click <b>Open Anyway</b>.
@@ -668,7 +690,7 @@ Found a security issue? Please report it privately — see [SECURITY.md](https:/
 
 ## Credits
 
-- Offline voice: <a href="https://github.com/k2-fsa/sherpa-onnx">sherpa-onnx</a> (Apache-2.0) with free-licence models (Apache-2.0, MIT, CC-BY-4.0) from Alpha Cephei (Vosk), k2-fsa / icefall, NVIDIA (Parakeet), Meta (Omnilingual ASR) and OpenAI (Whisper tiny, for language detection).
+- Offline voice: <a href="https://github.com/k2-fsa/sherpa-onnx">sherpa-onnx</a> (Apache-2.0) with open-licence models (Apache-2.0, MIT, CC-BY-4.0) from Alpha Cephei (Vosk), k2-fsa / icefall, NVIDIA (Parakeet), Meta (Omnilingual ASR) and OpenAI (Whisper tiny, for language detection).
 - Bangla font: SolaimanLipi (SIL Open Font License 1.0, bundled with its licence). English font: Hind (SIL Open Font License).
 
 ## Nexa Software Hub
