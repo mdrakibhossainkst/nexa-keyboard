@@ -48,6 +48,28 @@
   </tr>
 </table>
 
+## What’s new in 1.1.9
+
+<sub>1.1.9 adds a <b>report fixed notification</b> and <b>lower battery use</b> on every platform. Everything from 1.1.8 stays (see <a href="#whats-new-in-118">below</a>).</sub>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>Report fixed notification</b>
+      <ul>
+        <li>When a problem you reported is marked Done, you get a detailed notification on the same device — even without contact details</li>
+        <li>It comes from Nexa Keyboard itself; tapping it opens the Report screen inside the app, and you can swipe it away</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top"><b>Lower battery use</b>
+      <ul>
+        <li>Fewer background checks and wakeups; update and report checks are batched together</li>
+        <li>Report checks run only while a report is pending</li>
+        <li>Everything from 1.1.8 stays</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
 ## What’s new in 1.1.8
 
 <sub>1.1.8 brings a <b>new splash design</b> and a <b>System / Light / Dark</b> appearance choice on every platform. Everything from 1.1.7 stays (see <a href="#whats-new-in-117">below</a>).</sub>
@@ -383,7 +405,7 @@
 
 ## Screenshots
 
-Real screenshots from version 1.1.6 on Android and iPhone (unchanged in 1.1.8) (the fresh iPhone home, the globe keyboard-switch button and Report a problem), with the unchanged Windows and Mac suggestion bar, shown in device frames. On GitHub, images with a light and a dark version follow your theme.
+Real screenshots from version 1.1.6 on Android and iPhone (unchanged in 1.1.9) (the fresh iPhone home, the globe keyboard-switch button and Report a problem), with the unchanged Windows and Mac suggestion bar, shown in device frames. On GitHub, images with a light and a dark version follow your theme.
 
 **Android** <sub>(new in 1.1.6)</sub>
 
@@ -563,10 +585,10 @@ Real screenshots from version 1.1.6 on Android and iPhone (unchanged in 1.1.8) (
 
 | Platform | File | Needs |
 |---|---|---|
-| Android | `NexaKeyboard-1.1.8-android.apk` | Android 7.0 or newer, on an ARM phone (almost every phone) |
-| iPhone | `NexaKeyboard-1.1.8-ios.ipa` | iOS 15 or newer; installed with TrollStore, iloader or SideStore |
-| Windows | `NexaKeyboard-1.1.8-windows-x64-setup.exe` or `NexaKeyboard-1.1.8-windows-x64.msi` | Windows 10 or 11, 64-bit |
-| Mac | `NexaKeyboard-1.1.8-mac-universal.dmg` | macOS 11 or newer — Apple Silicon and Intel |
+| Android | `NexaKeyboard-1.1.9-android.apk` | Android 7.0 or newer, on an ARM phone (almost every phone) |
+| iPhone | `NexaKeyboard-1.1.9-ios.ipa` | iOS 15 or newer; installed with TrollStore, iloader or SideStore |
+| Windows | `NexaKeyboard-1.1.9-windows-x64-setup.exe` or `NexaKeyboard-1.1.9-windows-x64.msi` | Windows 10 or 11, 64-bit |
+| Mac | `NexaKeyboard-1.1.9-mac-universal.dmg` | macOS 11 or newer — Apple Silicon and Intel |
 
 ## Get started
 
@@ -579,7 +601,7 @@ Real screenshots from version 1.1.6 on Android and iPhone (unchanged in 1.1.8) (
 
 **iPhone** (iOS 15 or newer)
 
-1. Download <code>NexaKeyboard-1.1.8-ios.ipa</code> from the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a>. It is not on the App Store (that needs a paid Apple developer account), so it is installed from the file:
+1. Download <code>NexaKeyboard-1.1.9-ios.ipa</code> from the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a>. It is not on the App Store (that needs a paid Apple developer account), so it is installed from the file:
    - <b>iOS 15 – 16.6.1:</b> open the <code>.ipa</code> with <b>TrollStore</b> and tap <b>Install</b>. It stays installed for good.
    - <b>Newer iOS:</b> install it with <b>iloader</b> (“Import IPA”, from a computer) or <b>SideStore</b>, using your Apple ID. Turn on <b>Settings › Privacy &amp; Security › Developer Mode</b> when asked. With that Apple ID the app must be <b>re-signed every 7 days</b> (SideStore can refresh it for you).
 2. Open <b>Settings › General › Keyboard › Keyboards › Add New Keyboard…</b> and choose <b>Nexa Keyboard</b>.
@@ -611,7 +633,7 @@ Real screenshots from version 1.1.6 on Android and iPhone (unchanged in 1.1.8) (
 
 **Mac** (macOS 11 or newer)
 
-1. Download <code>NexaKeyboard-1.1.8-mac-universal.dmg</code> and open it.
+1. Download <code>NexaKeyboard-1.1.9-mac-universal.dmg</code> and open it.
 2. Double-click <b>Nexa Keyboard</b> in the window that opens, then click <b>Install</b>. It installs for your account only — no password — and adds all three inputs at once.
 3. The last screen has only one button, <b>Log out</b>. Logging out is required on every Mac. Save your work, click <b>Log out</b>, confirm macOS’s own message and log in again with your password. Now <b>Nexa Avro</b>, <b>Nexa Bijoy 52</b> and <b>Nexa Voice</b> are in the input menu and keep working after every restart — switching between them never asks for another log out.
 4. If macOS says it can’t open the app the first time (it isn’t notarized with a paid Apple account): <b>right-click Nexa Keyboard › Open › Open</b>. On macOS 15 or later, open <b>System Settings › Privacy &amp; Security</b> and click <b>Open Anyway</b>.
