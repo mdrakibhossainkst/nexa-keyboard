@@ -17,7 +17,7 @@
 <p align="center">
   <a href="https://nexakeyboard.pages.dev/"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">Download</a> &nbsp;·&nbsp;
-  <a href="#whats-new-in-117">What’s new</a> &nbsp;·&nbsp;
+  <a href="#whats-new-in-120">What’s new</a> &nbsp;·&nbsp;
   <a href="#features">Features</a> &nbsp;·&nbsp;
   <a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
   <a href="#layouts">Layouts</a> &nbsp;·&nbsp;
@@ -45,6 +45,29 @@
     <td width="25%" valign="top"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/switch.svg" width="40" alt=""><br><b>Speak to type</b><br><sub>Nexa Voice with downloadable offline voice languages and spoken punctuation (Android, Windows, Mac).</sub></td>
     <td width="25%" valign="top"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/shield.svg" width="40" alt=""><br><b>Private by design</b><br><sub>No ads. What you type never leaves your device.</sub></td>
     <td width="25%" valign="top"><img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/update.svg" width="40" alt=""><br><b>Always up to date</b><br><sub>Updates download in the background and keep all your settings — nothing to reinstall.</sub></td>
+  </tr>
+</table>
+
+## What’s new in 1.2.0
+
+<sub>1.2.0 gives a <b>better mobile typing feel</b>, a <b>cleaner Windows screen</b> and <b>more reliable Bangla typing</b>. Everything from 1.1.9 stays (see <a href="#whats-new-in-119">below</a>).</sub>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>Better typing feel</b>
+      <ul>
+        <li>On mobile, key <b>haptics and sound</b> feel right, and the typed-word <b>preview appears instantly</b> as you type</li>
+        <li><b>Bangla typing is more reliable</b> across layouts</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top"><b>Cleaner desktop</b>
+      <ul>
+        <li>On Windows, the <b>bottom pill and popup are removed</b> — nothing extra sits at the bottom of your screen</li>
+        <li><b>Ctrl+Space</b> switches between the <b>last two layouts</b> you used, and Nexa Keyboard remembers that pair</li>
+        <li><b>Small desktop icons are clearer</b> and easier to recognise</li>
+        <li>Everything from 1.1.9 stays</li>
+      </ul>
+    </td>
   </tr>
 </table>
 
@@ -405,7 +428,7 @@
 
 ## Screenshots
 
-Real screenshots from version 1.1.6 on Android and iPhone (unchanged in 1.1.9) (the fresh iPhone home, the globe keyboard-switch button and Report a problem), with the unchanged Windows and Mac suggestion bar, shown in device frames. On GitHub, images with a light and a dark version follow your theme.
+Real screenshots from version 1.1.6 on Android and iPhone (unchanged in 1.2.0) (the fresh iPhone home, the globe keyboard-switch button and Report a problem), with the unchanged Windows and Mac suggestion bar, shown in device frames. On GitHub, images with a light and a dark version follow your theme.
 
 **Android** <sub>(new in 1.1.6)</sub>
 
@@ -532,7 +555,7 @@ Real screenshots from version 1.1.6 on Android and iPhone (unchanged in 1.1.9) (
         <li>Three inputs: <b>Nexa Avro</b> (Unicode ⇄ ANSI with the Uni/ANSI chip), <b>Nexa Bijoy 52</b> (classic বিজয় keys) and <b>Nexa Voice</b>; when Nexa is off you type with Windows’ own English</li>
         <li><b>Left-click the tray icon</b> for the input list; <b>Ctrl+Alt+1 … 5</b> pick an input directly, <b>Ctrl+Alt+B</b> turns Nexa on / off (all changeable in Settings)</li>
         <li>Slim suggestion bar under the cursor in the Anek Bangla font, with spelling alerts and fixes in the bar; in ANSI mode the word shows live on the page with the bar (1.1.0), and your selected font stays selected</li>
-        <li><b>Ctrl+Alt+Shift+U</b> switches Nexa Avro between Unicode and ANSI (1.1.0, replaces Ctrl+Alt+3); an on-screen bottom bar hides as a small strip and expands when you hover over it (1.1.0)</li>
+        <li><b>Ctrl+Alt+Shift+U</b> switches Nexa Avro between Unicode and ANSI (1.1.0, replaces Ctrl+Alt+3); there is no bottom pill or popup on screen (removed in 1.2.0), and <b>Ctrl+Space</b> switches between your last two layouts and remembers the pair (1.2.0)</li>
         <li>Unicode ⇄ Bijoy in place (<b>Ctrl+Alt+Shift+X</b>), clipboard history (<b>Ctrl+Alt+Shift+H</b>, press again to hide), Bangla date (<b>Ctrl+Alt+Shift+D</b>), emoji picker (<b>Ctrl+Alt+E</b>)</li>
         <li>Your own text shortcuts, a floating Bijoy 52 key chart; password boxes switch to English</li>
         <li><b>Smart Editing</b> (<b>Ctrl+Alt+Shift+E</b>), <b>Default Suggestions</b> (right-click to make default), <b>professional hidden bar</b> (<b>Ctrl+Alt+Shift+S</b>, English digits with <b>Ctrl+Alt+Shift+N</b>) and <b>Shift+1…9</b> picks (1.1.2)</li>
@@ -585,10 +608,10 @@ Real screenshots from version 1.1.6 on Android and iPhone (unchanged in 1.1.9) (
 
 | Platform | File | Needs |
 |---|---|---|
-| Android | `NexaKeyboard-1.1.9-android.apk` | Android 7.0 or newer, on an ARM phone (almost every phone) |
-| iPhone | `NexaKeyboard-1.1.9-ios.ipa` | iOS 15 or newer; installed with TrollStore, iloader or SideStore |
-| Windows | `NexaKeyboard-1.1.9-windows-x64-setup.exe` or `NexaKeyboard-1.1.9-windows-x64.msi` | Windows 10 or 11, 64-bit |
-| Mac | `NexaKeyboard-1.1.9-mac-universal.dmg` | macOS 11 or newer — Apple Silicon and Intel |
+| Android | `NexaKeyboard-1.2.0-android.apk` | Android 7.0 or newer, on an ARM phone (almost every phone) |
+| iPhone | `NexaKeyboard-1.2.0-ios.ipa` | iOS 15 or newer; installed with TrollStore, iloader or SideStore |
+| Windows | `NexaKeyboard-1.2.0-windows-x64-setup.exe` or `NexaKeyboard-1.2.0-windows-x64.msi` | Windows 10 or 11, 64-bit |
+| Mac | `NexaKeyboard-1.2.0-mac-universal.dmg` | macOS 11 or newer — Apple Silicon and Intel |
 
 ## Get started
 
@@ -601,7 +624,7 @@ Real screenshots from version 1.1.6 on Android and iPhone (unchanged in 1.1.9) (
 
 **iPhone** (iOS 15 or newer)
 
-1. Download <code>NexaKeyboard-1.1.9-ios.ipa</code> from the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a>. It is not on the App Store (that needs a paid Apple developer account), so it is installed from the file:
+1. Download <code>NexaKeyboard-1.2.0-ios.ipa</code> from the <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">latest release</a>. It is not on the App Store (that needs a paid Apple developer account), so it is installed from the file:
    - <b>iOS 15 – 16.6.1:</b> open the <code>.ipa</code> with <b>TrollStore</b> and tap <b>Install</b>. It stays installed for good.
    - <b>Newer iOS:</b> install it with <b>iloader</b> (“Import IPA”, from a computer) or <b>SideStore</b>, using your Apple ID. Turn on <b>Settings › Privacy &amp; Security › Developer Mode</b> when asked. With that Apple ID the app must be <b>re-signed every 7 days</b> (SideStore can refresh it for you).
 2. Open <b>Settings › General › Keyboard › Keyboards › Add New Keyboard…</b> and choose <b>Nexa Keyboard</b>.
@@ -633,7 +656,7 @@ Real screenshots from version 1.1.6 on Android and iPhone (unchanged in 1.1.9) (
 
 **Mac** (macOS 11 or newer)
 
-1. Download <code>NexaKeyboard-1.1.9-mac-universal.dmg</code> and open it.
+1. Download <code>NexaKeyboard-1.2.0-mac-universal.dmg</code> and open it.
 2. Double-click <b>Nexa Keyboard</b> in the window that opens, then click <b>Install</b>. It installs for your account only — no password — and adds all three inputs at once.
 3. The last screen has only one button, <b>Log out</b>. Logging out is required on every Mac. Save your work, click <b>Log out</b>, confirm macOS’s own message and log in again with your password. Now <b>Nexa Avro</b>, <b>Nexa Bijoy 52</b> and <b>Nexa Voice</b> are in the input menu and keep working after every restart — switching between them never asks for another log out.
 4. If macOS says it can’t open the app the first time (it isn’t notarized with a paid Apple account): <b>right-click Nexa Keyboard › Open › Open</b>. On macOS 15 or later, open <b>System Settings › Privacy &amp; Security</b> and click <b>Open Anyway</b>.
