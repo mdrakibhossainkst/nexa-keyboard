@@ -28,7 +28,7 @@
 
 <br>
 
-**Nexa Keyboard** is a Bangla and English keyboard for Android, Windows and Mac. On Android it is a real typewriter keyboard — round mechanical keys with real typewriter sound, in two styles, Classic and Crystal. Type phonetically with **Nexa Avro** — Unicode, or Bijoy ANSI for SutonnyMJ at the tap of a Uni/ANSI chip — use the fixed প্রভাত and জাতীয় layouts on Android, write with the classic **বিজয়** keys on your computer, or just speak with voice typing. No ads, typing works fully offline, and it keeps itself up to date.
+**Nexa Keyboard** is a Bangla and English keyboard for Android, Windows and Mac. On Android it is a real typewriter keyboard — round mechanical keys with real typewriter sound, in four styles — Classic, Crystal, Cream and Darkmatter. Type phonetically with **Nexa Avro** — Unicode, or Bijoy ANSI for SutonnyMJ at the tap of a Uni/ANSI chip — use the fixed প্রভাত and জাতীয় layouts on Android, write with the classic **বিজয়** keys on your computer, or just speak with voice typing. No ads, typing works fully offline, and it keeps itself up to date.
 
 <table>
   <tr>
@@ -39,9 +39,17 @@
   </tr>
 </table>
 
-## What’s new in 2.0.1
+## What’s new in 2.1.0
 
 Android only in this release; Windows and macOS stay on 2.0.0.
+
+- Two new keyboard styles: **Cream** and **Darkmatter**, with metallic round frames and recessed letters. Classic and Crystal stay as they are.
+- Voice wave styles to choose from in Style settings: Nexa (default), Blackwater, Redbow, Squiggles, Cursive, Script, Beautiful and Talking.
+- While you speak, the keyboard presses the matching buttons itself as the words are typed.
+- Every button now has its own typewriter sound.
+- The keyboard appears faster and more reliably.
+
+### From 2.0.1
 
 - Fixed the keyboard sometimes not appearing.
 - Holding backspace now deletes continuously until released.
@@ -49,7 +57,7 @@ Android only in this release; Windows and macOS stay on 2.0.0.
 
 ### From 2.0.0
 
-- A brand-new typewriter keyboard on Android: round mechanical keys with real typewriter sound, in two styles — Classic and Crystal.
+- A brand-new typewriter keyboard on Android: round mechanical keys with real typewriter sound, in four styles — Classic, Crystal, Cream and Darkmatter.
 - Key-edge glow on every press, with your choice of glow colour, including a custom colour.
 - Layouts: English, Nexa Avro, প্রভাত and জাতীয় on Android; Nexa Avro and classic বিজয় on Windows and Mac. Light swipe on the spacebar switches layouts one by one.
 - Uni/ANSI chip: Nexa Avro writes Unicode, or Bijoy ANSI for SutonnyMJ, exactly in the mode you choose — your font never changes by itself.
@@ -75,7 +83,7 @@ Android only in this release; Windows and macOS stay on 2.0.0.
 
 ## Screenshots
 
-Real screenshots from version 2.0.0 on Android, Windows and Mac (unchanged in 2.0.1).
+Real screenshots: Android 2.1.0 (Cream and Darkmatter) and 2.0.0, Windows and Mac 2.0.0.
 
 **Android**
 
@@ -115,9 +123,14 @@ Real screenshots from version 2.0.0 on Android, Windows and Mac (unchanged in 2.
 <p align="center"><sub>App home — set up in 3 easy steps</sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-style-glow.webp" width="280" alt="Android 2.0.0: Style — Classic and Crystal, key glow colour, appearance">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-cream.webp" width="280" alt="Android 2.1.0: the Cream typewriter keyboard">
 </p>
-<p align="center"><sub>Style — Classic / Crystal and key glow</sub></p>
+<p align="center"><sub>Cream typewriter keyboard</sub></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/screens/android-darkmatter.webp" width="280" alt="Android 2.1.0: the Darkmatter typewriter keyboard">
+</p>
+<p align="center"><sub>Darkmatter typewriter keyboard</sub></p>
 
 **Windows**
 
@@ -164,7 +177,7 @@ Real screenshots from version 2.0.0 on Android, Windows and Mac (unchanged in 2.
       <img src="https://raw.githubusercontent.com/mdrakibhossainkst/nexa-keyboard/main/assets/readme/icons/switch.svg" width="36" alt=""><br>
       <b>Android</b>
       <ul>
-        <li><b>Typewriter keyboard</b>: round mechanical keys with real typewriter sound, in two styles — <b>Classic</b> and <b>Crystal</b></li>
+        <li><b>Typewriter keyboard</b>: round mechanical keys with real typewriter sound, in four styles — <b>Classic</b>, <b>Crystal</b>, <b>Cream</b> and <b>Darkmatter</b></li>
         <li><b>Key-edge glow</b> on every press, with your choice of glow colour, including a custom colour</li>
         <li>Layouts <b>English, Nexa Avro, প্রভাত and জাতীয়</b> (maximum 3 on the spacebar); a light swipe on the spacebar switches layouts one by one</li>
         <li>Top bar: settings, <b>clipboard</b> (pin what you need; unpinned clips clear themselves after one hour), <b>Translate</b>, <b>123</b> floating number pad window (Bangla digits in Bangla layouts, English digits in English), Uni/ANSI chip and voice</li>
@@ -234,7 +247,7 @@ Real screenshots from version 2.0.0 on Android, Windows and Mac (unchanged in 2.
 
 | Platform | File | Needs |
 |---|---|---|
-| Android | `NexaKeyboard-2.0.0-android.apk` | Android phone |
+| Android | `NexaKeyboard-2.1.0-android.apk` | Android phone |
 | Windows | `NexaKeyboard-2.0.0-windows-x64-setup.exe` or `NexaKeyboard-2.0.0-windows-x64.msi` | Windows 10 or 11, 64-bit |
 | Mac | `NexaKeyboard-2.0.0-mac-universal.dmg` | macOS 11 or newer — Universal, Apple Silicon and Intel |
 
