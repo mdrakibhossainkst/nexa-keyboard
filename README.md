@@ -39,11 +39,11 @@
   </tr>
 </table>
 
-## What’s new in 2.1.1
+## What’s new in 2.1.2
 
 Android only in this release; Windows and macOS stay on 2.0.0.
 
-- Realistic typewriter sounds: six rotating key strikes, separate backspace, heavy space clunk, enter carriage clunk with margin bell, soft forms at low volume.
+- The original typewriter sound from the first build is back, exactly as it was.
 - Number pad background now follows the selected theme, Cream and Darkmatter included.
 - Voice typing is smooth and direct again, in the selected layout’s language.
 - The keyboard shows reliably and faster.
@@ -87,7 +87,7 @@ Android only in this release; Windows and macOS stay on 2.0.0.
 
 ## Screenshots
 
-Real screenshots: Android 2.1.1 (Cream and Darkmatter) and 2.0.0, Windows and Mac 2.0.0.
+Real screenshots: Android 2.1.2 (Cream and Darkmatter) and 2.0.0, Windows and Mac 2.0.0.
 
 **Android**
 
@@ -251,7 +251,7 @@ Real screenshots: Android 2.1.1 (Cream and Darkmatter) and 2.0.0, Windows and Ma
 
 | Platform | File | Needs |
 |---|---|---|
-| Android | `NexaKeyboard-2.1.1-android.apk` | Android phone |
+| Android | `NexaKeyboard-2.1.2-android.apk` | Android phone |
 | Windows | `NexaKeyboard-2.0.0-windows-x64-setup.exe` or `NexaKeyboard-2.0.0-windows-x64.msi` | Windows 10 or 11, 64-bit |
 | Mac | `NexaKeyboard-2.0.0-mac-universal.dmg` | macOS 11 or newer — Universal, Apple Silicon and Intel |
 
