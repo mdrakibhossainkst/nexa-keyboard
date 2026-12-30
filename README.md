@@ -17,7 +17,7 @@
 <p align="center">
   <a href="https://nexakeyboard.pages.dev/"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/mdrakibhossainkst/nexa-keyboard/releases/latest">Download</a> &nbsp;·&nbsp;
-  <a href="#whats-new-in-200">What’s new</a> &nbsp;·&nbsp;
+  <a href="#whats-new-in-201">What’s new</a> &nbsp;·&nbsp;
   <a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
   <a href="#features">Features</a> &nbsp;·&nbsp;
   <a href="#layouts">Layouts</a> &nbsp;·&nbsp;
@@ -39,7 +39,15 @@
   </tr>
 </table>
 
-## What’s new in 2.0.0
+## What’s new in 2.0.1
+
+Android only in this release; Windows and macOS stay on 2.0.0.
+
+- Fixed the keyboard sometimes not appearing.
+- Holding backspace now deletes continuously until released.
+- In landscape the keyboard keeps its true shape, with no squashed keys.
+
+### From 2.0.0
 
 - A brand-new typewriter keyboard on Android: round mechanical keys with real typewriter sound, in two styles — Classic and Crystal.
 - Key-edge glow on every press, with your choice of glow colour, including a custom colour.
@@ -67,7 +75,7 @@
 
 ## Screenshots
 
-Real screenshots from version 2.0.0 on Android, Windows and Mac.
+Real screenshots from version 2.0.0 on Android, Windows and Mac (unchanged in 2.0.1).
 
 **Android**
 
