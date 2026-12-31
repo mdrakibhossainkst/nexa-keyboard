@@ -39,13 +39,19 @@
   </tr>
 </table>
 
-## What’s new in 2.1.2
+## What’s new in 2.1.3
 
 Android only in this release; Windows and macOS stay on 2.0.0.
 
-- The original typewriter sound from the first build is back, exactly as it was.
-- Number pad background now follows the selected theme, Cream and Darkmatter included.
-- Voice typing is smooth and direct again, in the selected layout’s language.
+- Happy New Year! The **Pastel Balloon** theme arrives by datapack — open the app, then choose it in Style.
+- Datapack can now send themes, images and videos without an app update, including background image/video, key art, preview and per-key colours.
+- New typewriter sounds: letter keys rotate through three press sounds, with separate delete, space and enter-ding sounds.
+- Number pad background follows the selected theme, Cream and Darkmatter included.
+- Voice typing is smooth and direct, in the selected layout’s language.
+
+### From 2.1.2
+
+- The original typewriter sound from the first build was restored.
 - The keyboard shows reliably and faster.
 
 ### From 2.1.0
@@ -87,7 +93,7 @@ Android only in this release; Windows and macOS stay on 2.0.0.
 
 ## Screenshots
 
-Real screenshots: Android 2.1.2 (Cream and Darkmatter) and 2.0.0, Windows and Mac 2.0.0.
+Real screenshots: Android 2.1.3 (Cream and Darkmatter) and 2.0.0, Windows and Mac 2.0.0.
 
 **Android**
 
@@ -251,7 +257,7 @@ Real screenshots: Android 2.1.2 (Cream and Darkmatter) and 2.0.0, Windows and Ma
 
 | Platform | File | Needs |
 |---|---|---|
-| Android | `NexaKeyboard-2.1.2-android.apk` | Android phone |
+| Android | `NexaKeyboard-2.1.3-android.apk` | Android phone |
 | Windows | `NexaKeyboard-2.0.0-windows-x64-setup.exe` or `NexaKeyboard-2.0.0-windows-x64.msi` | Windows 10 or 11, 64-bit |
 | Mac | `NexaKeyboard-2.0.0-mac-universal.dmg` | macOS 11 or newer — Universal, Apple Silicon and Intel |
 
